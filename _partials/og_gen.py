@@ -43,6 +43,8 @@ V['do-i-need-a-vpn-in-taiwan']=('NOT NEEDED.',GREEN)
 V['expressvpn-not-working-in-china']=("HERE'S WHY.",RED)
 V['nordvpn-not-working-in-china']=("HERE'S WHY.",RED)
 V['surfshark-not-working-in-china']=("HERE'S WHY.",RED)
+V['digital-nomad-china']=('YES, WITH PREP.',CYAN)
+v('vpn-for-shanghai vpn-for-beijing vpn-for-shenzhen vpn-for-guangzhou vpn-for-chengdu vpn-for-hangzhou','YES.',RED)
 
 FB='/System/Library/Fonts/Supplemental/Arial Bold.ttf'
 FR='/System/Library/Fonts/Supplemental/Arial.ttf'

@@ -2805,8 +2805,8 @@ SERVICES.append(dict(
   og_title='Best VPN for China 2026: the honest version, including where we lose.',
   og_desc="Trips vs residency, shared IPs vs private servers, and which big-name VPNs actually connect from inside China.",
   h1='Best VPN for China in 2026',
-  answer="<strong>It depends on one question: are you visiting or living there?</strong> For a trip, we think <a href=\"/\">Traveler's VPN</a> is the best answer, and we'll show our work below rather than just assert it. For residents, <strong>Astrill</strong> remains the expat standard and is worth its $30/month in a way it isn't for a two-week holiday. ExpressVPN usually connects and costs accordingly. Self-hosting is the cheapest reliable option if you enjoy servers. And NordVPN, Surfshark, and every free VPN sit in the same bucket: sometimes connect, often don't, because their shared IP ranges are exactly what China blocklists.",
-  answer_plain="It depends on whether you're visiting or living in China. For a trip, Traveler's VPN; for residents, Astrill remains the expat standard at $30/month; ExpressVPN usually connects at a price; self-hosting is the cheapest reliable route for tinkerers; NordVPN, Surfshark, and free VPNs connect only sometimes because their shared IP ranges are what China blocklists.",
+  answer="<strong>It depends on one question: are you visiting or living there?</strong> For a trip, we think <a href=\"/\">Traveler's VPN</a> is the best answer, and we'll show our work below rather than just assert it. For multi-year residents and anyone on Android, <strong>Astrill</strong> remains the expat standard and is worth its $30/month in a way it isn't for a two-week holiday or a <a href=\"/guides/digital-nomad-china.html\">season of remote work</a>, where a private monthly server costs half as much. ExpressVPN usually connects and costs accordingly. Self-hosting is the cheapest reliable option if you enjoy servers. And NordVPN, Surfshark, and every free VPN sit in the same bucket: sometimes connect, often don't, because their shared IP ranges are exactly what China blocklists.",
+  answer_plain="It depends on whether you're visiting or living in China. For a trip, Traveler's VPN; for multi-year residents and Android users, Astrill remains the expat standard at $30/month, while a 30 to 90 day remote-work stay is still trip-shaped; ExpressVPN usually connects at a price; self-hosting is the cheapest reliable route for tinkerers; NordVPN, Surfshark, and free VPNs connect only sometimes because their shared IP ranges are what China blocklists.",
   article_desc="An honest China VPN ranking that includes where our own app loses: trips vs residency, shared IPs vs private servers, and which brands actually connect.",
   color='cyan',
   body=TABLE_CSS + '''
@@ -2815,7 +2815,7 @@ SERVICES.append(dict(
 
     <h2>The ranking</h2>
     <table class="blk"><tr><th>VPN</th><th>Verdict</th><th>Who it's for</th></tr>
-      <tr><td><a href="/china-vpn/">Traveler's VPN</a></td><td class="v yes">Best for trips</td><td>Private server with an IP only you use, iPhone/iPad/Mac split tunneling so WeChat and Alipay stay direct, $9.99 for 7 days, no account. <em>Where it loses:</em> Apple-only, and residents wanting a permanent solution may prefer Astrill's ecosystem.</td></tr>
+      <tr><td><a href="/china-vpn/">Traveler's VPN</a></td><td class="v yes">Best for trips</td><td>Private server with an IP only you use, iPhone/iPad/Mac split tunneling so WeChat and Alipay stay direct, $9.99 for 7 days, no account. <em>Where it loses:</em> Apple-only, and multi-year residents wanting a permanent, every-platform solution may prefer Astrill's ecosystem. The $14.99 monthly plan covers a <a href="/guides/digital-nomad-china.html">nomad season</a>.</td></tr>
       <tr><td><a href="/vs/astrill.html">Astrill</a></td><td class="v yes">Best for residents</td><td>The expat standard for a decade: works, keeps working, supports every platform. $30/month with no refunds is the price of that. Overkill for a holiday.</td></tr>
       <tr><td><a href="/vs/expressvpn.html">ExpressVPN</a></td><td class="v mixed">Usually works</td><td>Its Lightway protocol and mirror sites keep it connecting more often than most. Expensive on renewal, and iOS split tunneling is single-IP only, so local apps slow down.</td></tr>
       <tr><td><a href="/blog/run-your-own-travel-vpn.html">Self-hosted (Outline / WireGuard)</a></td><td class="v yes">Best value if you're technical</td><td>A ~$5/month VPS with a fresh IP is the most censorship-proof setup there is. Our app connects to it for a one-time $2.99. Not for people who don't enjoy servers.</td></tr>
@@ -2828,7 +2828,8 @@ SERVICES.append(dict(
     <h2>How to choose in thirty seconds</h2>
     <ul>
       <li><strong>Holiday or business trip, iPhone:</strong> <a href="/china-vpn/">Traveler's VPN</a>. Private server, trip pricing, local apps stay fast. Install and test before you fly.</li>
-      <li><strong>Moving there, or Android/Windows:</strong> Astrill. Pay the $30, thank yourself in month three.</li>
+      <li><strong>Staying a month to a season, on Apple:</strong> Traveler's VPN's $14.99 monthly plan, half of Astrill's price with a private IP. <a href="/guides/digital-nomad-china.html">The digital nomad guide</a> has the full setup.</li>
+      <li><strong>Moving there for years, or Android/Windows:</strong> Astrill. Pay the $30, thank yourself in month three.</li>
       <li><strong>Enjoy running servers:</strong> a VPS plus Outline, and our BYO mode or any Shadowsocks client on top.</li>
       <li><strong>Already own ExpressVPN:</strong> it'll probably work; test it before you land and have a plan B.</li>
     </ul>
@@ -2841,7 +2842,7 @@ SERVICES.append(dict(
      "China blocklists the IP ranges of commercial VPN servers, which are shared by thousands of users and easy to identify. It also fingerprints VPN protocols. Setups that don't share IPs (private servers, self-hosting) and that obfuscate traffic survive; ordinary shared servers don't.",
      "China blocklists shared commercial VPN IP ranges and fingerprints protocols. Private or self-hosted servers survive; shared ones often don't."),
     ("Is Astrill really worth $30 a month?",
-     "For residents and long-stay expats, yes: it's the most consistently working option and supports every platform. For a two-week trip it's the wrong shape and the no-refund policy stings.",
+     "For multi-year residents and Android or Windows users, yes: it's the most consistently working option and supports every platform. For a two-week trip or a one-to-three-month remote-work stay it's the wrong shape: a private monthly server costs half as much, and the no-refund policy stings.",
      "For residents, yes. For a two-week trip it's the wrong shape."),
     ("Can I just use a free VPN in China?",
      "You can try, and it will usually fail: free VPNs have the most-shared, most-blocklisted IPs, and their revenue is your data. Keep one as a last-resort backup at most.",
@@ -3308,6 +3309,401 @@ SERVICES.append(comp('surfshark-not-working-in-china', 'Surfshark', 'surfshark',
   ("Do Surfshark's NoBorders and Camouflage modes work in China?",
    "Intermittently. Turn both on, switch protocols, and try Hong Kong, Japan, or Singapore servers. They help with fingerprinting, not with blocklisted IP ranges.",
    "Intermittently. They help with protocol fingerprinting, not blocklisted IPs.")))
+
+# ---- digital nomad pillar + city pages (2026-09-11) ----
+NOMAD_SUB = "Traveler's VPN: a private server nobody shares, $14.99 a month with a 3-day free trial, cancel anytime, no account to make. Pick your home country for banking or a nearby region for speed, and change it whenever you like."
+
+SERVICES.append(dict(
+  slug='digital-nomad-china', date='2026-09-11', eyebrow='China remote work guide · Updated September 2026',
+  page_title='Digital nomad in China (2026): visas, wifi, payments, and a VPN that lasts the month',
+  meta_desc="Can you work remotely from China? Yes, with more prep than any other country. The visa reality (there is no nomad visa), police registration, local SIM vs roaming eSIM, which work apps break, why your bank may lock you out, and the VPN setup that survives a 30 to 90 day stay.",
+  og_title='Digital nomad in China: what actually works.',
+  og_desc="No nomad visa, 30 to 90 days on tourist entry, a firewall between you and Slack. The honest setup guide for working remotely from Shanghai, Chengdu, or anywhere on the mainland.",
+  h1='Can you work remotely from China as a digital nomad?',
+  answer="<strong>Yes, and thousands do, but China is the one country where the setup has to be finished before you land.</strong> There is no digital nomad visa, so most people work on a tourist entry of 30 to 90 days. Slack, Google Workspace, Notion, and Dropbox are blocked or crippled, your bank may lock you out for logging in from a Chinese IP, and hotel and cafe wifi want a phone number before they'll connect you. None of that is a dealbreaker. It's a checklist: a VPN installed and tested at home, Alipay linked to your card, a plan for a local SIM, and a private IP address so your logins look boring. This page is that checklist, with links to the deeper guides for every piece.",
+  answer_plain="Yes, but the setup must be done before arrival. China has no digital nomad visa, so most remote workers stay 30 to 90 days on a tourist entry. Slack, Google Workspace, Notion, and Dropbox are blocked or crippled, banks may lock accounts after logins from Chinese IPs, and public wifi needs a phone number. A VPN installed at home, Alipay linked to your card, a local SIM, and a private IP address fix all of it.",
+  article_desc="The honest setup guide for working remotely from China: visas, police registration, SIMs, which work apps break, banking, and a VPN that lasts a month.",
+  color='cyan',
+  body='''    <h2>The visa reality, honestly</h2>
+    <p>China has no digital nomad visa, and no visa that says "remote worker" on it. What people actually use:</p>
+    <ul>
+      <li><strong>Unilateral visa-free entry, 30 days.</strong> Citizens of roughly 40 countries, including most of the EU, Australia, New Zealand, Japan, and South Korea, can enter without a visa for up to 30 days. The policy currently runs through the end of 2026 and has been extended twice; check the list for your passport before booking.</li>
+      <li><strong>240-hour visa-free transit.</strong> For passports not on the unilateral list, including the US, UK, and Canada, a transit through China on the way to a third country allows up to ten days out of the airport. Ten days is a working week and a weekend; our <a href="/guides/china-layover-what-works-on-your-phone.html">layover guide</a> covers the mechanics.</li>
+      <li><strong>A tourist (L) visa</strong>, typically 30 to 90 days per entry depending on nationality, and for Americans a 10-year multi-entry visa with stays of up to 60 days at a time. This is what most nomads staying a season use.</li>
+    </ul>
+    <p>Working for a foreign employer or your own foreign clients while on tourist status is a grey area: it isn't licensed, and it isn't what enforcement has ever targeted, which has been unauthorized local employment. We're describing what people do, not advising on immigration law. Two rules that are not grey: <strong>register your address with the local police within 24 hours</strong> (hotels do it automatically; in an Airbnb or a friend's flat, you walk to the neighborhood station with your passport and the lease), and don't overstay by a day.</p>
+
+    <h2>Getting online: local SIM, roaming eSIM, or both</h2>
+    <p>Every network inside China sits behind the firewall: hotel wifi, coworking wifi, the cafe, and any SIM from China Mobile, Unicom, or Telecom. A local SIM is cheap (a month of generous data costs less than a Western coffee habit), gives you the Chinese phone number that wifi captive portals, Didi, and delivery apps all want, and needs your passport at an official carrier store, not a kiosk. It does <em>not</em> bypass anything; that's what the VPN is for.</p>
+    <p>A <strong>roaming eSIM</strong> from a foreign provider is the other tool: because roaming data exits through the home carrier, blocked apps work on cellular with no VPN at all. The catch for a nomad is price and caps: roaming eSIMs are sold in a few gigabytes at a time and video calls eat that in days. The setup most long-stayers land on is a local SIM for bulk data and a VPN on top, with a small roaming eSIM as a backup line for the day the VPN needs re-checking. <a href="/guides/esim-or-vpn-for-china.html">Our eSIM-versus-VPN guide</a> has the full trade-off.</p>
+
+    <h2>Which work apps break</h2>
+    <ul>
+      <li><strong>Blocked outright:</strong> Google Workspace (<a href="/guides/does-gmail-work-in-china.html">Gmail</a>, <a href="/guides/does-google-drive-work-in-china.html">Drive</a>, Docs, Meet), <a href="/guides/does-dropbox-work-in-china.html">Dropbox</a>, <a href="/guides/does-discord-work-in-china.html">Discord</a>, <a href="/guides/does-whatsapp-work-in-china.html">WhatsApp</a>, <a href="/guides/does-telegram-work-in-china.html">Telegram</a>, <a href="/guides/does-chatgpt-work-in-china.html">ChatGPT</a> and Claude.</li>
+      <li><strong>Crippled:</strong> <a href="/guides/does-slack-work-in-china.html">Slack</a> and <a href="/guides/does-notion-work-in-china.html">Notion</a> load a skeleton and hang; <a href="/guides/does-github-work-in-china.html">GitHub</a> works at a crawl, with pushes timing out on bad days.</li>
+      <li><strong>Working:</strong> <a href="/guides/does-zoom-work-in-china.html">Zoom</a>, <a href="/guides/does-microsoft-teams-work-in-china.html">Teams</a>, <a href="/guides/does-outlook-work-in-china.html">Outlook and Microsoft 365</a>, <a href="/guides/does-imessage-work-in-china.html">iMessage and FaceTime</a>, <a href="/guides/does-icloud-work-in-china.html">iCloud</a>, and Apple Maps.</li>
+    </ul>
+    <p>The full table is on <a href="/guides/what-is-blocked-in-china.html">the complete blocked list</a>. The pattern to internalize: Google and everything social is gone, Apple and Microsoft mostly stay.</p>
+
+    <h2>Your bank is the trap nobody warns you about</h2>
+    <p>Most nomads get through week one fine and then get locked out of a bank, a payroll platform, or a payment processor in week two. The trigger isn't the firewall; it's your bank's fraud model seeing a login from a mainland Chinese IP, or from a big commercial VPN's shared exit address that ten thousand strangers also use. The fix is a <strong>private IP in your home country that only you use</strong>, so every login for the whole stay comes from the same clean address. <a href="/">Traveler's VPN</a> provisions exactly that per user; <a href="/guides/do-us-banking-apps-work-in-china.html">the banking guide</a> explains the rest, including 2FA codes you can't receive on a number that's off.</p>
+
+    <h2>Paying for a month of life</h2>
+    <p>China pays by QR code. Cards from abroad work at international hotels and almost nowhere else, so <a href="/guides/how-to-set-up-alipay-as-a-tourist.html">link your home card to Alipay</a> before you fly. Since 2024 the foreign-card caps are generous for a nomad (a single transaction up to the equivalent of $5,000, $50,000 a year), a 3% fee applies above ¥200 per transaction, and rent, coworking desks, and train tickets all go through it. <a href="/guides/can-tourists-use-wechat.html">WeChat Pay</a> is worth setting up too, because half your new contacts will send you money that way.</p>
+
+    <h2>The VPN setup for a month, not a week</h2>
+    <p>The VPN advice written for tourists breaks at the four-week mark for two reasons. First, shared commercial VPN exits are what the firewall blocklists, so the brand that worked on arrival degrades over a stay, and it degrades hardest during politically sensitive weeks (early March, early June, the first week of October), when even long-running services get flaky. A server with an IP nobody else has ever used on that network is the thing that survives. Second, a single-switch VPN drags <em>everything</em> through a foreign server, so Didi, Alipay, Meituan, and your local bank app crawl while the tunnel is up and your Slack dies when it's off. You end up toggling all day.</p>
+    <p><a href="/">Traveler's VPN</a> is built for exactly this: a private server per user, routed per destination so local apps stay direct and blocked ones tunnel simultaneously, and a region you can switch anytime, which matters because a nomad wants two different things from one app: a home-country IP for banking and streaming, and a nearby exit (Hong Kong or Tokyo) for low-latency calls. The <strong>$14.99 monthly plan</strong> starts with a 3-day free trial, includes 1 TB, and cancels like any App Store subscription; four 7-day passes would cost more. The honest limits: Apple only (iPhone, iPad, Mac), and if you're moving to China for years or you're on Android, <a href="/guides/best-vpn-for-china.html">Astrill at $30/month</a> is the right shape.</p>
+
+    <h2>Where nomads actually base themselves</h2>
+    <p>Each of these has its own page with the local wrinkles: wifi, SIM stores, coworking districts, and the server region to pick.</p>
+    <ul>
+      <li><a href="/guides/vpn-for-shanghai.html"><strong>Shanghai</strong></a>: the biggest expat scene, best coworking, most expensive rent. Two airports, one dense metro.</li>
+      <li><a href="/guides/vpn-for-beijing.html"><strong>Beijing</strong></a>: the capital, with the tightest filtering on the calendar's sensitive dates. Sanlitun and Wudaokou for foreigners.</li>
+      <li><a href="/guides/vpn-for-shenzhen.html"><strong>Shenzhen</strong></a>: the hardware city, 15 minutes from Hong Kong by rail, and the only base where you can cross the border to reset.</li>
+      <li><a href="/guides/vpn-for-guangzhou.html"><strong>Guangzhou</strong></a>: traders, the Canton Fair, Cantonese food, cheaper than Shenzhen and 48 minutes from Hong Kong.</li>
+      <li><a href="/guides/vpn-for-chengdu.html"><strong>Chengdu</strong></a>: the nomad favorite: slow pace, low rent, cafe and tea-house culture, and inland latency to plan for.</li>
+      <li><a href="/guides/vpn-for-hangzhou.html"><strong>Hangzhou</strong></a>: West Lake, Alibaba's hometown, an hour from Shanghai, the most QR-payment-friendly city in the country.</li>
+    </ul>
+
+    <div class="callout">
+      <p><strong>Time zones:</strong> all of China runs on one zone, UTC+8, so a US East Coast team is 12 to 13 hours off and Europe is 6 to 7. Nomads working for American companies end up on a late-evening schedule; Europe-based clients get your afternoon. Plan the apartment (and the coworking desk's opening hours) around it.</p>
+    </div>''',
+  faqs=[
+    ("Does China have a digital nomad visa?",
+     "No. There is no remote-work visa. Nomads use the 30-day visa-free entry (for eligible passports), the 240-hour visa-free transit, or a tourist visa with 30 to 90 day stays. Working for a foreign employer on tourist status is an unlicensed grey area; enforcement has targeted local employment, not laptops in cafes.",
+     "No. Nomads use 30-day visa-free entry, 240-hour transit, or a tourist visa with 30 to 90 day stays. Remote work on tourist status is a grey area."),
+    ("Can I get a VPN after I arrive in China?",
+     "Practically no. VPN apps are removed from the mainland App Store, provider websites are blocked, and payment pages don't load. Install, buy, and test before you fly, and keep a second option installed as a backup.",
+     "Practically no. Install, buy, and test before you fly."),
+    ("Is a monthly VPN plan better than a travel pass for a nomad?",
+     "For anything over two weeks, yes. Traveler's VPN's $14.99 monthly plan includes 1 TB and cancels anytime; four 7-day passes would cost $40. The monthly plan also lets you switch region freely, which matters when you want a home IP for banking and a nearby one for calls.",
+     "For stays over two weeks, yes: $14.99 a month with 1 TB versus $40 for four weekly passes, and free region switching."),
+    ("Will my bank block me for logging in from China?",
+     "Often, if you log in from a Chinese IP or from a shared commercial VPN exit. A private home-country IP that only you use, held constant for the whole stay, keeps your logins looking normal. Also make sure 2FA codes can reach you: an authenticator app, not SMS to a number that's off.",
+     "Often. Use a private home-country IP that only you use, and move 2FA off SMS."),
+    ("Do I have to register with the police as a digital nomad?",
+     "Yes, everyone does, within 24 hours of arriving at each address. Hotels register you automatically. In an apartment or Airbnb, go to the nearest police station with your passport and the lease or host's ID; it takes ten minutes and you get a slip to keep.",
+     "Yes, within 24 hours at each address. Hotels do it; in an apartment, visit the local police station with your passport."),
+  ],
+  related=['china-pre-flight-checklist', 'do-us-banking-apps-work-in-china', 'best-vpn-for-china'],
+  cta_h2='One private server for the whole stay. <span class="accent">Banking at home, calls nearby, local apps direct.</span>',
+  cta_sub=NOMAD_SUB,
+))
+
+CITY_SUB = "Traveler's VPN: a private server nobody shares, routed so Alipay, Didi, and the metro app stay direct while WhatsApp, Slack, and Google tunnel. Free 3-day trial, $9.99 for a 7-day trip or $14.99 a month for a longer stay."
+
+SERVICES.append(dict(
+  slug='vpn-for-shanghai', date='2026-09-11', eyebrow='Shanghai guide · Updated September 2026',
+  page_title='VPN for Shanghai: do you need one, and which works (2026)',
+  meta_desc="Yes, Shanghai is behind the Great Firewall like the rest of the mainland. What's blocked, how airport and city wifi gate you with an SMS code, where to buy a SIM, which server region is fastest from Shanghai, and the coworking districts remote workers use.",
+  og_title='Do I need a VPN in Shanghai? Yes. Here is the Shanghai-specific setup.',
+  og_desc="Pudong and Hongqiao wifi, the SMS gate, SIM stores, Hong Kong or Tokyo as the fast exit, and the districts remote workers pick.",
+  h1='Do I need a VPN in Shanghai?',
+  answer="<strong>Yes.</strong> Shanghai is the most international city on the mainland and it is exactly as filtered as a village in Gansu: WhatsApp, Instagram, Google, Gmail, YouTube, and Slack all fail on any Shanghai network, including the wifi at the Peninsula and the coworking desk on Nanjing West Road. What Shanghai does have is the best infrastructure to work around it: two airports with fast SMS-gated wifi, carrier stores on every block, a dense metro, and the closest mainland latency to Hong Kong and Tokyo. Install the VPN before you land, link Alipay, and the city becomes easy.",
+  answer_plain="Yes. Shanghai is behind the Great Firewall like the rest of mainland China; WhatsApp, Instagram, Google, Gmail, YouTube, and Slack fail on every Shanghai network including international hotels and coworking spaces. Install a VPN before arrival, and pick a Hong Kong or Tokyo server for low latency.",
+  article_desc="Shanghai is fully behind the firewall. Airport and city wifi, SIM stores, the fastest server regions, and where remote workers base themselves.",
+  body='''    <h2>Landing: Pudong, Hongqiao, and the SMS gate</h2>
+    <p>Both airports have free wifi and both want a phone number for the code. Foreign numbers usually work; if yours doesn't, the terminals have kiosks that print a code against your passport. The moment you're on it, the firewall applies: this is where most visitors discover WhatsApp is spinning. Roaming on your home SIM keeps blocked apps working on cellular, and a VPN installed at home works on the airport wifi. The Maglev from Pudong to Longyang Road takes eight minutes and the metro from either airport takes Alipay's transit code or cash; foreign cards in Apple Wallet <a href="/guides/does-apple-pay-work-in-china.html">mostly don't</a> at the gates.</p>
+
+    <h2>Getting a SIM and getting online</h2>
+    <p>China Unicom and China Mobile have flagship stores around People's Square, Jing'an Temple, and Xujiahui; bring your passport, and expect the whole thing to take twenty minutes. A local SIM gives you the Chinese number that Didi, Meituan, and every cafe's wifi portal want, and cheap bulk data, but it's inside the firewall. Pair it with the VPN. Roaming eSIMs bypass the block on cellular but burn through their caps; <a href="/guides/esim-or-vpn-for-china.html">the eSIM guide</a> has the math. Shanghai's free city wifi in metro stations and public squares also needs an SMS code and is slow enough that you'll rarely use it.</p>
+
+    <h2>Which server region from Shanghai</h2>
+    <p>Shanghai sits on the coast with direct cables to Japan and Hong Kong, and those are the low-latency exits: <strong>Hong Kong or Tokyo</strong> for video calls and anything interactive, with Singapore as a third. Your home country (US or Europe) is the right choice when the goal is a clean IP for <a href="/guides/do-us-banking-apps-work-in-china.html">banking</a>, payroll, or home streaming, at the cost of latency you'll feel on a call. <a href="/">Traveler's VPN</a> lets you switch region anytime, so most people run Hong Kong by day and flip home when they need to log in to the bank.</p>
+
+    <h2>The Shanghai wrinkles</h2>
+    <ul>
+      <li><strong>International hotels are not exempt.</strong> The five-star lobby wifi on the Bund is a mainland network. Some hotels quietly run their own corporate VPN for guests; most don't, and you shouldn't count on it.</li>
+      <li><strong>Coworking wifi is often the most filtered network you'll touch.</strong> Big chains use enterprise gateways that also throttle unknown tunnels. A private server with an IP nobody else uses passes where shared commercial VPN ranges get dropped.</li>
+      <li><strong>Hongqiao is the transit hub</strong>: high-speed rail to <a href="/guides/vpn-for-hangzhou.html">Hangzhou</a> in about 45 minutes and Suzhou in 25, all booked through Trip.com or the 12306 app with a passport. Train wifi is minimal; cellular plus VPN is the working setup on the rails.</li>
+      <li><strong>Google Maps is broken, not just blocked.</strong> The coordinate offset puts you across the street even through a VPN. Apple Maps works without one and is accurate; <a href="/guides/does-google-maps-work-in-china.html">details here</a>.</li>
+    </ul>
+
+    <h2>Working remotely from Shanghai</h2>
+    <p>Shanghai has the largest foreign community and the deepest coworking market in China: WeWork China and local chains cluster in Jing'an and Xuhui along the Nanjing West Road and Huaihai Road corridors, with cheaper desks in Yangpu near the universities. Cafes in the former French Concession are laptop-tolerant, and most have wifi that needs a Chinese number. Rent is the highest on the mainland, roughly double Chengdu's. Everything in the <a href="/guides/digital-nomad-china.html">digital nomad guide</a> applies: police registration within 24 hours, Alipay for rent and desks, a monthly rather than weekly VPN plan, and a private IP so your bank doesn't lock you out in week two.</p>
+
+    <div class="callout">
+      <p><strong>Shanghai in one line:</strong> the easiest mainland city to live in and exactly as blocked as any other. Land with the VPN installed, a Hong Kong region selected, and Alipay linked, and you'll spend zero time thinking about it.</p>
+    </div>''',
+  faqs=[
+    ("Is WhatsApp blocked in Shanghai?",
+     "Yes, everywhere in Shanghai including international hotels, coworking spaces, and both airports. It works through a VPN or on a foreign SIM roaming on cellular. Install either before you land.",
+     "Yes, everywhere in Shanghai. A pre-installed VPN or a roaming foreign SIM fixes it."),
+    ("Which VPN server is fastest from Shanghai?",
+     "Hong Kong and Tokyo, then Singapore. Shanghai has direct submarine cables to both, so calls and browsing feel local. Use your home country's region only when you need a home IP for banking or streaming.",
+     "Hong Kong and Tokyo, then Singapore. Use a home-country region only for banking or streaming."),
+    ("Does the wifi at Pudong airport work with a VPN?",
+     "Yes. It needs an SMS code to connect (foreign numbers usually work, kiosks print codes otherwise), and then any pre-installed VPN works on it. Nothing is available to install once you're there.",
+     "Yes, after the SMS code. Only a VPN installed before arrival will work."),
+    ("Where do I buy a SIM card in Shanghai?",
+     "Official China Unicom or China Mobile stores near People's Square, Jing'an Temple, or Xujiahui, with your passport. Airport counters exist and cost more. A local SIM is behind the firewall; pair it with a VPN.",
+     "Official Unicom or Mobile stores with your passport. Local SIMs are behind the firewall; pair one with a VPN."),
+  ],
+  related=['digital-nomad-china', 'vpn-for-hangzhou', 'china-layover-what-works-on-your-phone'],
+  cta_h2='Land in Shanghai <span class="accent">already connected.</span>',
+  cta_sub=CITY_SUB,
+))
+
+SERVICES.append(dict(
+  slug='vpn-for-beijing', date='2026-09-11', eyebrow='Beijing guide · Updated September 2026',
+  page_title='VPN for Beijing: do you need one, and which works (2026)',
+  meta_desc="Yes, and Beijing is where VPNs get tested hardest: the capital tightens filtering around the March Two Sessions, June 4, and National Day. What's blocked, airport and hotel wifi, SIM stores, the fastest server regions, and where remote workers base themselves in Beijing.",
+  og_title='Do I need a VPN in Beijing? Yes, and pick one that survives March.',
+  og_desc="Capital and Daxing wifi, the political calendar that breaks shared VPNs, SIM stores, Hong Kong and Tokyo exits, and Sanlitun versus Wudaokou for remote work.",
+  h1='Do I need a VPN in Beijing?',
+  answer="<strong>Yes, and in Beijing choose one that holds up under pressure.</strong> The capital runs the same firewall as the rest of the mainland, so WhatsApp, Google, Instagram, Gmail, and Slack are gone on every Beijing network, but it also hosts the political calendar: the Two Sessions in early March, the June 4 anniversary, National Day on October 1, and Party plenums. Around those dates, filtering visibly tightens and shared commercial VPNs that worked last week stop connecting. A private server with an IP address nobody else has ever used is the setup that keeps working; install it before you fly, because there's no getting one at Capital Airport.",
+  answer_plain="Yes. Beijing runs the same firewall as the rest of mainland China, and filtering tightens around political dates: the March Two Sessions, June 4, National Day on October 1, and Party plenums, when shared commercial VPNs often stop connecting. A private server with an unshared IP holds up best. Install before arrival.",
+  article_desc="Beijing is fully behind the firewall and tightens it on sensitive dates. Airport and hotel wifi, SIM stores, server regions, and where remote workers work.",
+  body='''    <h2>Landing: Capital (PEK) and Daxing (PKX)</h2>
+    <p>Both airports offer free wifi behind an SMS code; foreign numbers generally get the code, and there are passport kiosks if not. The firewall is live at the gate. The Airport Express from Capital reaches Dongzhimen in about twenty minutes and the Daxing Airport Express runs to Caoqiao; both take Alipay's transit code. Didi picks up at marked ranks and takes your foreign card through Alipay. Note that Daxing is an hour south of the center, so a late arrival there is a Didi, not a metro, decision.</p>
+
+    <h2>Getting a SIM and getting online</h2>
+    <p>China Unicom's flagship store near Xidan and the China Mobile stores around Guomao and Wangfujing register foreigners with a passport in about twenty minutes. Beijing's free city wifi covers the subway and some parks; it needs a Chinese number and is rarely worth the trouble. Hotel wifi in the capital is dependable and fully filtered, and the big international chains along Chang'an Avenue are no exception. As everywhere, a local SIM gives cheap data inside the firewall; roaming on a foreign SIM or eSIM bypasses it on cellular; the VPN covers wifi and saves the roaming allowance.</p>
+
+    <h2>Which server region from Beijing</h2>
+    <p>Beijing is far inland from the submarine cables, so latency to any foreign exit is higher than from Shanghai or Shenzhen. <strong>Tokyo and Hong Kong</strong> are still the best choices for calls, with Seoul close behind; Singapore adds noticeably more. Use your home country's region when you need a clean home IP for banking or streaming and accept the lag on that session. <a href="/">Traveler's VPN</a> switches region in a tap, which in Beijing matters more than elsewhere, because on a tightened-filtering week the region that's clean is sometimes the one you weren't using.</p>
+
+    <h2>The Beijing wrinkles</h2>
+    <ul>
+      <li><strong>The calendar.</strong> Early March (Two Sessions), the days around June 4, the run-up to October 1, and any Party congress or plenum bring visibly heavier filtering, slower international traffic, and outages for commercial VPNs whose shared IP ranges are already on the list. This is the whole argument for a server no one else uses: there's no shared range to blocklist. Keep a backup installed anyway.</li>
+      <li><strong>The Great Wall has no signal.</strong> Mutianyu and Jinshanling day trips have patchy cellular at best. Download Apple Maps offline, your tickets, and anything you need before the bus leaves the city.</li>
+      <li><strong>Government and university networks</strong> (Wudaokou's campuses, ministry-adjacent buildings) run stricter gateways than a Sanlitun cafe. A VPN that works in the cafe may not on the campus network; cellular plus VPN is the reliable fallback.</li>
+      <li><strong>Apple Maps and iMessage keep working</strong> without a VPN, and Apple Maps is accurate where <a href="/guides/does-google-maps-work-in-china.html">Google Maps is offset</a>. Beijing's hutongs are exactly where the offset gets you lost.</li>
+    </ul>
+
+    <h2>Working remotely from Beijing</h2>
+    <p>Foreigners cluster in two places: Sanlitun and Chaoyang, with the embassies, the coworking chains, and the international cafes, and Wudaokou in Haidian near the universities, with cheaper rent and a younger crowd. Guomao's CBD has the enterprise coworking spaces. Beijing rents sit just under Shanghai's. The rest is the standard <a href="/guides/digital-nomad-china.html">nomad setup</a>: police registration within 24 hours, Alipay for everything, a monthly VPN plan rather than weekly passes, and a private home IP for the bank. The capital's dry winters and the sensitive-date filtering are the two things nomads mention that Shanghai people don't.</p>
+
+    <div class="callout">
+      <p><strong>Timing your trip:</strong> if you can choose, avoid arriving in the first ten days of March or the first week of October. Both are when new arrivals with an untested VPN have the worst time, and National Day week also means every hotel and train is full.</p>
+    </div>''',
+  faqs=[
+    ("Is the internet in Beijing more restricted than in other Chinese cities?",
+     "The block list is the same nationwide. What differs in Beijing is enforcement around political dates: filtering tightens visibly during the March Two Sessions, around June 4, and before National Day, and shared commercial VPNs fail more often in the capital during those weeks.",
+     "Same block list, but filtering tightens around political dates in March, June, and October, when shared VPNs fail more often."),
+    ("Which VPN server is fastest from Beijing?",
+     "Tokyo and Hong Kong, then Seoul. Beijing is inland and far from the submarine cables, so expect more latency than from Shanghai. Use your home-country region only for banking or streaming sessions.",
+     "Tokyo and Hong Kong, then Seoul. Use a home-country region only for banking or streaming."),
+    ("Does hotel wifi in Beijing bypass the firewall?",
+     "No. Every hotel in Beijing, including the international chains, is on a filtered mainland network. A handful offer a corporate VPN to guests; don't plan around it. A VPN installed before you arrive works on hotel wifi.",
+     "No. Hotel wifi is filtered. A pre-installed VPN works on it."),
+    ("Can I buy a SIM card at Beijing Capital Airport?",
+     "Yes, from carrier counters in the arrivals hall, at a premium. City stores (China Unicom near Xidan, China Mobile around Guomao) are cheaper. Either needs your passport, and the SIM is behind the firewall, so pair it with a VPN.",
+     "Yes, at a premium; city stores are cheaper. Passport required, and pair the SIM with a VPN."),
+  ],
+  related=['digital-nomad-china', 'are-vpns-legal-in-china', 'vpn-for-shanghai'],
+  cta_h2='A server nobody shares <span class="accent">is the one that survives March.</span>',
+  cta_sub=CITY_SUB,
+))
+
+SERVICES.append(dict(
+  slug='vpn-for-shenzhen', date='2026-09-11', eyebrow='Shenzhen guide · Updated September 2026',
+  page_title='VPN for Shenzhen: do you need one, and which works (2026)',
+  meta_desc="Yes. Shenzhen is 15 minutes from Hong Kong by rail and fully behind the Great Firewall. What's blocked, the Hong Kong SIM roaming trick, which border crossings to use, the fastest server region (it's next door), and where remote workers base themselves in Nanshan and Shekou.",
+  og_title='Do I need a VPN in Shenzhen? Yes, but Hong Kong is 15 minutes away.',
+  og_desc="Bao'an wifi, the Hong Kong SIM trick, Futian and Lo Wu crossings, Hong Kong as the obvious server region, and Nanshan and Shekou for remote work.",
+  h1='Do I need a VPN in Shenzhen?',
+  answer="<strong>Yes.</strong> Shenzhen is a fifteen-minute train from Hong Kong and lives on the other side of the firewall: the moment you clear the Futian or Lo Wu checkpoint, WhatsApp, Google, Instagram, and Slack stop, on every network in the city. Shenzhen has two things no other mainland city has, though. A Hong Kong SIM roaming across the border keeps blocked apps working on cellular, because the data exits in Hong Kong, and the nearest VPN exit is close enough that a Hong Kong server feels like being on a local network. Install the VPN before you cross, pick Hong Kong as the region, and Shenzhen is the easiest mainland city to work from.",
+  answer_plain="Yes. Shenzhen is fully behind the Great Firewall despite being 15 minutes from Hong Kong; WhatsApp, Google, Instagram, and Slack stop the moment you cross. Two Shenzhen advantages: a Hong Kong SIM roaming across the border keeps blocked apps working on cellular, and a Hong Kong VPN server is close enough to feel local. Install before crossing.",
+  article_desc="Shenzhen is behind the firewall despite bordering Hong Kong. The Hong Kong SIM trick, border crossings, the fastest server region, and where remote workers work.",
+  body='''    <h2>Arriving: Bao'an airport or the Hong Kong border</h2>
+    <p>Most people arrive from Hong Kong, not by air. The high-speed rail from West Kowloon to Futian takes about fifteen minutes and drops you in the CBD; the MTR to Lo Wu or Lok Ma Chau is slower and cheaper; Shenzhen Bay is the road crossing for taxis and buses. Immigration is on both sides, and the Chinese side is where the firewall begins. Bao'an airport (SZX) has free wifi behind an SMS code like every mainland airport, and the metro from it takes Alipay's transit code. If you fly into Hong Kong instead and cross the same day, do all the VPN setup on the Hong Kong side, where the app stores and provider websites still load.</p>
+
+    <h2>The Hong Kong SIM trick</h2>
+    <p>Shenzhen has a loophole no other city offers so conveniently: a Hong Kong SIM or eSIM roaming on the mainland routes its data back through Hong Kong, so blocked apps work on cellular without any VPN. Cross-border SIMs sold at Hong Kong 7-Elevens and airport counters exist for exactly this, with mainland data allowances that are cheap by roaming standards. The limits: it's cellular only (the coworking wifi is still filtered), the allowances are finite, and the speeds are roaming speeds. The setup that works for a long stay is a mainland SIM for bulk data plus a VPN, with a Hong Kong SIM as the backup line. <a href="/guides/esim-or-vpn-for-china.html">The eSIM guide</a> covers the general version of this.</p>
+
+    <h2>Which server region from Shenzhen</h2>
+    <p>This is the easy one: <strong>Hong Kong</strong>, which is physically next door and feels like a local connection. Tokyo and Singapore are fine alternatives. A Hong Kong exit also gets you Hong Kong's open internet, though remember Hong Kong itself is excluded from <a href="/guides/does-chatgpt-work-in-china.html">ChatGPT and Gemini</a>, so for AI tools pick Japan or your home country. Your home country is still the right region for <a href="/guides/do-us-banking-apps-work-in-china.html">banking</a> sessions. <a href="/">Traveler's VPN</a> switches region anytime.</p>
+
+    <h2>The Shenzhen wrinkles</h2>
+    <ul>
+      <li><strong>The border is a reset button.</strong> A VPN that stops working can be fixed from Hong Kong in an afternoon: cross, update or reinstall, test, cross back. No other mainland city offers that. Nomads based in Shenzhen use it.</li>
+      <li><strong>Huaqiangbei is not a place to buy a VPN.</strong> The electronics market sells everything, and the "VPN routers" on offer are shared, blocklisted, and occasionally malware. Do your setup in Hong Kong instead.</li>
+      <li><strong>Tech campus networks</strong> in Nanshan (Tencent, DJI, the university town) run enterprise gateways that drop unknown tunnels. A private server with an IP nobody has seen passes; the big commercial VPN ranges usually don't.</li>
+      <li><strong>Payments are the most QR-only in China.</strong> Shenzhen invented cashless and barely takes cash; <a href="/guides/how-to-set-up-alipay-as-a-tourist.html">Alipay with your foreign card</a> is mandatory here, not optional. Hong Kong Octopus does not work across the border.</li>
+    </ul>
+
+    <h2>Working remotely from Shenzhen</h2>
+    <p>Foreigners base themselves in Shekou, the old expat enclave with the international schools and the ferry to Hong Kong airport, or in Nanshan near the tech companies, where the coworking chains and the good cafes are. Futian is the CBD with the enterprise spaces. Rent is high, just under Shanghai, and the city is young, fast, and almost entirely Mandarin- and Cantonese-speaking with less English signage than you'd expect fifteen minutes from Hong Kong. Some nomads solve Shenzhen by living in Hong Kong and commuting; the Futian train makes that a real option. The rest of the <a href="/guides/digital-nomad-china.html">nomad setup</a>, police registration, a monthly VPN plan, and a private home IP for the bank, applies unchanged.</p>
+
+    <div class="callout">
+      <p><strong>Coming from Hong Kong for a day?</strong> Read <a href="/guides/do-i-need-a-vpn-in-hong-kong.html">the Hong Kong guide</a> for the crossing itself. The short version: everything works on the Hong Kong side, nothing does on the Shenzhen side, and the only fix is a VPN installed before the train.</p>
+    </div>''',
+  faqs=[
+    ("Does my Hong Kong SIM work in Shenzhen?",
+     "Yes, and better than you'd expect: Hong Kong SIMs roaming on the mainland route data back through Hong Kong, so WhatsApp, Google, and Instagram work on cellular without a VPN. Wifi is still filtered, so you need a VPN for the coworking desk.",
+     "Yes. Roaming Hong Kong SIMs bypass the firewall on cellular. Wifi still needs a VPN."),
+    ("Which VPN server is fastest from Shenzhen?",
+     "Hong Kong, by a wide margin; it's physically next door. Tokyo and Singapore are close behind. For ChatGPT or Gemini pick Japan or your home country, because Hong Kong is excluded by those providers.",
+     "Hong Kong. For ChatGPT or Gemini choose Japan or home, since Hong Kong is excluded."),
+    ("Which border crossing is best for a Shenzhen day trip?",
+     "High-speed rail from West Kowloon to Futian is fastest (about 15 minutes) and lands in the CBD. Lo Wu on the MTR is cheapest. Shenzhen Bay is for road traffic. Immigration on both sides; the firewall starts on the Chinese side.",
+     "High-speed rail West Kowloon to Futian, about 15 minutes. Lo Wu is cheapest."),
+    ("Can I fix a broken VPN by going to Hong Kong?",
+     "Yes. Everything that's blocked on the mainland (app stores, provider websites, payment pages) works in Hong Kong, so a Shenzhen-based traveler can cross, reinstall or update, test, and return the same day. It's the one mainland city with a reset button.",
+     "Yes. Cross to Hong Kong, reinstall or update, test, and return the same day."),
+  ],
+  related=['do-i-need-a-vpn-in-hong-kong', 'digital-nomad-china', 'vpn-for-guangzhou'],
+  cta_h2='Hong Kong next door, <span class="accent">on a server only you use.</span>',
+  cta_sub=CITY_SUB,
+))
+
+SERVICES.append(dict(
+  slug='vpn-for-guangzhou', date='2026-09-11', eyebrow='Guangzhou guide · Updated September 2026',
+  page_title='VPN for Guangzhou: do you need one, and which works (2026)',
+  meta_desc="Yes. Guangzhou is the trading capital of the south and fully behind the Great Firewall. What's blocked, Baiyun airport wifi, the Canton Fair weeks when everything is full, buying a SIM, the fastest server region (Hong Kong is 48 minutes away), and where remote workers base themselves.",
+  og_title='Do I need a VPN in Guangzhou? Yes, and plan around the Canton Fair.',
+  og_desc="Baiyun wifi, SIM stores, the Canton Fair crush, Hong Kong as the fast exit, and Tianhe versus Zhujiang New Town for remote work.",
+  h1='Do I need a VPN in Guangzhou?',
+  answer="<strong>Yes.</strong> Guangzhou is the mainland's trading hub, 48 minutes from Hong Kong by high-speed rail, and every network in it, from Baiyun airport to the hotel next to the Canton Fair complex, is behind the firewall. WhatsApp is the app that hurts most here, because Guangzhou's trading community runs on it, and it fails on arrival like everywhere else. The fix is the same as the rest of China with one local twist: the Canton Fair, in spring and autumn, fills every hotel and every coworking desk with buyers who all discovered this at the same time. Install the VPN before you land, choose Hong Kong as the region, and link Alipay.",
+  answer_plain="Yes. Guangzhou is fully behind the Great Firewall; WhatsApp, Google, Instagram, and Slack fail on every network including Baiyun airport and the hotels around the Canton Fair complex. Install a VPN before arrival and pick a Hong Kong server, which is 48 minutes away by rail and the lowest-latency exit.",
+  article_desc="Guangzhou is fully behind the firewall. Baiyun airport wifi, the Canton Fair weeks, SIM stores, the fastest server region, and where remote workers work.",
+  body='''    <h2>Landing: Baiyun (CAN) and the rail from Hong Kong</h2>
+    <p>Baiyun's free wifi wants an SMS code like every mainland airport, and the firewall is live the moment you connect. Metro Line 3 runs from the terminals into Tianhe with Alipay's transit code. Many visitors instead take the high-speed rail from Hong Kong's West Kowloon to Guangzhou South in about 48 minutes; immigration is at West Kowloon, and the Chinese side of that hall is where your apps stop. If you're routing through Hong Kong, do the VPN install and test there, where everything still loads.</p>
+
+    <h2>Getting a SIM and getting online</h2>
+    <p>China Unicom and China Mobile stores around Tianhe's Tiyu Xilu and the Beijing Road pedestrian street handle foreign passports; airport counters exist and charge more. Guangzhou's trading districts have a parallel economy of unofficial SIM sellers around Xiaobei and the wholesale markets; skip them, because real-name registration means an unregistered SIM can be cut off without warning. As everywhere, the local SIM is inside the firewall, a roaming foreign eSIM bypasses it on cellular, and a VPN covers wifi.</p>
+
+    <h2>Which server region from Guangzhou</h2>
+    <p><strong>Hong Kong</strong>, which is close enough that a Hong Kong server feels local; Singapore and Tokyo are the fallbacks. Traders doing WhatsApp calls with suppliers all day want the lowest latency they can get, and Hong Kong delivers it. Switch to your home country for <a href="/guides/do-us-banking-apps-work-in-china.html">banking</a> and payment-platform logins, which flag a Chinese IP fast and a shared VPN exit almost as fast. <a href="/">Traveler's VPN</a>'s region switch is a tap, and the private IP is the part that keeps PayPal and your bank calm across a long trading trip.</p>
+
+    <h2>The Guangzhou wrinkles</h2>
+    <ul>
+      <li><strong>The Canton Fair.</strong> Two sessions a year, roughly mid-April to early May and mid-October to early November, each in three phases. Hotels near Pazhou triple in price, coworking desks fill, and the fair's own wifi is filtered like everywhere else. Book early and arrive with the VPN tested.</li>
+      <li><strong>WhatsApp is the business line.</strong> Guangzhou's export trade runs on WhatsApp with overseas buyers and WeChat with local factories, at the same time, all day. That is precisely the case for split routing: WeChat direct, WhatsApp through the tunnel, no toggling.</li>
+      <li><strong>Cantonese, not Mandarin.</strong> Doesn't affect the firewall, does affect the taxi. Apple Maps works without a VPN and is accurate; keep addresses in Chinese characters.</li>
+      <li><strong>Payments:</strong> the wholesale markets take Alipay and WeChat Pay and mostly nothing else. <a href="/guides/how-to-set-up-alipay-as-a-tourist.html">Link your foreign card before you fly</a>, and note the 3% fee above ¥200 per transaction when you're moving trade-sized sums.</li>
+    </ul>
+
+    <h2>Working remotely from Guangzhou</h2>
+    <p>Foreigners base themselves in Tianhe and Zhujiang New Town, the CBD with the coworking chains, and in the quieter Liwan and Shamian Island areas for old-Guangzhou charm. Rent is meaningfully cheaper than Shenzhen or Shanghai, the food is the best in the country, and the trading community means you're never the only foreigner in the cafe. Guangzhou nomads tend to be trade-adjacent: sourcing agents, e-commerce sellers, product designers. The standard <a href="/guides/digital-nomad-china.html">nomad setup</a> applies: police registration within 24 hours, Alipay for everything, a monthly VPN plan, a private home IP for the bank, and Hong Kong 48 minutes away when anything needs a reset.</p>
+
+    <div class="callout">
+      <p><strong>Pairing Guangzhou with Shenzhen?</strong> They're 30 minutes apart by rail and both fully behind the firewall. <a href="/guides/vpn-for-shenzhen.html">The Shenzhen guide</a> covers the Hong Kong SIM trick, which works in Guangzhou too.</p>
+    </div>''',
+  faqs=[
+    ("Does WhatsApp work in Guangzhou?",
+     "No, not on any Guangzhou network, including the Canton Fair complex and the hotels around it. It works through a VPN installed before arrival, or on a foreign SIM roaming on cellular. Guangzhou's trade runs on WhatsApp, so set this up before you fly.",
+     "No. Install a VPN before arrival or use a foreign SIM roaming on cellular."),
+    ("Which VPN server is fastest from Guangzhou?",
+     "Hong Kong, which is 48 minutes away by rail and feels like a local connection. Singapore and Tokyo are the fallbacks. Switch to your home country for banking logins.",
+     "Hong Kong. Singapore and Tokyo as fallbacks; home country for banking."),
+    ("Is the internet different during the Canton Fair?",
+     "The block list doesn't change, but the fair's wifi and the hotels around Pazhou are slow under load, and shared commercial VPN exits are more crowded. A private server with an unshared IP avoids the crowd. Book everything early.",
+     "Same blocks, more congestion. A private server avoids the crowded shared exits."),
+    ("Can I buy a SIM from the market sellers in Guangzhou?",
+     "Don't. China requires real-name registration, and SIMs sold outside official stores can be cut off without notice. Use China Unicom or China Mobile with your passport. The local SIM is behind the firewall either way; pair it with a VPN.",
+     "No. Use official carrier stores with your passport, and pair the SIM with a VPN."),
+  ],
+  related=['digital-nomad-china', 'vpn-for-shenzhen', 'does-whatsapp-work-in-china'],
+  cta_h2='WeChat direct, WhatsApp tunneled, <span class="accent">all day, no toggling.</span>',
+  cta_sub=CITY_SUB,
+))
+
+SERVICES.append(dict(
+  slug='vpn-for-chengdu', date='2026-09-11', eyebrow='Chengdu guide · Updated September 2026',
+  page_title='VPN for Chengdu: do you need one, and which works (2026)',
+  meta_desc="Yes. Chengdu is the digital nomad favorite in China and fully behind the Great Firewall, with inland latency to plan for. What's blocked, Tianfu and Shuangliu airport wifi, SIM stores, the fastest server regions from the southwest, and the neighborhoods remote workers pick.",
+  og_title='Do I need a VPN in Chengdu? Yes, and pick the region for inland latency.',
+  og_desc="Tianfu and Shuangliu wifi, SIM stores, why Hong Kong and Singapore beat Tokyo from the southwest, and the tea-house neighborhoods nomads work from.",
+  h1='Do I need a VPN in Chengdu?',
+  answer="<strong>Yes.</strong> Chengdu is the city nomads recommend to each other, for the rent, the food, the pace, and the cafe culture, and it sits behind the same firewall as everywhere else: WhatsApp, Google, Instagram, Slack, and Notion fail on every Chengdu network. The Chengdu-specific problem is geography. The city is 1,500 kilometers inland from the coast, so every foreign exit is farther away than from Shanghai or Shenzhen, and a badly chosen server region turns a Zoom call into a slideshow. Install the VPN before you fly, pick Hong Kong or Singapore, and Chengdu delivers on the reputation.",
+  answer_plain="Yes. Chengdu is fully behind the Great Firewall; WhatsApp, Google, Instagram, Slack, and Notion fail on every network. Being 1,500 kilometers inland, Chengdu has higher latency to any foreign server, so region choice matters: Hong Kong or Singapore work best. Install a VPN before arrival.",
+  article_desc="Chengdu, the nomad favorite, is fully behind the firewall with inland latency to plan for. Airport wifi, SIM stores, the best server regions, and where remote workers work.",
+  body='''    <h2>Landing: Tianfu (TFU) and Shuangliu (CTU)</h2>
+    <p>Most international flights now use Tianfu, an hour southeast of the center; Shuangliu is closer and handles the rest. Both have SMS-gated free wifi and the firewall starts on it. Metro Line 18 runs from Tianfu into the city and Line 10 from Shuangliu, both with Alipay's transit code; Didi from Tianfu takes a while and costs accordingly. Chengdu is also a major high-speed rail hub, with Chongqing about an hour and a half away and Xi'an under four hours, all bookable with a passport through Trip.com or the 12306 app.</p>
+
+    <h2>Getting a SIM and getting online</h2>
+    <p>China Unicom and China Mobile stores around Chunxi Road and Taikoo Li register foreign passports; the process is the same twenty minutes as anywhere. Chengdu's cafes are the most laptop-friendly in China and nearly all of them gate wifi behind a Chinese number, which is the practical reason to get the local SIM on day one. The local SIM is inside the firewall; a roaming foreign eSIM bypasses it on cellular with a cap; the VPN handles the cafe wifi. <a href="/guides/esim-or-vpn-for-china.html">The eSIM guide</a> has the pairing.</p>
+
+    <h2>Which server region from Chengdu</h2>
+    <p>This is where Chengdu differs from the coastal cities. Traffic from the southwest leaves the country through the same coastal gateways, so every foreign exit adds the inland hop first. In practice <strong>Hong Kong and Singapore</strong> perform best and most consistently; Tokyo is a step behind, and a US or European exit is fine for email and browsing but noticeable on calls. Use your home country for <a href="/guides/do-us-banking-apps-work-in-china.html">banking</a> and streaming sessions and switch back for work. <a href="/">Traveler's VPN</a> changes region in a tap, which from Chengdu you'll do more often than from Shanghai.</p>
+
+    <h2>The Chengdu wrinkles</h2>
+    <ul>
+      <li><strong>Latency is the whole game.</strong> Two things reduce it: the right region, and not dragging local traffic through the tunnel. A single-switch VPN sends Meituan, Didi, and your Chengdu bank app through Hong Kong and back; per-app routing keeps them direct while only the blocked apps travel. On an inland connection that difference is the one you feel.</li>
+      <li><strong>Panda base, Leshan, Jiuzhaigou, and the mountains</strong> have thin cellular. Download Apple Maps offline and your tickets before leaving the city. The Tibetan-plateau side of Sichuan (Kangding and beyond) has heavier filtering and occasional network slowdowns; plan work days in the city.</li>
+      <li><strong>Sichuan's cafe culture is real, and so are the SMS gates.</strong> Almost every cafe wifi wants a Chinese number. It's the biggest quality-of-life reason to get a local SIM.</li>
+      <li><strong>Google Maps is offset, Apple Maps isn't.</strong> Chengdu's ring roads are where the <a href="/guides/does-google-maps-work-in-china.html">coordinate shift</a> sends you to the wrong exit.</li>
+    </ul>
+
+    <h2>Working remotely from Chengdu</h2>
+    <p>The neighborhoods nomads pick: the Taikoo Li and Chunxi Road center for cafes and coworking, Yulin and Tongzilin to the south for the older expat scene and cheaper flats, and the Tianfu Software Park corridor if you want an enterprise-style desk. Tea houses in People's Park are a Chengdu institution and a genuinely fine place to work an afternoon. Rent runs at roughly half of Shanghai's, the food is spicy and cheap, and the pace is the reason people stay past their original plan. The standard <a href="/guides/digital-nomad-china.html">nomad setup</a> applies: police registration within 24 hours (Airbnb hosts here often walk you to the station), Alipay for everything, a monthly VPN plan, and a private home IP so your bank stays quiet.</p>
+
+    <div class="callout">
+      <p><strong>Chengdu in one line:</strong> the best mainland city to spend a season in, on a connection that rewards choosing the region carefully. Hong Kong or Singapore, per-app routing, and a server nobody shares.</p>
+    </div>''',
+  faqs=[
+    ("Why is my VPN slower in Chengdu than in Shanghai?",
+     "Geography. Chengdu is 1,500 kilometers inland and all international traffic exits through the coast first, adding latency to every foreign server. Pick Hong Kong or Singapore, and use per-app routing so local apps don't take the long way round.",
+     "Chengdu is far inland; all traffic exits through the coast. Pick Hong Kong or Singapore and keep local apps direct."),
+    ("Which VPN server is fastest from Chengdu?",
+     "Hong Kong and Singapore, consistently. Tokyo is a step behind. Use a US or European region only for banking or streaming sessions where a home IP matters more than latency.",
+     "Hong Kong and Singapore. Tokyo is a step behind; home-country regions only for banking or streaming."),
+    ("Is Chengdu good for digital nomads?",
+     "It's the most-recommended mainland base: rent at about half of Shanghai's, a real cafe and tea-house culture, excellent food, and a slower pace. The trade-offs are inland latency for calls and less English than the coastal cities. The connectivity setup is the same as anywhere in China.",
+     "Yes: cheap rent, cafe culture, and a slower pace. Plan for inland latency and less English."),
+    ("Does cafe wifi in Chengdu need a Chinese phone number?",
+     "Almost always. The captive portal sends an SMS code, and foreign numbers work inconsistently. A local SIM from China Unicom or China Mobile solves it on day one. The wifi is behind the firewall, so you still need the VPN on it.",
+     "Almost always. Get a local SIM on day one, and use the VPN on the wifi."),
+  ],
+  related=['digital-nomad-china', 'does-slack-work-in-china', 'vpn-for-shanghai'],
+  cta_h2='Inland latency, <span class="accent">handled by routing only what needs the tunnel.</span>',
+  cta_sub=CITY_SUB,
+))
+
+SERVICES.append(dict(
+  slug='vpn-for-hangzhou', date='2026-09-11', eyebrow='Hangzhou guide · Updated September 2026',
+  page_title='VPN for Hangzhou: do you need one, and which works (2026)',
+  meta_desc="Yes. Hangzhou is Alibaba's hometown, the most QR-payment-friendly city in China, an hour from Shanghai, and fully behind the Great Firewall. What's blocked, Xiaoshan airport wifi, SIM stores, the fastest server regions, and where remote workers base themselves around West Lake and Binjiang.",
+  og_title='Do I need a VPN in Hangzhou? Yes, in the city that invented Alipay.',
+  og_desc="Xiaoshan wifi, the Alipay advantage, the 45-minute rail to Shanghai, Tokyo and Hong Kong exits, and West Lake versus Binjiang for remote work.",
+  h1='Do I need a VPN in Hangzhou?',
+  answer="<strong>Yes.</strong> Hangzhou is where Alibaba and Alipay were born, which makes it the easiest city in China to pay in and exactly as blocked as any other: WhatsApp, Google, Instagram, Gmail, and Slack fail on every Hangzhou network, from Xiaoshan airport to the cafes around West Lake. It's 45 minutes from Shanghai by high-speed rail, shares Shanghai's coastal latency to Japan and Hong Kong, and rents for a lot less. Install the VPN before you land, link Alipay (you'll use it more here than anywhere), and choose Tokyo or Hong Kong as the region.",
+  answer_plain="Yes. Hangzhou is fully behind the Great Firewall; WhatsApp, Google, Instagram, Gmail, and Slack fail on every network. It's Alibaba's hometown and the most QR-payment-friendly city in China, 45 minutes from Shanghai by rail, with coastal latency to Tokyo and Hong Kong servers. Install a VPN before arrival.",
+  article_desc="Hangzhou, Alibaba's hometown, is fully behind the firewall. Airport wifi, the Alipay advantage, the Shanghai rail link, server regions, and where remote workers work.",
+  body='''    <h2>Landing: Xiaoshan (HGH) or the train from Shanghai</h2>
+    <p>Xiaoshan airport has free SMS-gated wifi and the firewall is live on it; Metro Lines 1 and 7 reach the center and take Alipay's transit code. Most foreign visitors arrive by rail instead: Shanghai Hongqiao to Hangzhou East is about 45 minutes, with trains every few minutes through the day, bookable on Trip.com or 12306 with a passport. Either way, the setup you did at home is the only setup you'll have; nothing installs once you're on a Hangzhou network.</p>
+
+    <h2>Getting a SIM and getting online</h2>
+    <p>China Mobile and China Unicom stores around Wulin Square and Longxiangqiao register foreigners with a passport in twenty minutes. Hangzhou's cafes, especially around West Lake and in the old Hefang Street area, want a Chinese number for wifi like everywhere else. Local SIM inside the firewall, roaming foreign eSIM bypassing it on cellular with a cap, VPN for the wifi: the pairing is the same as the rest of China and <a href="/guides/esim-or-vpn-for-china.html">explained here</a>.</p>
+
+    <h2>Which server region from Hangzhou</h2>
+    <p>Hangzhou shares Shanghai's coastal geography, so <strong>Tokyo and Hong Kong</strong> are the low-latency exits, with Singapore close behind. Your home country is the right region when you need a clean IP for <a href="/guides/do-us-banking-apps-work-in-china.html">banking</a> or home streaming, and the wrong one for a video call. <a href="/">Traveler's VPN</a> switches in a tap.</p>
+
+    <h2>The Hangzhou wrinkles</h2>
+    <ul>
+      <li><strong>The Alipay advantage.</strong> Hangzhou is Alipay's headquarters city and the place where cashless went furthest first: buses, bike-share, temple tickets, tea plantations in Longjing, and the West Lake boats all run through it, and the foreign-card flow works everywhere. <a href="/guides/how-to-set-up-alipay-as-a-tourist.html">Set it up before you fly</a>; you'll use it dozens of times a day.</li>
+      <li><strong>Alibaba's ecosystem is local, and so are its rules.</strong> Taobao, Ele.me, Fliggy, and Amap all work without a VPN and slow down if you drag them through one. Per-app routing keeps them direct while Slack and Gmail tunnel, which on a single-switch VPN means toggling every time you order lunch.</li>
+      <li><strong>Tech campus networks</strong> at Alibaba's Xixi campus, in Binjiang, and around the Future Sci-Tech City in Yuhang run enterprise gateways that drop unknown tunnels. A private server with an unshared IP passes where commercial VPN ranges are already listed.</li>
+      <li><strong>West Lake on a weekend</strong> has cellular congestion to match the crowds; the VPN isn't the bottleneck, the tower is. Work from the cafe, not the lakeside.</li>
+    </ul>
+
+    <h2>Working remotely from Hangzhou</h2>
+    <p>Remote workers base themselves in three places: the West Lake and Wulin districts for the cafes and the scenery, Binjiang across the river for the tech coworking spaces, and Yuhang's Future Sci-Tech City and Dream Town for the startup scene near Alibaba. Rent is well below Shanghai's, the city is green and bikeable, and Shanghai is close enough to visit for a meeting and be home for dinner. Hangzhou nomads tend to be e-commerce people, for obvious reasons. The standard <a href="/guides/digital-nomad-china.html">nomad setup</a> applies: police registration within 24 hours, a monthly VPN plan, and a private home IP for the bank.</p>
+
+    <div class="callout">
+      <p><strong>Doing Shanghai and Hangzhou together?</strong> They're 45 minutes apart and identical on the firewall. <a href="/guides/vpn-for-shanghai.html">The Shanghai guide</a> covers Pudong and Hongqiao arrivals; the same VPN region works for both.</p>
+    </div>''',
+  faqs=[
+    ("Is Hangzhou less blocked because Alibaba is there?",
+     "No. The block list is national and Hangzhou is fully behind it. What Alibaba's presence changes is the local ecosystem: Alipay, Taobao, Ele.me, and Amap all work without a VPN and are the most polished anywhere, and the city is the most cashless in China.",
+     "No. Same national block list. Alibaba's presence just makes the local apps and payments unusually good."),
+    ("Which VPN server is fastest from Hangzhou?",
+     "Tokyo and Hong Kong, then Singapore; Hangzhou shares Shanghai's coastal cables. Use your home-country region only for banking or streaming sessions.",
+     "Tokyo and Hong Kong, then Singapore. Home country only for banking or streaming."),
+    ("How do I get from Shanghai to Hangzhou?",
+     "High-speed rail from Shanghai Hongqiao to Hangzhou East, about 45 minutes, with departures every few minutes. Book on Trip.com or the 12306 app with your passport. Train wifi is minimal; cellular plus VPN is the working setup on board.",
+     "High-speed rail from Shanghai Hongqiao, about 45 minutes. Book with your passport on Trip.com or 12306."),
+    ("Does Alipay work with a foreign card in Hangzhou?",
+     "Better than anywhere. Hangzhou is Alipay's home city and every bus, bike, boat, and tea house takes it. Link your foreign card before you fly; a 3% fee applies above ¥200 per transaction, and the 2024 caps are generous.",
+     "Yes, everywhere. Link your foreign card before you fly; 3% fee above ¥200."),
+  ],
+  related=['digital-nomad-china', 'vpn-for-shanghai', 'how-to-set-up-alipay-as-a-tourist'],
+  cta_h2='Alipay direct, <span class="accent">Slack tunneled, nothing to toggle.</span>',
+  cta_sub=CITY_SUB,
+))
 
 # ---- generate ----
 EXISTING = {
