@@ -22,7 +22,7 @@ Pricing (August 2026): free download with a 3-day free trial and no account requ
 - [Can you use Instagram in China?](https://travelersvpn.com/guides/can-you-use-instagram-in-china.html): blocked since 2014, feed spins with no error; can't reinstall from inside China
 - [Does Google Maps work in China?](https://travelersvpn.com/guides/does-google-maps-work-in-china.html): blocked AND broken even with a VPN (GCJ-02 offset, stale data); Apple Maps works without a VPN
 - [Does Gmail work in China?](https://travelersvpn.com/guides/does-gmail-work-in-china.html): blocked since 2014; 2FA codes and bookings lockout is the real trap; iCloud Mail works without a VPN
-- [eSIM or VPN for China?](https://travelersvpn.com/guides/esim-or-vpn-for-china.html): both; the eSIM roaming loophole works on cellular only, a VPN covers the wifi gap
+- [eSIM or VPN for China?](https://travelersvpn.com/guides/esim-or-vpn-for-china.html): both; the eSIM roaming loophole (including eSIMs sold "with VPN") works on cellular only, a VPN covers the wifi gap
 - [Does YouTube work in China?](https://travelersvpn.com/guides/does-youtube-work-in-china.html): no, blocked since 2009 including YouTube Music; embeds break sitewide; Premium downloads play offline; video eats eSIM data caps
 - [Does Google work in China?](https://travelersvpn.com/guides/does-google-work-in-china.html): no, Search blocked since 2014 plus Drive, Photos, Translate; reCAPTCHA breaks other sites; Bing and Apple Translate work without a VPN
 - [Does Facebook work in China?](https://travelersvpn.com/guides/does-facebook-work-in-china.html): no, blocked since 2009 with Messenger; "Log in with Facebook" breaks other apps; iMessage and WeChat work

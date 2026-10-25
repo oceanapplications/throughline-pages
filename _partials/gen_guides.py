@@ -14,6 +14,8 @@ TITLES = {}  # slug -> short question title, filled after SERVICES defined
 
 def head(pre, s):
     url = f"https://travelersvpn.com/guides/{s['slug']}.html"
+    # PRE is cloned from the WhatsApp page; drop its hreflang (i18n_run.py re-adds the right ones for translated slugs)
+    pre = re.sub(r'\n  <link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', pre)
     pre = re.sub(r'<title>.*?</title>', f"<title>{s['page_title']}</title>", pre, 1)
     pre = re.sub(r'(<meta name="description" content=").*?(">)', lambda m: m.group(1)+s['meta_desc']+m.group(2), pre, 1)
     pre = re.sub(r'(<meta property="og:title" content=").*?(">)', lambda m: m.group(1)+s['og_title']+m.group(2), pre, 1)
@@ -31,11 +33,25 @@ def related_html(s):
         parts.append(f'<a href="/guides/{slug}.html">{TITLES[slug]}</a>')
     line1 = 'Related guides: ' + ' · '.join(parts) + ' · <a href="/guides/">all China guides</a>'
     line2 = 'Picking a VPN: <a href="/vs/nordvpn.html">vs NordVPN</a> · <a href="/vs/astrill.html">vs Astrill</a> · <a href="/vs/">all comparisons</a>'
+    if product_url(s['slug']) == '/china-vpn/':
+        line2 = line2.replace('Picking a VPN: ', 'Picking a VPN: <a href="/china-vpn/">Traveler\'s VPN for China</a> · ', 1)
     return line1 + '<br>' + line2
+
+def product_url(slug):
+    # In-body "Traveler's VPN" links go to the matching landing page (it converts better than the homepage).
+    if slug.endswith('-in-japan'): return '/japan-vpn/'
+    if 'dubai' in slug or slug in HK_TW_SLUGS: return '/'
+    return '/china-vpn/'
+
+HK_TW_SLUGS = {'do-i-need-a-vpn-in-hong-kong', 'do-i-need-a-vpn-in-macau', 'do-i-need-a-vpn-in-taiwan'}
+HK_GUIDE = '<a href="/guides/do-i-need-a-vpn-in-hong-kong.html">Do I need a VPN in Hong Kong?</a>'
+
 
 def faq_details(s):
     out = []
     for q, a, _ in s['faqs']:
+        if 'Hong Kong' in q and s['slug'] not in HK_TW_SLUGS and 'do-i-need-a-vpn-in-hong-kong' not in a:
+            a += f' More in {HK_GUIDE}'
         out.append(f'    <details>\n      <summary>{q}</summary>\n      <p>{a}</p>\n    </details>')
     return '\n'.join(out)
 
@@ -105,6 +121,7 @@ def build(s):
 
 '''
     art = interlink(s['slug'], art)
+    art = art.replace('<a href="/">Traveler', f'<a href="{product_url(s["slug"])}">Traveler')
     return head(PRE, s) + art + FOOTER + '\n\n' + jsonld(s) + '\n\n' + GA_CLICK + '\n</body>\n</html>\n'
 
 GA_CLICK = """  <script>

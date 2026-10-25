@@ -3,6 +3,7 @@ import json, re, os, sys
 
 SRC = open('guides/does-whatsapp-work-in-china.html').read()
 PRE = SRC.split('  <article>')[0]
+PRE = re.sub(r'\n  <link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', PRE)  # WhatsApp's own hreflang; build() adds the right set
 fstart = SRC.index('  <footer>'); fend = SRC.index('</footer>') + len('</footer>')
 FOOTER = SRC[fstart:fend]
 BADGE = '<a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>'

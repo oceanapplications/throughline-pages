@@ -80,7 +80,7 @@ for lg, pages in LANGS.items():
 t = open('guides/index.html').read()
 t = re.sub(r'\n  <link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', t)
 t = re.sub(r'<link rel="canonical" href="https://travelersvpn.com/guides/">', '<link rel="canonical" href="https://travelersvpn.com/guides/">\n'+hub_hreflangs(), t, 1)
-if 'Guías en español' not in t:
+if 'class="more">Also in:' not in t:
     t = t.replace('<p class="more">Also:', '<p class="more">Also in: <a href="/ja/guides/">日本語</a> · <a href="/ko/guides/">한국어</a> · <a href="/es/guides/">Español</a></p>\n      <p class="more">Also:', 1)
 open('guides/index.html','w').write(t)
 json.dump({k: sorted(v) for k,v in lang_map.items()}, open(_os.path.join(HERE,'lang_map.json'),'w'))
