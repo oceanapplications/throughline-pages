@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-30DPQBZDT0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-30DPQBZDT0');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Will my apps work in China? Free app checker (2026)</title>
+  <meta name="description" content="Pick the apps you rely on and see which ones work in mainland China, which are blocked, and what to set up before you fly. 55 apps, free, no signup.">
+  <meta property="og:title" content="Will my apps work in China? Check yours before you fly.">
+  <meta property="og:description" content="A free checker covering 55 apps: what is blocked in mainland China, what still works, and your pre-trip to-do list.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://travelersvpn.com/tools/china-app-checker/">
+  <meta property="og:image" content="https://travelersvpn.com/assets/og/china-app-checker.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://travelersvpn.com/tools/china-app-checker/">
+  <link rel="icon" type="image/png" href="/assets/icon-512.png">
+  <style>
+    :root {
+      --bg: #07122B;
+      --bg-2: #0B1B3D;
+      --surface: #0E1E45;
+      --border: #1E2C50;
+      --text: #F4F7FB;
+      --text-dim: #9FB0D1;
+      --cyan: #7DE0F2;
+      --cyan-2: #5BC9E0;
+      --green: #4ADE80;
+      --red: #FF6B6B;
+      --radius: 16px;
+      --maxw: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+    nav.top {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: saturate(140%) blur(14px);
+      background: rgba(7, 18, 43, 0.75);
+      border-bottom: 1px solid var(--border);
+    }
+    nav.top .container { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    nav.top .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.3px; color: var(--text); }
+    nav.top .brand img { width: 28px; height: 28px; border-radius: 7px; }
+    nav.top .links a { color: var(--text-dim); margin-left: 22px; font-size: 14px; font-weight: 500; }
+    nav.top .links a:hover { color: var(--text); text-decoration: none; }
+    nav.top .cta { background: var(--cyan); color: #062041 !important; padding: 8px 14px; border-radius: 10px; font-weight: 700; }
+    nav.top .cta:hover { text-decoration: none; background: var(--cyan-2); }
+
+    article { max-width: 760px; margin: 0 auto; padding: 72px 24px 40px; }
+    .eyebrow {
+      display: inline-block; padding: 6px 12px; border-radius: 999px;
+      background: rgba(125, 224, 242, 0.12); color: var(--cyan);
+      font-size: 13px; font-weight: 600; letter-spacing: 0.2px;
+      border: 1px solid rgba(125, 224, 242, 0.2);
+    }
+    article h1 { font-size: clamp(32px, 5vw, 50px); line-height: 1.08; letter-spacing: -1.5px; font-weight: 800; margin: 20px 0 14px; }
+    article .byline { font-size: 13.5px; color: #6E7FA0; margin-bottom: 28px; }
+    .answer {
+      background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--cyan);
+      border-radius: 12px; padding: 18px 22px; margin: 0 0 34px;
+    }
+    .answer p { margin: 0; font-size: 17.5px; color: var(--text); }
+    article h2 { font-size: 26px; letter-spacing: -0.6px; margin: 40px 0 12px; font-weight: 800; }
+    article h2 .accent { color: var(--cyan); }
+    article p, article li { color: var(--text-dim); font-size: 16.5px; }
+    article ul, article ol { padding-left: 22px; }
+    article li { margin: 8px 0; }
+    article strong { color: var(--text); }
+    .callout {
+      background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--cyan);
+      border-radius: 12px; padding: 16px 20px; margin: 24px 0;
+    }
+    .callout p { margin: 0; font-size: 15.5px; }
+    details {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px 22px; margin-bottom: 10px;
+    }
+    details summary {
+      cursor: pointer; font-weight: 600; font-size: 16px; color: var(--text);
+      list-style: none; display: flex; justify-content: space-between; align-items: center;
+    }
+    details summary::after { content: "+"; color: var(--cyan); font-size: 22px; line-height: 1; }
+    details[open] summary::after { content: "−"; }
+    details p { color: var(--text-dim); margin: 12px 0 0; font-size: 15px; }
+    .related { color: var(--text-dim); font-size: 15px; margin-top: 34px; }
+
+    .cta-band { text-align: center; padding: 40px 24px 88px; max-width: 760px; margin: 0 auto; }
+    .cta-band h2 { font-size: clamp(26px, 4vw, 36px); letter-spacing: -1px; font-weight: 800; margin: 0 0 12px; }
+    .cta-band h2 .accent { color: var(--cyan); }
+    .cta-band .sub { color: var(--text-dim); font-size: 17px; margin: 0 0 24px; }
+    .store-badge { display: inline-block; }
+    .store-badge img { height: 56px; width: auto; display: block; margin: 0 auto; }
+    .cta-band .meta { margin-top: 16px; color: var(--text-dim); font-size: 14px; }
+
+    footer { border-top: 1px solid var(--border); padding: 48px 0 64px; color: var(--text-dim); font-size: 14px; }
+    footer .container { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    footer .footer-brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; }
+    footer .footer-brand img { width: 24px; height: 24px; border-radius: 6px; }
+    footer .links a { color: var(--text-dim); margin-left: 18px; }
+    footer .links a:hover { color: var(--text); }
+    footer .small { display: block; margin-top: 14px; color: #6E7FA0; font-size: 12px; }
+    @media (max-width: 640px) { nav.top .links a:not(.cta) { display: none; } }
+      footer .store-badge { display: inline-block; margin-top: 16px; }
+    footer .store-badge img { height: 40px; width: auto; display: block; }
+
+    .checker { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; margin: 0 0 30px; }
+    .checker label { display: block; font-weight: 700; color: var(--text); margin-bottom: 10px; }
+    .checker input {
+      width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 16px; font-family: inherit;
+    }
+    .checker input:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .chip {
+      padding: 7px 13px; border-radius: 999px; border: 1px solid var(--border); background: transparent;
+      color: var(--text-dim); font-size: 14px; font-family: inherit; cursor: pointer;
+    }
+    .chip:hover { color: var(--text); border-color: var(--cyan); }
+    .chip[aria-pressed="true"] { background: rgba(125, 224, 242, 0.14); border-color: var(--cyan); color: var(--text); }
+    .chip[aria-pressed="true"]::after { content: " ×"; }
+    #matches:empty, #picked:empty { display: none; }
+    #nomatch { color: var(--text-dim); font-size: 15px; margin: 12px 0 0; }
+    .hint { color: var(--text-dim); font-size: 14px; margin: 14px 0 0; }
+    #results { margin: 0 0 34px; }
+    .summary { font-size: 19px; font-weight: 700; color: var(--text); margin: 0 0 14px; }
+    .result {
+      background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--tone);
+      border-radius: 12px; padding: 14px 18px; margin-bottom: 10px;
+    }
+    .result h3 { margin: 0 0 4px; font-size: 16.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+    .result p { margin: 0; font-size: 15px; color: var(--text-dim); }
+    .plan { margin: 22px 0 0; padding: 0; list-style: none; counter-reset: step; }
+    .plan li { counter-increment: step; position: relative; padding-left: 36px; margin: 12px 0; font-size: 15.5px; }
+    .plan li::before {
+      content: counter(step); position: absolute; left: 0; top: 1px; width: 24px; height: 24px; border-radius: 50%;
+      background: rgba(125, 224, 242, 0.14); color: var(--cyan); font-size: 13px; font-weight: 700; text-align: center; line-height: 24px;
+    }
+    .share { margin-top: 18px; padding: 9px 15px; border-radius: 10px; border: 1px solid var(--border); background: transparent; color: var(--cyan); font: inherit; font-size: 14.5px; cursor: pointer; }
+    .share:hover { border-color: var(--cyan); }
+    .tag { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12.5px; font-weight: 700; white-space: nowrap; }
+    .tone-red { --tone: var(--red); } .tone-amber { --tone: #F5C26B; } .tone-green { --tone: var(--green); }
+    .tag.tone-red { color: var(--red); background: rgba(255, 107, 107, 0.13); }
+    .tag.tone-amber { color: #F5C26B; background: rgba(245, 194, 107, 0.13); }
+    .tag.tone-green { color: var(--green); background: rgba(74, 222, 128, 0.13); }
+    .table-wrap { overflow-x: auto; margin: 10px 0 26px; }
+    table.apps { width: 100%; border-collapse: collapse; font-size: 15px; }
+    table.apps th, table.apps td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--border); vertical-align: top; color: var(--text-dim); }
+    table.apps th { color: var(--text); font-size: 13px; }
+    table.apps td:first-child { min-width: 130px; } table.apps td:nth-child(2) { white-space: nowrap; }
+    article h3.group { font-size: 18px; margin: 26px 0 4px; color: var(--text); }
+    @media (max-width: 640px) {
+      table.apps thead { display: none; }
+      table.apps tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--border); }
+      table.apps td { border: 0; padding: 0; }
+      table.apps td:first-child { min-width: 0; display: inline-block; margin-right: 8px; }
+      table.apps td:nth-child(2) { display: inline-block; }
+      table.apps td:nth-child(3) { display: block; margin-top: 4px; }
+    }
+    pre.snippet { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; overflow-x: auto; font-size: 13.5px; color: var(--text-dim); white-space: pre-wrap; word-break: break-word; }
+  </style>
+</head>
+<body>
+
+  <nav class="top">
+    <div class="container">
+      <a href="/" class="brand">
+        <img src="/assets/icon-512.png" alt="">
+        Traveler's VPN
+      </a>
+      <div class="links">
+        <a href="/#why">Why</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/vs/">Compare</a>
+        <a href="/guides/">Guides</a>
+        <a href="/support.html">Support</a>
+        <a href="https://apps.apple.com/us/app/travelers-vpn/id6764288591" class="cta">Get the app</a>
+      </div>
+    </div>
+  </nav>
+
+  <article>
+    <span class="eyebrow">Free tool · Updated October 2026</span>
+    <h1>Will my apps work in China?</h1>
+    <p class="byline">Mainland China only · 55 apps · No signup · Published by Traveler's VPN, a VPN for travelers</p>
+
+    <div class="checker">
+      <label for="app-search">Add the apps you use</label>
+      <input id="app-search" type="search" placeholder="Try WhatsApp, Gmail or Netflix" autocomplete="off">
+      <div class="chips" id="picked" aria-label="Your apps"></div>
+      <div class="chips" id="matches" aria-label="Suggested apps"></div>
+      <p id="nomatch" hidden>That one isn't in the list yet. <a href="/guides/what-is-blocked-in-china.html">See the full blocked list</a>.</p>
+      <noscript><p class="hint">The checker needs JavaScript, but every verdict is in the tables below.</p></noscript>
+    </div>
+    <div id="results" aria-live="polite"></div>
+
+    <h2>Every app <span class="accent">we check</span></h2>
+    <p>Of the 55 apps below, 32 are blocked outright, 6 aren't offered in mainland China, 4 are unreliable, 8 work with a catch, and 5 work normally. Each name links to the full guide.</p>
+    <h3 class="group">Messaging and calls</h3>
+    <div class="table-wrap"><table class="apps">
+      <thead><tr><th>App</th><th>Status</th><th>What to expect</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/guides/does-whatsapp-work-in-china.html">WhatsApp</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since 2017. Messages and calls fail on every mainland network, hotel wifi included.</td></tr>
+        <tr><td><a href="/guides/can-tourists-use-wechat.html">WeChat</a></td><td><span class="tag tone-green">Works</span></td><td>Works without a VPN. Sign up at home with your own phone number.</td></tr>
+        <tr><td><a href="/guides/does-imessage-work-in-china.html">iMessage and FaceTime</a></td><td><span class="tag tone-green">Works</span></td><td>Both work normally on wifi and cellular, because Apple operates inside China.</td></tr>
+        <tr><td><a href="/guides/does-telegram-work-in-china.html">Telegram</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since 2015 on all mainland networks.</td></tr>
+        <tr><td><a href="/guides/does-signal-work-in-china.html">Signal</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since March 2021 on all mainland networks.</td></tr>
+        <tr><td><a href="/guides/does-facebook-work-in-china.html">Messenger</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked along with Facebook since 2009.</td></tr>
+        <tr><td><a href="/guides/does-line-work-in-china.html">Line</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since 2015 on all networks.</td></tr>
+        <tr><td><a href="/guides/does-line-work-in-china.html">KakaoTalk</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked on all networks, hotel wifi included.</td></tr>
+        <tr><td><a href="/guides/does-viber-work-in-china.html">Viber</a></td><td><span class="tag tone-red">Blocked</span></td><td>Messages hang and calls never connect.</td></tr>
+        <tr><td><a href="/guides/does-discord-work-in-china.html">Discord</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since July 2018 on all mainland networks.</td></tr>
+      </tbody>
+    </table></div>
+    <h3 class="group">Social</h3>
+    <div class="table-wrap"><table class="apps">
+      <thead><tr><th>App</th><th>Status</th><th>What to expect</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/guides/can-you-use-instagram-in-china.html">Instagram</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since 2014. The app opens but the feed never refreshes.</td></tr>
+        <tr><td><a href="/guides/does-facebook-work-in-china.html">Facebook</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since July 2009 on all mainland networks.</td></tr>
+        <tr><td><a href="/guides/does-twitter-work-in-china.html">X (Twitter)</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since June 2009 on all mainland networks.</td></tr>
+        <tr><td><a href="/guides/does-tiktok-work-in-china.html">TikTok</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked and never operated there. Douyin is the separate local app.</td></tr>
+        <tr><td><a href="/guides/does-threads-work-in-china.html">Threads</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since its 2023 launch, like every Meta app.</td></tr>
+        <tr><td><a href="/guides/does-snapchat-work-in-china.html">Snapchat</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked on all networks, hotel wifi included.</td></tr>
+        <tr><td><a href="/guides/does-reddit-work-in-china.html">Reddit</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since August 2018 on all mainland networks.</td></tr>
+        <tr><td><a href="/guides/does-pinterest-work-in-china.html">Pinterest</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since March 2017 on all mainland networks.</td></tr>
+        <tr><td><a href="/guides/does-linkedin-work-in-china.html">LinkedIn</a></td><td><span class="tag tone-red">Blocked</span></td><td>The global site is unreachable, and the local versions closed in 2021 and 2023.</td></tr>
+        <tr><td><a href="/guides/does-tinder-work-in-china.html">Tinder, Bumble and Hinge</a></td><td><span class="tag tone-red">Blocked</span></td><td>All blocked. Facebook and Google logins break separately.</td></tr>
+      </tbody>
+    </table></div>
+    <h3 class="group">Google</h3>
+    <div class="table-wrap"><table class="apps">
+      <thead><tr><th>App</th><th>Status</th><th>What to expect</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/guides/does-google-work-in-china.html">Google Search</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since 2014, along with Google Translate.</td></tr>
+        <tr><td><a href="/guides/does-gmail-work-in-china.html">Gmail</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since 2014. Losing 2FA codes and bookings is the real trap.</td></tr>
+        <tr><td><a href="/guides/does-google-maps-work-in-china.html">Google Maps</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked, and offset by 50 to 500 meters even on a VPN. Use Apple Maps instead.</td></tr>
+        <tr><td><a href="/guides/does-google-drive-work-in-china.html">Google Drive and Docs</a></td><td><span class="tag tone-red">Blocked</span></td><td>Drive, Docs, Sheets, Slides and Photos are all blocked since 2014.</td></tr>
+        <tr><td><a href="/guides/does-youtube-work-in-china.html">YouTube</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since 2009, with YouTube Music. Premium downloads still play offline.</td></tr>
+        <tr><td><a href="/guides/does-google-play-work-in-china.html">Google Play</a></td><td><span class="tag tone-red">Blocked</span></td><td>Apps will not install or update, so install everything before you fly.</td></tr>
+      </tbody>
+    </table></div>
+    <h3 class="group">Work and AI</h3>
+    <div class="table-wrap"><table class="apps">
+      <thead><tr><th>App</th><th>Status</th><th>What to expect</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/guides/does-chatgpt-work-in-china.html">ChatGPT</a></td><td><span class="tag tone-red">Blocked</span></td><td>Firewall-blocked, and OpenAI does not serve mainland China either.</td></tr>
+        <tr><td><a href="/guides/does-chatgpt-work-in-china.html">Claude, Gemini and Perplexity</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked the same way as ChatGPT.</td></tr>
+        <tr><td><a href="/guides/does-zoom-work-in-china.html">Zoom</a></td><td><span class="tag tone-amber">Works, with a catch</span></td><td>Mostly works without a VPN. Sign-in can be flaky and quality varies.</td></tr>
+        <tr><td><a href="/guides/does-microsoft-teams-work-in-china.html">Microsoft Teams</a></td><td><span class="tag tone-amber">Works, with a catch</span></td><td>Mostly works, with variable quality. Some company tenants geo-fence sign-ins.</td></tr>
+        <tr><td><a href="/guides/does-outlook-work-in-china.html">Outlook and Microsoft 365 email</a></td><td><span class="tag tone-green">Works</span></td><td>Works without a VPN, with occasional slowdowns.</td></tr>
+        <tr><td><a href="/guides/does-slack-work-in-china.html">Slack</a></td><td><span class="tag tone-amber">Unreliable</span></td><td>Not formally blocked, but messages hang and uploads stall on most networks.</td></tr>
+        <tr><td><a href="/guides/does-notion-work-in-china.html">Notion</a></td><td><span class="tag tone-amber">Unreliable</span></td><td>Loads slowly and drops syncs. Plan as if it is blocked.</td></tr>
+        <tr><td><a href="/guides/does-github-work-in-china.html">GitHub</a></td><td><span class="tag tone-amber">Unreliable</span></td><td>Not blocked, but heavily throttled. Clones stall and raw downloads often fail.</td></tr>
+        <tr><td><a href="/guides/does-dropbox-work-in-china.html">Dropbox</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since 2014. Files will not sync and shared links fail.</td></tr>
+        <tr><td><a href="/guides/does-icloud-work-in-china.html">iCloud</a></td><td><span class="tag tone-green">Works</span></td><td>Works without a VPN for foreign Apple IDs. Sync can be slow.</td></tr>
+      </tbody>
+    </table></div>
+    <h3 class="group">Streaming and games</h3>
+    <div class="table-wrap"><table class="apps">
+      <thead><tr><th>App</th><th>Status</th><th>What to expect</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/guides/does-netflix-work-in-china.html">Netflix</a></td><td><span class="tag tone-amber">Not offered</span></td><td>Never launched in China. Downloads still play, and a VPN shows that server&#x27;s catalog if Netflix does not flag it.</td></tr>
+        <tr><td><a href="/guides/does-disney-plus-work-in-china.html">Disney+</a></td><td><span class="tag tone-amber">Not offered</span></td><td>Never launched in China. Downloads made before arrival play offline.</td></tr>
+        <tr><td><a href="/guides/does-hulu-work-in-china.html">Hulu, Peacock and Max</a></td><td><span class="tag tone-amber">Not offered</span></td><td>Fail through their own geo-restrictions. Downloads made before arrival still play.</td></tr>
+        <tr><td><a href="/guides/does-amazon-work-in-china.html">Prime Video</a></td><td><span class="tag tone-amber">Not offered</span></td><td>Geo-blocked by Amazon. Downloads made before arrival play fine.</td></tr>
+        <tr><td><a href="/guides/does-spotify-work-in-china.html">Spotify</a></td><td><span class="tag tone-amber">Unreliable</span></td><td>Streams stall or fail on most networks. Downloaded music plays, and Apple Music works.</td></tr>
+        <tr><td><a href="/guides/does-twitch-work-in-china.html">Twitch</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked since September 2018 on all mainland networks.</td></tr>
+        <tr><td><a href="/guides/does-steam-work-in-china.html">Steam</a></td><td><span class="tag tone-amber">Works, with a catch</span></td><td>Installed games usually run. The store is intermittent and community features are blocked.</td></tr>
+        <tr><td><a href="/guides/does-roblox-work-in-china.html">Roblox</a></td><td><span class="tag tone-red">Blocked</span></td><td>Unreachable, and the licensed Chinese version shut down in 2021.</td></tr>
+      </tbody>
+    </table></div>
+    <h3 class="group">Money</h3>
+    <div class="table-wrap"><table class="apps">
+      <thead><tr><th>App</th><th>Status</th><th>What to expect</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/guides/do-us-banking-apps-work-in-china.html">US banking apps</a></td><td><span class="tag tone-amber">Works, with a catch</span></td><td>Not blocked. The traps are SMS codes that never arrive and fraud flags on Chinese IPs.</td></tr>
+        <tr><td><a href="/guides/how-to-set-up-alipay-as-a-tourist.html">Alipay</a></td><td><span class="tag tone-green">Works</span></td><td>Pays by QR code everywhere. Link your home card before you fly.</td></tr>
+        <tr><td><a href="/guides/does-apple-pay-work-in-china.html">Apple Pay</a></td><td><span class="tag tone-amber">Works, with a catch</span></td><td>Foreign cards are declined at most terminals. Use Alipay or WeChat Pay instead.</td></tr>
+        <tr><td><a href="/guides/does-paypal-work-in-china.html">PayPal</a></td><td><span class="tag tone-amber">Works, with a catch</span></td><td>The app generally loads, but Chinese merchants do not accept it.</td></tr>
+        <tr><td><a href="/guides/does-paypal-work-in-china.html">Venmo</a></td><td><span class="tag tone-amber">Not offered</span></td><td>US-only by design, so it does not work anywhere abroad.</td></tr>
+        <tr><td><a href="/guides/does-coinbase-work-in-china.html">Coinbase, Binance and Kraken</a></td><td><span class="tag tone-red">Blocked</span></td><td>Blocked, and these exchanges do not serve mainland China either. Expect them to be unreachable.</td></tr>
+      </tbody>
+    </table></div>
+    <h3 class="group">Travel and reading</h3>
+    <div class="table-wrap"><table class="apps">
+      <thead><tr><th>App</th><th>Status</th><th>What to expect</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/guides/does-uber-work-in-china.html">Uber</a></td><td><span class="tag tone-amber">Not offered</span></td><td>No drivers on the mainland, and a VPN will not fix that. Use Didi.</td></tr>
+        <tr><td><a href="/guides/does-airbnb-work-in-china.html">Airbnb and Booking.com</a></td><td><span class="tag tone-amber">Works, with a catch</span></td><td>The apps load, but Airbnb has no mainland listings. Trip.com is the practical choice.</td></tr>
+        <tr><td><a href="/guides/does-amazon-work-in-china.html">Amazon shopping</a></td><td><span class="tag tone-amber">Works, with a catch</span></td><td>The site and your orders load, but Amazon no longer delivers within China.</td></tr>
+        <tr><td><a href="/guides/does-wikipedia-work-in-china.html">Wikipedia</a></td><td><span class="tag tone-red">Blocked</span></td><td>Every language edition has been blocked since April 2019.</td></tr>
+        <tr><td><a href="/guides/can-you-read-the-news-in-china.html">Western news sites</a></td><td><span class="tag tone-red">Blocked</span></td><td>NYT, BBC, Reuters, Bloomberg, WSJ and The Guardian are all blocked. Email newsletters still arrive.</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="callout"><p><strong>How this is built.</strong> Each verdict summarizes one of our guides and was last reviewed in October 2026. These are not live network tests, and blocking changes, so test anything critical before you rely on it. Traveler's VPN sells a VPN, which is one fix for the blocked apps here. <a href="/guides/esim-or-vpn-for-china.html">A roaming eSIM is another</a>.</p></div>
+
+    <h2>Common <span class="accent">questions</span></h2>
+    <details>
+      <summary>How accurate is this checker?</summary>
+      <p>Each verdict summarizes one of our guides and was last reviewed in October 2026. These are not live network tests, and China&#x27;s blocking changes, so test anything critical before you rely on it.</p>
+    </details>
+    <details>
+      <summary>Does this apply to Hong Kong and Macau?</summary>
+      <p>No. It covers mainland China only. Hong Kong and Macau sit outside the Great Firewall, so most blocked apps work normally there.</p>
+    </details>
+    <details>
+      <summary>Do I need a VPN if none of my apps are blocked?</summary>
+      <p>Probably not. If everything you use shows as working, you can skip it and set up the local apps instead. Check the list again if you add apps later.</p>
+    </details>
+    <details>
+      <summary>Is using a VPN legal in China?</summary>
+      <p>It&#x27;s a genuine grey area. China requires VPN services to be state-approved, and consumer travel VPNs are not. Documented enforcement has overwhelmingly targeted sellers, with occasional small fines for individual users.</p>
+    </details>
+
+    <h2>Link to <span class="accent">this tool</span></h2>
+    <p>Writing a China travel guide? Link your readers straight to the checker, no permission needed:</p>
+    <pre class="snippet">&lt;a href="https://travelersvpn.com/tools/china-app-checker/"&gt;Check which of your apps work in China&lt;/a&gt;</pre>
+
+    <p class="related">Related guides: <a href="/guides/what-is-blocked-in-china.html">everything blocked in China</a> · <a href="/guides/china-pre-flight-checklist.html">the pre-flight checklist</a> · <a href="/guides/are-vpns-legal-in-china.html">are VPNs legal in China?</a> · <a href="/guides/best-vpn-for-china.html">best VPN for China</a></p>
+  </article>
+
+  <div class="cta-band">
+    <h2>Blocked apps through a private server. <span class="accent">Local apps stay direct.</span></h2>
+    <p class="sub">Traveler's VPN routes app by app, so WeChat, Alipay and Didi keep running at full speed while your blocked apps get through. Free 3-day trial, $9.99 for a 7-day trip, no account to make.</p>
+    <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+    <p class="meta">iPhone · iPad · Mac · <a href="/china-vpn/">How it works in China</a></p>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div>
+        <div class="footer-brand">
+          <img src="/assets/icon-512.png" alt="">
+          Traveler's VPN
+        </div>
+        <span class="small">Built by an indie developer who travels too much. © 2026 Supra Applications Inc.</span>
+        <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+      </div>
+      <div class="links">
+        <a href="/">Home</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="/vs/">Compare</a>
+        <a href="/guides/">Guides</a>
+        <a href="/research/ios-split-tunneling-2026.html">Research</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/conditions.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "China app checker",
+  "url": "https://travelersvpn.com/tools/china-app-checker/",
+  "description": "Pick the apps you rely on and see which ones work in mainland China, which are blocked, and what to set up before you fly. 55 apps, free, no signup.",
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Supra Applications Inc."
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How accurate is this checker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each verdict summarizes one of our guides and was last reviewed in October 2026. These are not live network tests, and China's blocking changes, so test anything critical before you rely on it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this apply to Hong Kong and Macau?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It covers mainland China only. Hong Kong and Macau sit outside the Great Firewall, so most blocked apps work normally there."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a VPN if none of my apps are blocked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Probably not. If everything you use shows as working, you can skip it and set up the local apps instead. Check the list again if you add apps later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is using a VPN legal in China?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's a genuine grey area. China requires VPN services to be state-approved, and consumer travel VPNs are not. Documented enforcement has overwhelmingly targeted sellers, with occasional small fines for individual users."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/json" id="checker-data">{"apps":[{"id":"whatsapp","name":"WhatsApp","aliases":"whats app","slug":"does-whatsapp-work-in-china","status":"blocked","note":"Blocked since 2017. Messages and calls fail on every mainland network, hotel wifi included.","fix":"tunnel","prep":[]},{"id":"wechat","name":"WeChat","aliases":"weixin","slug":"can-tourists-use-wechat","status":"works","note":"Works without a VPN. Sign up at home with your own phone number.","fix":null,"prep":["wechat"]},{"id":"imessage","name":"iMessage and FaceTime","aliases":"facetime apple messages","slug":"does-imessage-work-in-china","status":"works","note":"Both work normally on wifi and cellular, because Apple operates inside China.","fix":null,"prep":[]},{"id":"telegram","name":"Telegram","aliases":"","slug":"does-telegram-work-in-china","status":"blocked","note":"Blocked since 2015 on all mainland networks.","fix":"tunnel","prep":[]},{"id":"signal","name":"Signal","aliases":"","slug":"does-signal-work-in-china","status":"blocked","note":"Blocked since March 2021 on all mainland networks.","fix":"tunnel","prep":[]},{"id":"messenger","name":"Messenger","aliases":"facebook messenger","slug":"does-facebook-work-in-china","status":"blocked","note":"Blocked along with Facebook since 2009.","fix":"tunnel","prep":[]},{"id":"line","name":"Line","aliases":"","slug":"does-line-work-in-china","status":"blocked","note":"Blocked since 2015 on all networks.","fix":"tunnel","prep":[]},{"id":"kakaotalk","name":"KakaoTalk","aliases":"kakao","slug":"does-line-work-in-china","status":"blocked","note":"Blocked on all networks, hotel wifi included.","fix":"tunnel","prep":[]},{"id":"viber","name":"Viber","aliases":"","slug":"does-viber-work-in-china","status":"blocked","note":"Messages hang and calls never connect.","fix":"tunnel","prep":[]},{"id":"discord","name":"Discord","aliases":"","slug":"does-discord-work-in-china","status":"blocked","note":"Blocked since July 2018 on all mainland networks.","fix":"tunnel","prep":[]},{"id":"instagram","name":"Instagram","aliases":"ig insta","slug":"can-you-use-instagram-in-china","status":"blocked","note":"Blocked since 2014. The app opens but the feed never refreshes.","fix":"tunnel","prep":[]},{"id":"facebook","name":"Facebook","aliases":"fb meta","slug":"does-facebook-work-in-china","status":"blocked","note":"Blocked since July 2009 on all mainland networks.","fix":"tunnel","prep":[]},{"id":"x","name":"X (Twitter)","aliases":"twitter","slug":"does-twitter-work-in-china","status":"blocked","note":"Blocked since June 2009 on all mainland networks.","fix":"tunnel","prep":[]},{"id":"tiktok","name":"TikTok","aliases":"tik tok","slug":"does-tiktok-work-in-china","status":"blocked","note":"Blocked and never operated there. Douyin is the separate local app.","fix":"tunnel","prep":[]},{"id":"threads","name":"Threads","aliases":"","slug":"does-threads-work-in-china","status":"blocked","note":"Blocked since its 2023 launch, like every Meta app.","fix":"tunnel","prep":[]},{"id":"snapchat","name":"Snapchat","aliases":"snap","slug":"does-snapchat-work-in-china","status":"blocked","note":"Blocked on all networks, hotel wifi included.","fix":"tunnel","prep":[]},{"id":"reddit","name":"Reddit","aliases":"","slug":"does-reddit-work-in-china","status":"blocked","note":"Blocked since August 2018 on all mainland networks.","fix":"tunnel","prep":[]},{"id":"pinterest","name":"Pinterest","aliases":"","slug":"does-pinterest-work-in-china","status":"blocked","note":"Blocked since March 2017 on all mainland networks.","fix":"tunnel","prep":[]},{"id":"linkedin","name":"LinkedIn","aliases":"","slug":"does-linkedin-work-in-china","status":"blocked","note":"The global site is unreachable, and the local versions closed in 2021 and 2023.","fix":"tunnel","prep":[]},{"id":"tinder","name":"Tinder, Bumble and Hinge","aliases":"dating bumble hinge","slug":"does-tinder-work-in-china","status":"blocked","note":"All blocked. Facebook and Google logins break separately.","fix":"tunnel","prep":[]},{"id":"google","name":"Google Search","aliases":"search translate google translate","slug":"does-google-work-in-china","status":"blocked","note":"Blocked since 2014, along with Google Translate.","fix":"tunnel","prep":[]},{"id":"gmail","name":"Gmail","aliases":"google mail","slug":"does-gmail-work-in-china","status":"blocked","note":"Blocked since 2014. Losing 2FA codes and bookings is the real trap.","fix":"tunnel","prep":["twofa"]},{"id":"googlemaps","name":"Google Maps","aliases":"maps","slug":"does-google-maps-work-in-china","status":"blocked","note":"Blocked, and offset by 50 to 500 meters even on a VPN. Use Apple Maps instead.","fix":null,"prep":["maps"]},{"id":"googledrive","name":"Google Drive and Docs","aliases":"docs sheets slides photos google photos","slug":"does-google-drive-work-in-china","status":"blocked","note":"Drive, Docs, Sheets, Slides and Photos are all blocked since 2014.","fix":"tunnel","prep":["offline"]},{"id":"youtube","name":"YouTube","aliases":"youtube music yt","slug":"does-youtube-work-in-china","status":"blocked","note":"Blocked since 2009, with YouTube Music. Premium downloads still play offline.","fix":"tunnel","prep":["download"]},{"id":"googleplay","name":"Google Play","aliases":"play store android","slug":"does-google-play-work-in-china","status":"blocked","note":"Apps will not install or update, so install everything before you fly.","fix":"tunnel","prep":[]},{"id":"chatgpt","name":"ChatGPT","aliases":"openai gpt","slug":"does-chatgpt-work-in-china","status":"blocked","note":"Firewall-blocked, and OpenAI does not serve mainland China either.","fix":"tunnel","prep":[]},{"id":"claude","name":"Claude, Gemini and Perplexity","aliases":"anthropic ai","slug":"does-chatgpt-work-in-china","status":"blocked","note":"Blocked the same way as ChatGPT.","fix":"tunnel","prep":[]},{"id":"zoom","name":"Zoom","aliases":"","slug":"does-zoom-work-in-china","status":"catch","note":"Mostly works without a VPN. Sign-in can be flaky and quality varies.","fix":null,"prep":[]},{"id":"teams","name":"Microsoft Teams","aliases":"ms teams","slug":"does-microsoft-teams-work-in-china","status":"catch","note":"Mostly works, with variable quality. Some company tenants geo-fence sign-ins.","fix":null,"prep":[]},{"id":"outlook","name":"Outlook and Microsoft 365 email","aliases":"hotmail office","slug":"does-outlook-work-in-china","status":"works","note":"Works without a VPN, with occasional slowdowns.","fix":null,"prep":[]},{"id":"slack","name":"Slack","aliases":"","slug":"does-slack-work-in-china","status":"flaky","note":"Not formally blocked, but messages hang and uploads stall on most networks.","fix":"tunnel","prep":[]},{"id":"notion","name":"Notion","aliases":"","slug":"does-notion-work-in-china","status":"flaky","note":"Loads slowly and drops syncs. Plan as if it is blocked.","fix":"tunnel","prep":["offline"]},{"id":"github","name":"GitHub","aliases":"git","slug":"does-github-work-in-china","status":"flaky","note":"Not blocked, but heavily throttled. Clones stall and raw downloads often fail.","fix":"tunnel","prep":[]},{"id":"dropbox","name":"Dropbox","aliases":"","slug":"does-dropbox-work-in-china","status":"blocked","note":"Blocked since 2014. Files will not sync and shared links fail.","fix":"tunnel","prep":["offline"]},{"id":"icloud","name":"iCloud","aliases":"apple id find my","slug":"does-icloud-work-in-china","status":"works","note":"Works without a VPN for foreign Apple IDs. Sync can be slow.","fix":null,"prep":[]},{"id":"netflix","name":"Netflix","aliases":"","slug":"does-netflix-work-in-china","status":"geo","note":"Never launched in China. Downloads still play, and a VPN shows that server's catalog if Netflix does not flag it.","fix":"tunnel","prep":["download"]},{"id":"disney","name":"Disney+","aliases":"disney plus","slug":"does-disney-plus-work-in-china","status":"geo","note":"Never launched in China. Downloads made before arrival play offline.","fix":"tunnel","prep":["download"]},{"id":"hulu","name":"Hulu, Peacock and Max","aliases":"peacock hbo max","slug":"does-hulu-work-in-china","status":"geo","note":"Fail through their own geo-restrictions. Downloads made before arrival still play.","fix":"tunnel","prep":["download"]},{"id":"primevideo","name":"Prime Video","aliases":"amazon prime","slug":"does-amazon-work-in-china","status":"geo","note":"Geo-blocked by Amazon. Downloads made before arrival play fine.","fix":"tunnel","prep":["download"]},{"id":"spotify","name":"Spotify","aliases":"","slug":"does-spotify-work-in-china","status":"flaky","note":"Streams stall or fail on most networks. Downloaded music plays, and Apple Music works.","fix":"tunnel","prep":["download"]},{"id":"twitch","name":"Twitch","aliases":"","slug":"does-twitch-work-in-china","status":"blocked","note":"Blocked since September 2018 on all mainland networks.","fix":"tunnel","prep":[]},{"id":"steam","name":"Steam","aliases":"games","slug":"does-steam-work-in-china","status":"catch","note":"Installed games usually run. The store is intermittent and community features are blocked.","fix":"tunnel","prep":[]},{"id":"roblox","name":"Roblox","aliases":"","slug":"does-roblox-work-in-china","status":"blocked","note":"Unreachable, and the licensed Chinese version shut down in 2021.","fix":"tunnel","prep":[]},{"id":"banking","name":"US banking apps","aliases":"bank chase bank of america citi amex","slug":"do-us-banking-apps-work-in-china","status":"catch","note":"Not blocked. The traps are SMS codes that never arrive and fraud flags on Chinese IPs.","fix":null,"prep":["twofa"]},{"id":"alipay","name":"Alipay","aliases":"","slug":"how-to-set-up-alipay-as-a-tourist","status":"works","note":"Pays by QR code everywhere. Link your home card before you fly.","fix":null,"prep":["alipay"]},{"id":"applepay","name":"Apple Pay","aliases":"wallet","slug":"does-apple-pay-work-in-china","status":"catch","note":"Foreign cards are declined at most terminals. Use Alipay or WeChat Pay instead.","fix":null,"prep":["alipay"]},{"id":"paypal","name":"PayPal","aliases":"","slug":"does-paypal-work-in-china","status":"catch","note":"The app generally loads, but Chinese merchants do not accept it.","fix":null,"prep":["twofa","alipay"]},{"id":"venmo","name":"Venmo","aliases":"","slug":"does-paypal-work-in-china","status":"geo","note":"US-only by design, so it does not work anywhere abroad.","fix":null,"prep":["alipay"]},{"id":"coinbase","name":"Coinbase, Binance and Kraken","aliases":"crypto","slug":"does-coinbase-work-in-china","status":"blocked","note":"Blocked, and these exchanges do not serve mainland China either. Expect them to be unreachable.","fix":null,"prep":["twofa"]},{"id":"uber","name":"Uber","aliases":"taxi lyft","slug":"does-uber-work-in-china","status":"geo","note":"No drivers on the mainland, and a VPN will not fix that. Use Didi.","fix":null,"prep":["didi"]},{"id":"airbnb","name":"Airbnb and Booking.com","aliases":"booking hotels","slug":"does-airbnb-work-in-china","status":"catch","note":"The apps load, but Airbnb has no mainland listings. Trip.com is the practical choice.","fix":null,"prep":["tripcom"]},{"id":"amazon","name":"Amazon shopping","aliases":"","slug":"does-amazon-work-in-china","status":"catch","note":"The site and your orders load, but Amazon no longer delivers within China.","fix":null,"prep":[]},{"id":"wikipedia","name":"Wikipedia","aliases":"wiki","slug":"does-wikipedia-work-in-china","status":"blocked","note":"Every language edition has been blocked since April 2019.","fix":"tunnel","prep":[]},{"id":"news","name":"Western news sites","aliases":"nyt new york times bbc guardian reuters bloomberg wsj apple news","slug":"can-you-read-the-news-in-china","status":"blocked","note":"NYT, BBC, Reuters, Bloomberg, WSJ and The Guardian are all blocked. Email newsletters still arrive.","fix":"tunnel","prep":[]}],"status":{"blocked":["Blocked","red"],"geo":["Not offered","amber"],"flaky":["Unreliable","amber"],"catch":["Works, with a catch","amber"],"works":["Works","green"]},"prep":{"download":["Download your video and music at home","Offline downloads keep playing with no connection at all.",null],"twofa":["Sort out your login codes","SMS codes and blocked inboxes are how travelers get locked out of accounts. Set up an authenticator app or backup codes.","china-pre-flight-checklist"],"offline":["Save your work files for offline use","Anything that has not synced to your device may be unavailable when you land.","china-pre-flight-checklist"],"maps":["Switch to Apple Maps","It works correctly in China without a VPN. Google Maps stays misaligned even on one.","does-google-maps-work-in-china"],"alipay":["Set up Alipay","Takes about 15 minutes. Link your home card before you fly, since QR codes are how China pays.","how-to-set-up-alipay-as-a-tourist"],"wechat":["Create your WeChat account","New accounts sometimes need extra verification, which is much easier to finish at home.","can-tourists-use-wechat"],"didi":["Install Didi","It has an English interface and accepts foreign Visa and Mastercard.","does-uber-work-in-china"],"tripcom":["Book through Trip.com","It flags the hotels that are licensed to host foreigners.","does-airbnb-work-in-china"]},"prepOrder":["download","twofa","offline","maps","alipay","wechat","didi","tripcom"],"popular":["whatsapp","instagram","gmail","googlemaps","youtube","wechat","chatgpt","netflix","banking","uber"]}</script>
+
+  <script>
+  (function () {
+    var DATA = JSON.parse(document.getElementById('checker-data').textContent);
+    var byId = {};
+    DATA.apps.forEach(function (a) { byId[a.id] = a; });
+    var input = document.getElementById('app-search');
+    var matches = document.getElementById('matches');
+    var nomatch = document.getElementById('nomatch');
+    var pickedBox = document.getElementById('picked');
+    var results = document.getElementById('results');
+    var picked = [];
+    var ORDER = { blocked: 0, geo: 1, flaky: 2, catch: 3, works: 4 };
+
+    function el(tag, cls, text) {
+      var n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text != null) n.textContent = text;
+      return n;
+    }
+    function guideLink(slug, text) {
+      var a = el('a', null, text);
+      a.href = '/guides/' + slug + '.html';
+      return a;
+    }
+    function track(name, params) {
+      if (typeof gtag === 'function') gtag('event', name, params || {});
+    }
+    function chip(a, pressed) {
+      var b = el('button', 'chip', a.name);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+      b.addEventListener('click', function () { toggle(a.id); });
+      return b;
+    }
+    function toggle(id) {
+      var i = picked.indexOf(id);
+      if (i >= 0) picked.splice(i, 1);
+      else { picked.push(id); track('checker_add_app', { app: id }); }
+      input.value = '';
+      render();
+    }
+    function search(q) {
+      q = q.trim().toLowerCase();
+      if (!q) return DATA.popular.map(function (id) { return byId[id]; });
+      return DATA.apps.filter(function (a) {
+        return (a.name + ' ' + a.aliases).toLowerCase().indexOf(q) >= 0;
+      }).slice(0, 12);
+    }
+    function renderMatches() {
+      matches.textContent = '';
+      var found = search(input.value);
+      found.forEach(function (a) {
+        if (picked.indexOf(a.id) < 0) matches.appendChild(chip(a, false));
+      });
+      nomatch.hidden = found.length > 0;
+    }
+    function planSteps(apps) {
+      var steps = [];
+      var tunnel = apps.filter(function (a) { return a.fix === 'tunnel'; });
+      if (tunnel.length) {
+        var li = el('li');
+        li.appendChild(el('strong', null, 'Install a VPN or roaming eSIM before you fly.'));
+        var names = tunnel.map(function (a) { return a.name; });
+        var list = names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0];
+        li.appendChild(document.createTextNode(' That is what brings back ' + list + '. VPN sites and app stores are unreachable once you land, and an eSIM only covers cellular, not wifi. '));
+        li.appendChild(guideLink('esim-or-vpn-for-china', 'Which one do you need?'));
+        steps.push(li);
+      }
+      DATA.prepOrder.forEach(function (key) {
+        var needed = apps.some(function (a) { return a.prep.indexOf(key) >= 0; });
+        if (!needed) return;
+        var p = DATA.prep[key];
+        var item = el('li');
+        item.appendChild(el('strong', null, p[0] + '.'));
+        item.appendChild(document.createTextNode(' ' + p[1] + ' '));
+        if (p[2]) item.appendChild(guideLink(p[2], 'Read the guide'));
+        steps.push(item);
+      });
+      return steps;
+    }
+    function render() {
+      pickedBox.textContent = '';
+      picked.forEach(function (id) { pickedBox.appendChild(chip(byId[id], true)); });
+      renderMatches();
+      results.textContent = '';
+      var qs = picked.length ? '?apps=' + picked.join(',') : location.pathname;
+      history.replaceState(null, '', qs);
+      if (!picked.length) return;
+      var apps = picked.map(function (id) { return byId[id]; }).sort(function (a, b) { return ORDER[a.status] - ORDER[b.status]; });
+      var broken = apps.filter(function (a) { return a.status === 'blocked' || a.status === 'geo' || a.status === 'flaky'; }).length;
+      var catches = apps.some(function (a) { return a.status === 'catch'; });
+      var one = apps.length === 1;
+      var sum = broken > 0 ? (one ? 'This app' : broken + ' of your ' + apps.length + ' apps') + ' will not work reliably in mainland China.'
+        : catches ? (one ? 'This app is not blocked, but it has a catch.' : 'None of these apps is blocked, but check the catches below.')
+        : (one ? 'This app works' : 'All ' + apps.length + ' of these apps work') + ' in mainland China.';
+      results.appendChild(el('p', 'summary', sum));
+      apps.forEach(function (a) {
+        var s = DATA.status[a.status];
+        var card = el('div', 'result tone-' + s[1]);
+        var h = el('h3');
+        h.appendChild(guideLink(a.slug, a.name));
+        h.appendChild(el('span', 'tag tone-' + s[1], s[0]));
+        card.appendChild(h);
+        card.appendChild(el('p', null, a.note));
+        results.appendChild(card);
+      });
+      var steps = planSteps(apps);
+      if (steps.length) {
+        var head = el('h2', null, 'Your to-do list before you fly');
+        var ol = el('ol', 'plan');
+        steps.forEach(function (x) { ol.appendChild(x); });
+        results.appendChild(head);
+        results.appendChild(ol);
+      }
+      var share = el('button', 'share', 'Copy a link to this list');
+      share.type = 'button';
+      share.addEventListener('click', function () {
+        track('checker_share', { count: picked.length });
+        var done = function () { share.textContent = 'Link copied'; };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(location.href).then(done, function () { share.textContent = location.href; });
+        else share.textContent = location.href;
+      });
+      results.appendChild(share);
+    }
+
+    input.addEventListener('input', renderMatches);
+    input.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter') return;
+      e.preventDefault();
+      var first = search(input.value).filter(function (a) { return picked.indexOf(a.id) < 0; })[0];
+      if (first && input.value.trim()) toggle(first.id);
+    });
+    var param = new URLSearchParams(location.search).get('apps');
+    if (param) param.split(',').forEach(function (id) { if (byId.hasOwnProperty(id) && picked.indexOf(id) < 0) picked.push(id); });
+    if (picked.length) track('checker_shared_open', { count: picked.length });
+    render();
+  })();
+  </script>
+
+  <script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href*="apps.apple.com"]');
+    if (!a || typeof gtag !== 'function') return;
+    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : 'body';
+    gtag('event', 'app_store_click', { placement: placement, page_slug: location.pathname });
+  });
+  </script>
+</body>
+</html>

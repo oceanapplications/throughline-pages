@@ -2362,7 +2362,11 @@ SERVICES.append(dict(
   answer_plain="Everything that breaks in China breaks before you can fix it: VPN sites, app stores, and verification channels are all unreachable from inside. Seven setup jobs done at home, about ninety minutes total: VPN, payments, email, downloads, 2FA, WeChat, and offline documents.",
   article_desc="The condensed version of 52 China guides: seven pre-flight setup jobs, about ninety minutes, that make the whole trip run smoothly.",
   color='cyan',
-  body='''    <h2>1. Install and <span class="accent">test</span> the VPN</h2>
+  body='''    <div class="callout">
+      <p><strong>Not sure which apps you'll lose?</strong> Pick the ones you use in the <a href="/tools/china-app-checker/">free China app checker</a>, then come back for the full setup.</p>
+    </div>
+
+    <h2>1. Install and <span class="accent">test</span> the VPN</h2>
     <p>The non-negotiable one, because it cannot be done later: VPN websites are blocked from inside China and the mainland App Store carries none. Install <a href="/">Traveler's VPN</a> (or whichever you choose, <a href="/vs/">compared honestly here</a>), connect once, and load Instagram through it so you know it works. If VPNs' legal status worries you, <a href="/guides/are-vpns-legal-in-china.html">we wrote the honest version</a>.</p>
 
     <h2>2. Set up payments: <span class="accent">Alipay first</span></h2>
@@ -2790,7 +2794,10 @@ SERVICES.append(dict(
   answer_plain="Most of the Western internet is blocked in mainland China but not all of it. Google, Meta, and nearly all Western social and messaging apps are blocked; streaming services mostly fail for geo-reasons; Apple and Microsoft services work because both operate inside China; and a few things like Google Maps and Uber stay broken even on a VPN. This page lists 55 apps and sites with a verdict and a link to each full guide.",
   article_desc="55 apps and sites in one table: blocked, works, or in between in mainland China, each linked to a full honest guide.",
   color='cyan',
-  body=build_table() + '''
+  body='''    <div class="callout">
+      <p><strong>Only care about your own apps?</strong> Pick them in the <a href="/tools/china-app-checker/">free China app checker</a> and get a personal to-do list.</p>
+    </div>
+''' + build_table() + '''
     <p class="related">* Blocked <em>and</em> broken on a VPN (map data offset). † Not a firewall block: the service has no China offering and geo-blocks. ‡ No firewall involved at all: the service doesn't operate there.</p>
     <h2>The pattern behind the table</h2>
     <p>Three rules explain nearly every row. <strong>Google and Meta are gone entirely</strong>, and so is anything built on them, which is why reCAPTCHA logins, "Log in with Facebook," and Android push notifications break as collateral. <strong>Apple and Microsoft work</strong> because they operate licensed infrastructure inside China, which makes iMessage, iCloud, Outlook, and Teams the reliable stack. And <strong>streaming services fail for their own reasons</strong>: Netflix and Disney+ never launched there, Hulu quits at the US border, and all of them block shared VPN IP ranges, which is where a private server with an IP only you use earns its keep. Everything blocked is unblocked by a VPN that genuinely connects from inside China; the two exceptions marked above are the ones honesty requires.</p>

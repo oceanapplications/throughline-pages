@@ -8,6 +8,7 @@ This directory is excluded from crawling via robots.txt.
 | `nav.html`, `nav.css`, `apply_nav.py` | Canonical site header. `python3 _partials/apply_nav.py` stamps it onto every page. Run after adding any page. |
 | `gen_guides.py` | All English guide content (`SERVICES` list) + generator. `python3 _partials/gen_guides.py` rewrites every generated `guides/*.html`. Clones head/nav/footer from `guides/does-whatsapp-work-in-china.html`. |
 | `i18n_gen.py`, `i18n_{ja,ko,es}.py`, `i18n_run.py` | Translated guides. `python3 _partials/i18n_run.py` writes `{ja,ko,es}/guides/*.html`, injects hreflang into the English originals, and builds the language hubs. |
+| `gen_checker.py` | The free app checker at `/tools/china-app-checker/`: all verdicts live in its `CATEGORIES` list, so update a row when its guide's answer changes. `--og` makes its card (needs Pillow). |
 | `og_gen.py`, `i18n_og.py` | OG verdict cards → `assets/og/` and `assets/og/{lang}/`. Need Pillow: `uv venv /tmp/ogenv && uv pip install --python /tmp/ogenv/bin/python pillow && /tmp/ogenv/bin/python _partials/og_gen.py`. Add a `V[...]` verdict entry for each new slug. |
 
 Typical flow for a new guide: add a `SERVICES.append(dict(...))` block to `gen_guides.py` (before `# ---- generate ----`),
