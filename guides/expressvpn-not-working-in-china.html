@@ -12,10 +12,10 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>ExpressVPN not working in China? Why, and what to do (2026)</title>
-  <meta name="description" content="ExpressVPN usually fails in China for one reason: its servers' IP ranges are shared by thousands of users and China blocklists them. What to try tonight, what won't help, and the structural fix if you're preparing for the next trip.">
-  <meta property="og:title" content="ExpressVPN not working in China? Here's why.">
-  <meta property="og:description" content="Shared IP ranges get blocklisted; that's the whole story. What to try tonight, and the private-server fix for next time.">
+  <title>Does ExpressVPN work in China? Why it stops working, and what to do (2026)</title>
+  <meta name="description" content="Sometimes. ExpressVPN can connect from China, but reports through 2026 are mixed. How to set it up before you fly, what to try when it stops working, and what to carry as a backup.">
+  <meta property="og:title" content="Does ExpressVPN work in China? Sometimes. Here's how to prepare.">
+  <meta property="og:description" content="Reports through 2026 are mixed. How to set up ExpressVPN before you fly, what to try when it stops working, and what to carry as a backup.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://travelersvpn.com/guides/expressvpn-not-working-in-china.html">
   <meta property="og:image" content="https://travelersvpn.com/assets/og/expressvpn-not-working-in-china.png">
@@ -74,7 +74,7 @@
     article h1 { font-size: clamp(32px, 5vw, 50px); line-height: 1.08; letter-spacing: -1.5px; font-weight: 800; margin: 20px 0 14px; }
     article .byline { font-size: 13.5px; color: #6E7FA0; margin-bottom: 28px; }
     .answer {
-      background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--red);
+      background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--cyan);
       border-radius: 12px; padding: 18px 22px; margin: 0 0 34px;
     }
     .answer p { margin: 0; font-size: 17.5px; color: var(--text); }
@@ -142,13 +142,24 @@
   </nav>
 
   <article>
-    <span class="eyebrow">China travel guide · Updated September 2026</span>
-    <h1>ExpressVPN not working in China?</h1>
+    <span class="eyebrow">China travel guide · Updated October 2026</span>
+    <h1>Does ExpressVPN work in China?</h1>
     <p class="byline">travelersvpn.com guides</p>
 
     <div class="answer">
-      <p><strong>You're not doing anything wrong; you're on a list.</strong> ExpressVPN runs thousands of servers shared by millions of users, and China's censors subscribe to the same service you do, so every one of those IP addresses eventually lands on the Great Firewall's blocklist. When ExpressVPN stops connecting in China, that's almost always what happened: the servers you can reach are known, and the ones that still work are being found. Below: what to try right now, what's a waste of time, and the structural fix, which is not another shared VPN.</p>
+      <p><strong>Sometimes, but don't rely on it alone.</strong> ExpressVPN can connect from mainland China and holds up better than most big brands, but reports through 2026 are mixed and connections can stop without warning. Install it before you fly, and carry a backup. If it has stopped working, you're not doing anything wrong; you're on a list. ExpressVPN runs thousands of servers shared by millions of users, and China's censors subscribe to the same service you do, so every one of those IP addresses eventually lands on the Great Firewall's blocklist. When ExpressVPN stops connecting in China, that's almost always what happened: the servers you can reach are known, and the ones that still work are being found. Below: what to try right now, what's a waste of time, and the structural fix, which is not another shared VPN.</p>
     </div>
+
+    <h2>Does it work <span class="accent">right now?</span></h2>
+    <p>Expect it to work some of the time. Reports through 2026 range from "connects fine" to "hit-or-miss", and the same server can behave differently on hotel wifi and cellular. Many pages saying it always works earn commission on ExpressVPN sales. We have no China test data of our own, and we sell a competing app, so weigh our view accordingly. The practical answer is the same either way: test it at home, and don't let it be your only way online.</p>
+
+    <h2>How to use ExpressVPN <span class="accent">in China</span></h2>
+    <ol>
+      <li><strong>Buy and install it before you fly,</strong> on every device. Its website and app stores are unreachable from inside China.</li>
+      <li><strong>Connect once at home</strong> and try Lightway UDP, Lightway TCP, and a few nearby locations, so you know where the settings are.</li>
+      <li><strong>Carry a backup.</strong> A <a href="/guides/esim-or-vpn-for-china.html">roaming eSIM</a> covers cellular if the VPN stops connecting.</li>
+      <li><strong>Plan for local apps on iPhone.</strong> ExpressVPN's iOS split tunneling works by single IP address, not by app, so WeChat and Alipay tunnel too unless you disconnect. <a href="/vs/expressvpn.html">Our comparison</a> has the details and pricing.</li>
+    </ol>
 
     <h2>Why it stopped working</h2>
     <p>The Great Firewall doesn't break encryption; it keeps lists. Commercial VPNs advertise their server locations, run them on identifiable data-center ranges, and share each IP among thousands of subscribers. Censors sign up, connect, note the address, and block it, at scale, continuously. ExpressVPN also gets fingerprinted at the protocol level, which is why its obfuscation modes exist and why they degrade as the fingerprinting catches up. The app that connected in March fails in June not because it broke but because the list grew. ExpressVPN holds up better than most, thanks to its Lightway protocol and mirror sites, which is exactly why its failures feel sudden: it was working, then a block wave landed.</p>
@@ -229,10 +240,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "ExpressVPN not working in China?",
+        "name": "Does ExpressVPN work in China?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "ExpressVPN usually fails in China because its servers' IP ranges are shared by thousands of users and the Great Firewall blocklists them. Try switching protocols and servers, use the provider's obfuscation option, and expect mixed results; the structural fix is a server whose IP isn't shared."
+          "text": "Sometimes. ExpressVPN can connect from mainland China and holds up better than most big brands, but reports through 2026 are mixed and connections can stop without warning. Install it before you fly and carry a backup such as a roaming eSIM. When it fails, shared server IPs are the usual cause, so try switching between Lightway UDP and TCP, then change server location."
         }
       },
       {
@@ -266,10 +277,10 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "ExpressVPN not working in China?",
-    "description": "Why ExpressVPN fails in China (shared, blocklisted IP ranges), what to try tonight, and the private-server fix for next time.",
-    "datePublished": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "headline": "Does ExpressVPN work in China?",
+    "description": "Whether ExpressVPN works in China in 2026, how to set it up before you fly, what to try when it stops working, and what to carry as a backup.",
+    "datePublished": "2026-10-30",
+    "dateModified": "2026-10-30",
     "author": {
       "@type": "Organization",
       "name": "Traveler's VPN"

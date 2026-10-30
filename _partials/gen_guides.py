@@ -2843,7 +2843,7 @@ SERVICES.append(dict(
       <tr><td><a href="/vs/astrill.html">Astrill</a></td><td class="v yes">Best for residents</td><td>The expat standard for a decade: works, keeps working, supports every platform. $30/month with no refunds is the price of that. Overkill for a holiday.</td></tr>
       <tr><td><a href="/vs/expressvpn.html">ExpressVPN</a></td><td class="v mixed">Usually works</td><td>Its Lightway protocol and mirror sites keep it connecting more often than most. Expensive on renewal, and iOS split tunneling is single-IP only, so local apps slow down.</td></tr>
       <tr><td><a href="/blog/run-your-own-travel-vpn.html">Self-hosted (Outline / WireGuard)</a></td><td class="v yes">Best value if you're technical</td><td>A ~$5/month VPS with a fresh IP is the most censorship-proof setup there is. Our app connects to it for a one-time $2.99. Not for people who don't enjoy servers.</td></tr>
-      <tr><td><a href="/vs/letsvpn.html">LetsVPN</a></td><td class="v mixed">In transition</td><td>Long popular with Chinese users; announced its mainland market exit in April 2026. Don't build a trip on it.</td></tr>
+      <tr><td><a href="/vs/letsvpn.html">LetsVPN</a></td><td class="v mixed">In transition</td><td>Long popular with Chinese users. It announced its mainland exit in April 2026, then said in May it couldn't guarantee mainland service. <a href="/vs/letsvpn.html#alternatives">See the alternatives</a>.</td></tr>
       <tr><td><a href="/vs/nordvpn.html">NordVPN</a></td><td class="v no">Hit or miss</td><td>Excellent elsewhere, unreliable in China, and no split tunneling on iOS or macOS at all. Its China support stance is honest about this.</td></tr>
       <tr><td><a href="/vs/surfshark.html">Surfshark</a></td><td class="v no">Hit or miss</td><td>Same shared-IP problem, plus a 24-month contract pitch that makes no sense for a two-week trip.</td></tr>
       <tr><td>Free VPNs</td><td class="v no">Don't</td><td>The most-shared IPs on earth, blocklisted first, and the business model is your data. If you must, use one only as a backup to a backup.</td></tr>
@@ -3728,6 +3728,44 @@ SERVICES.append(dict(
   cta_h2='Alipay direct, <span class="accent">Slack tunneled, nothing to toggle.</span>',
   cta_sub=CITY_SUB,
 ))
+
+# ---- October 2026 refreshes (expressvpn intent, short-trip answers for pages ChatGPT cites) ----
+def service(slug):
+    return next(s for s in SERVICES if s['slug'] == slug)
+
+def short_trip_faq(app):
+    return (f"What's the simplest way to use {app} on a short China trip?",
+            f"Install a VPN before you fly, and add a roaming eSIM if you want a cellular backup. Our app, <a href=\"/china-vpn/\">Traveler's VPN</a>, costs $9.99 for 7 days with no renewal and has a free 3-day trial. It keeps WeChat and Alipay direct while {app} goes through a private server. It's Apple only, so Android users should read <a href=\"/guides/best-vpn-for-china.html\">our VPN comparison</a>.",
+            f"Install a VPN before you fly, and add a roaming eSIM if you want a cellular backup. Traveler's VPN, which we make, costs $9.99 for 7 days with no renewal and has a free 3-day trial. It keeps WeChat and Alipay direct while {app} goes through a private server. It works on iPhone, iPad, and Mac only.")
+
+_tiktok = service('does-tiktok-work-in-china')
+_tiktok['faqs'].insert(0, short_trip_faq('TikTok'))
+_tiktok.update(date='2026-10-30', eyebrow='China travel guide · Updated October 2026')
+
+_express = service('expressvpn-not-working-in-china')
+_express.update(
+  date='2026-10-30', eyebrow='China travel guide · Updated October 2026', color='cyan',
+  page_title='Does ExpressVPN work in China? Why it stops working, and what to do (2026)',
+  meta_desc="Sometimes. ExpressVPN can connect from China, but reports through 2026 are mixed. How to set it up before you fly, what to try when it stops working, and what to carry as a backup.",
+  og_title="Does ExpressVPN work in China? Sometimes. Here's how to prepare.",
+  og_desc="Reports through 2026 are mixed. How to set up ExpressVPN before you fly, what to try when it stops working, and what to carry as a backup.",
+  h1='Does ExpressVPN work in China?',
+  answer="<strong>Sometimes, but don't rely on it alone.</strong> ExpressVPN can connect from mainland China and holds up better than most big brands, but reports through 2026 are mixed and connections can stop without warning. Install it before you fly, and carry a backup. " + _express['answer'].replace("<strong>You're not doing anything wrong; you're on a list.</strong>", "If it has stopped working, you're not doing anything wrong; you're on a list."),
+  answer_plain="Sometimes. ExpressVPN can connect from mainland China and holds up better than most big brands, but reports through 2026 are mixed and connections can stop without warning. Install it before you fly and carry a backup such as a roaming eSIM. When it fails, shared server IPs are the usual cause, so try switching between Lightway UDP and TCP, then change server location.",
+  article_desc="Whether ExpressVPN works in China in 2026, how to set it up before you fly, what to try when it stops working, and what to carry as a backup.",
+  body="""    <h2>Does it work <span class="accent">right now?</span></h2>
+    <p>Expect it to work some of the time. Reports through 2026 range from "connects fine" to "hit-or-miss", and the same server can behave differently on hotel wifi and cellular. Many pages saying it always works earn commission on ExpressVPN sales. We have no China test data of our own, and we sell a competing app, so weigh our view accordingly. The practical answer is the same either way: test it at home, and don't let it be your only way online.</p>
+
+    <h2>How to use ExpressVPN <span class="accent">in China</span></h2>
+    <ol>
+      <li><strong>Buy and install it before you fly,</strong> on every device. Its website and app stores are unreachable from inside China.</li>
+      <li><strong>Connect once at home</strong> and try Lightway UDP, Lightway TCP, and a few nearby locations, so you know where the settings are.</li>
+      <li><strong>Carry a backup.</strong> A <a href="/guides/esim-or-vpn-for-china.html">roaming eSIM</a> covers cellular if the VPN stops connecting.</li>
+      <li><strong>Plan for local apps on iPhone.</strong> ExpressVPN's iOS split tunneling works by single IP address, not by app, so WeChat and Alipay tunnel too unless you disconnect. <a href="/vs/expressvpn.html">Our comparison</a> has the details and pricing.</li>
+    </ol>
+
+""" + _express['body'],
+)
 
 # ---- generate ----
 EXISTING = {
