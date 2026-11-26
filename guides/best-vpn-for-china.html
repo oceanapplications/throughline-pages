@@ -12,6 +12,7 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-itunes-app" content="app-id=6764288591">
   <title>Best VPN for China in 2026: an honest comparison (including the one we make)</title>
   <meta name="description" content="An honest ranking for China, including where our own app loses. Traveler's VPN for trips, Astrill for residents, ExpressVPN if you must, self-hosting for tinkerers, and why NordVPN, Surfshark, and free VPNs mostly fail there.">
   <meta property="og:title" content="Best VPN for China 2026: the honest version, including where we lose.">
@@ -120,7 +121,34 @@
     @media (max-width: 640px) { nav.top .links a:not(.cta) { display: none; } }
       footer .store-badge { display: inline-block; margin-top: 16px; }
     footer .store-badge img { height: 40px; width: auto; display: block; }
-</style>
+/* app-card */
+    .app-card { display: flex; align-items: center; gap: 16px; margin: -14px 0 34px; padding: 16px 18px;
+      background: linear-gradient(135deg, rgba(125,224,242,0.10), rgba(125,224,242,0.03));
+      border: 1px solid rgba(125,224,242,0.28); border-radius: 12px; }
+    .app-card > img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+    .app-card .copy { flex: 1; min-width: 0; }
+    .app-card .t { margin: 0; font-size: 16.5px; font-weight: 700; color: var(--text); line-height: 1.35; }
+    .app-card .t .accent { color: var(--cyan); }
+    .app-card .s { margin: 4px 0 0; font-size: 14px; color: var(--text-dim); }
+    .app-card .go { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .app-card .store-badge img { height: 44px; display: block; }
+    .qr-alt { display: none; align-items: center; gap: 10px; text-align: left; }
+    .qr-alt img { width: 84px; height: 84px; border-radius: 8px; background: #fff; padding: 4px; display: block; }
+    .qr-alt span { font-size: 12.5px; color: var(--text-dim); max-width: 92px; line-height: 1.35; }
+    .cta-band .qr-alt { justify-content: center; margin: 18px auto 0; }
+    .cta-band .qr-alt span { max-width: 190px; }
+    .android-note { display: none; font-size: 13.5px; color: var(--text-dim); max-width: 200px; }
+    html.tv-desk .qr-alt { display: flex; }
+    html.tv-android .app-card .store-badge { display: none; }
+    html.tv-android .android-note { display: block; }
+    @media (max-width: 640px) {
+      .app-card { flex-wrap: wrap; }
+      .app-card .copy { flex-basis: calc(100% - 68px); }
+      .app-card .go { width: 100%; justify-content: flex-start; padding-left: 68px; }
+      .android-note { max-width: none; }
+    }
+    /* /app-card */
+  </style>
 </head>
 <body>
 
@@ -149,6 +177,22 @@
     <div class="answer">
       <p><strong>It depends on one question: are you visiting or living there?</strong> For a trip, we think <a href="/china-vpn/">Traveler's VPN</a> is the best answer, and we'll show our work below rather than just assert it. For multi-year residents and anyone on Android, <strong>Astrill</strong> remains the expat standard and is worth its $30/month in a way it isn't for a two-week holiday or a <a href="/guides/digital-nomad-china.html">season of remote work</a>, where a private monthly server costs half as much. ExpressVPN usually connects and costs accordingly. Self-hosting is the cheapest reliable option if you enjoy servers. And NordVPN, Surfshark, and every free VPN sit in the same bucket: sometimes connect, often don't, because their shared IP ranges are exactly what China blocklists.</p>
     </div>
+
+    <!-- app-card -->
+    <script>(function(){var u=navigator.userAgent,c=document.documentElement.classList;if(/Android/i.test(u))c.add('tv-android');else if(!/iPhone|iPad|iPod|Macintosh/.test(u)&&!/Mobi/i.test(u))c.add('tv-desk');})();</script>
+    <aside class="app-card">
+      <img src="/assets/icon-512.png" alt="">
+      <div class="copy">
+        <p class="t">For a trip, we think it's us. <span class="accent">Here's the free 3 days to check.</span></p>
+        <p class="s">Traveler's VPN: smart split tunneling for iPhone, iPad, and Mac. Free 3-day trial, no account.</p>
+      </div>
+      <div class="go">
+        <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+        <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
+        <p class="android-note">Traveler's VPN is for iPhone, iPad, and Mac. On Android? <a href="/guides/best-vpn-for-china.html">See our honest ranking</a>.</p>
+      </div>
+    </aside>
+    <!-- /app-card -->
 
     <style>
       .blk { width: 100%; border-collapse: collapse; margin: 18px 0 8px; font-size: 15px; }
@@ -214,6 +258,7 @@
     <h2>For a trip, we think it's us. <span class="accent">Here's the free 3 days to check.</span></h2>
     <p class="sub">Traveler's VPN provisions a private server nobody shares and keeps WeChat, Alipay, and Didi direct. Free 3-day trial, $9.99 for a 7-day trip, no account to make. Test it before you fly.</p>
     <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+    <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
     <p class="meta">iPhone · iPad · Mac · One purchase, Family Sharing supported</p>
   </div>
 
@@ -304,7 +349,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href*="apps.apple.com"]');
     if (!a || typeof gtag !== 'function') return;
-    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : 'body';
+    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : a.closest('.app-card') ? 'answer_card' : 'body';
     gtag('event', 'app_store_click', { placement: placement, page_slug: location.pathname });
   });
   </script>

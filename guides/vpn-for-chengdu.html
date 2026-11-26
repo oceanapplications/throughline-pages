@@ -12,6 +12,7 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-itunes-app" content="app-id=6764288591">
   <title>VPN for Chengdu: do you need one, and which works (2026)</title>
   <meta name="description" content="Yes. Chengdu is the digital nomad favorite in China and fully behind the Great Firewall, with inland latency to plan for. What's blocked, Tianfu and Shuangliu airport wifi, SIM stores, the fastest server regions from the southwest, and the neighborhoods remote workers pick.">
   <meta property="og:title" content="Do I need a VPN in Chengdu? Yes, and pick the region for inland latency.">
@@ -120,7 +121,34 @@
     @media (max-width: 640px) { nav.top .links a:not(.cta) { display: none; } }
       footer .store-badge { display: inline-block; margin-top: 16px; }
     footer .store-badge img { height: 40px; width: auto; display: block; }
-</style>
+/* app-card */
+    .app-card { display: flex; align-items: center; gap: 16px; margin: -14px 0 34px; padding: 16px 18px;
+      background: linear-gradient(135deg, rgba(125,224,242,0.10), rgba(125,224,242,0.03));
+      border: 1px solid rgba(125,224,242,0.28); border-radius: 12px; }
+    .app-card > img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+    .app-card .copy { flex: 1; min-width: 0; }
+    .app-card .t { margin: 0; font-size: 16.5px; font-weight: 700; color: var(--text); line-height: 1.35; }
+    .app-card .t .accent { color: var(--cyan); }
+    .app-card .s { margin: 4px 0 0; font-size: 14px; color: var(--text-dim); }
+    .app-card .go { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .app-card .store-badge img { height: 44px; display: block; }
+    .qr-alt { display: none; align-items: center; gap: 10px; text-align: left; }
+    .qr-alt img { width: 84px; height: 84px; border-radius: 8px; background: #fff; padding: 4px; display: block; }
+    .qr-alt span { font-size: 12.5px; color: var(--text-dim); max-width: 92px; line-height: 1.35; }
+    .cta-band .qr-alt { justify-content: center; margin: 18px auto 0; }
+    .cta-band .qr-alt span { max-width: 190px; }
+    .android-note { display: none; font-size: 13.5px; color: var(--text-dim); max-width: 200px; }
+    html.tv-desk .qr-alt { display: flex; }
+    html.tv-android .app-card .store-badge { display: none; }
+    html.tv-android .android-note { display: block; }
+    @media (max-width: 640px) {
+      .app-card { flex-wrap: wrap; }
+      .app-card .copy { flex-basis: calc(100% - 68px); }
+      .app-card .go { width: 100%; justify-content: flex-start; padding-left: 68px; }
+      .android-note { max-width: none; }
+    }
+    /* /app-card */
+  </style>
 </head>
 <body>
 
@@ -149,6 +177,22 @@
     <div class="answer">
       <p><strong>Yes.</strong> Chengdu is the city nomads recommend to each other, for the rent, the food, the pace, and the cafe culture, and it sits behind the same firewall as everywhere else: WhatsApp, Google, Instagram, Slack, and Notion fail on every Chengdu network. The Chengdu-specific problem is geography. The city is 1,500 kilometers inland from the coast, so every foreign exit is farther away than from Shanghai or Shenzhen, and a badly chosen server region turns a Zoom call into a slideshow. Install the VPN before you fly, pick Hong Kong or Singapore, and Chengdu delivers on the reputation.</p>
     </div>
+
+    <!-- app-card -->
+    <script>(function(){var u=navigator.userAgent,c=document.documentElement.classList;if(/Android/i.test(u))c.add('tv-android');else if(!/iPhone|iPad|iPod|Macintosh/.test(u)&&!/Mobi/i.test(u))c.add('tv-desk');})();</script>
+    <aside class="app-card">
+      <img src="/assets/icon-512.png" alt="">
+      <div class="copy">
+        <p class="t">Inland latency, <span class="accent">handled by routing only what needs the tunnel.</span></p>
+        <p class="s">Traveler's VPN: smart split tunneling for iPhone, iPad, and Mac. Free 3-day trial, no account.</p>
+      </div>
+      <div class="go">
+        <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+        <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
+        <p class="android-note">Traveler's VPN is for iPhone, iPad, and Mac. On Android? <a href="/guides/best-vpn-for-china.html">See our honest ranking</a>.</p>
+      </div>
+    </aside>
+    <!-- /app-card -->
 
     <h2>Landing: Tianfu (TFU) and Shuangliu (CTU)</h2>
     <p>Most international flights now use Tianfu, an hour southeast of the center; Shuangliu is closer and handles the rest. Both have SMS-gated free wifi and the firewall starts on it. Metro Line 18 runs from Tianfu into the city and Line 10 from Shuangliu, both with Alipay's transit code; Didi from Tianfu takes a while and costs accordingly. Chengdu is also a major high-speed rail hub, with Chongqing about an hour and a half away and Xi'an under four hours, all bookable with a passport through Trip.com or the 12306 app.</p>
@@ -199,6 +243,7 @@
     <h2>Inland latency, <span class="accent">handled by routing only what needs the tunnel.</span></h2>
     <p class="sub">Traveler's VPN: a private server nobody shares, routed so Alipay, Didi, and the metro app stay direct while WhatsApp, Slack, and Google tunnel. Free 3-day trial, $9.99 for a 7-day trip or $14.99 a month for a longer stay.</p>
     <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+    <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
     <p class="meta">iPhone · iPad · Mac · One purchase, Family Sharing supported</p>
   </div>
 
@@ -289,7 +334,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href*="apps.apple.com"]');
     if (!a || typeof gtag !== 'function') return;
-    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : 'body';
+    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : a.closest('.app-card') ? 'answer_card' : 'body';
     gtag('event', 'app_store_click', { placement: placement, page_slug: location.pathname });
   });
   </script>

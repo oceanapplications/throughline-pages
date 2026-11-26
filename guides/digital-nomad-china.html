@@ -12,6 +12,7 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-itunes-app" content="app-id=6764288591">
   <title>Digital nomad in China (2026): visas, wifi, payments, and a VPN that lasts the month</title>
   <meta name="description" content="Can you work remotely from China? Yes, with more prep than any other country. The visa reality (there is no nomad visa), police registration, local SIM vs roaming eSIM, which work apps break, why your bank may lock you out, and the VPN setup that survives a 30 to 90 day stay.">
   <meta property="og:title" content="Digital nomad in China: what actually works.">
@@ -120,7 +121,34 @@
     @media (max-width: 640px) { nav.top .links a:not(.cta) { display: none; } }
       footer .store-badge { display: inline-block; margin-top: 16px; }
     footer .store-badge img { height: 40px; width: auto; display: block; }
-</style>
+/* app-card */
+    .app-card { display: flex; align-items: center; gap: 16px; margin: -14px 0 34px; padding: 16px 18px;
+      background: linear-gradient(135deg, rgba(125,224,242,0.10), rgba(125,224,242,0.03));
+      border: 1px solid rgba(125,224,242,0.28); border-radius: 12px; }
+    .app-card > img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+    .app-card .copy { flex: 1; min-width: 0; }
+    .app-card .t { margin: 0; font-size: 16.5px; font-weight: 700; color: var(--text); line-height: 1.35; }
+    .app-card .t .accent { color: var(--cyan); }
+    .app-card .s { margin: 4px 0 0; font-size: 14px; color: var(--text-dim); }
+    .app-card .go { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .app-card .store-badge img { height: 44px; display: block; }
+    .qr-alt { display: none; align-items: center; gap: 10px; text-align: left; }
+    .qr-alt img { width: 84px; height: 84px; border-radius: 8px; background: #fff; padding: 4px; display: block; }
+    .qr-alt span { font-size: 12.5px; color: var(--text-dim); max-width: 92px; line-height: 1.35; }
+    .cta-band .qr-alt { justify-content: center; margin: 18px auto 0; }
+    .cta-band .qr-alt span { max-width: 190px; }
+    .android-note { display: none; font-size: 13.5px; color: var(--text-dim); max-width: 200px; }
+    html.tv-desk .qr-alt { display: flex; }
+    html.tv-android .app-card .store-badge { display: none; }
+    html.tv-android .android-note { display: block; }
+    @media (max-width: 640px) {
+      .app-card { flex-wrap: wrap; }
+      .app-card .copy { flex-basis: calc(100% - 68px); }
+      .app-card .go { width: 100%; justify-content: flex-start; padding-left: 68px; }
+      .android-note { max-width: none; }
+    }
+    /* /app-card */
+  </style>
 </head>
 <body>
 
@@ -149,6 +177,22 @@
     <div class="answer">
       <p><strong>Yes, and thousands do, but China is the one country where the setup has to be finished before you land.</strong> There is no digital nomad visa, so most people work on a tourist entry of 30 to 90 days. Slack, Google Workspace, Notion, and Dropbox are blocked or crippled, your bank may lock you out for logging in from a Chinese IP, and hotel and cafe wifi want a phone number before they'll connect you. None of that is a dealbreaker. It's a checklist: a VPN installed and tested at home, Alipay linked to your card, a plan for a local SIM, and a private IP address so your logins look boring. This page is that checklist, with links to the deeper guides for every piece.</p>
     </div>
+
+    <!-- app-card -->
+    <script>(function(){var u=navigator.userAgent,c=document.documentElement.classList;if(/Android/i.test(u))c.add('tv-android');else if(!/iPhone|iPad|iPod|Macintosh/.test(u)&&!/Mobi/i.test(u))c.add('tv-desk');})();</script>
+    <aside class="app-card">
+      <img src="/assets/icon-512.png" alt="">
+      <div class="copy">
+        <p class="t">One private server for the whole stay. <span class="accent">Banking at home, calls nearby, local apps direct.</span></p>
+        <p class="s">Traveler's VPN: smart split tunneling for iPhone, iPad, and Mac. Free 3-day trial, no account.</p>
+      </div>
+      <div class="go">
+        <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+        <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
+        <p class="android-note">Traveler's VPN is for iPhone, iPad, and Mac. On Android? <a href="/guides/best-vpn-for-china.html">See our honest ranking</a>.</p>
+      </div>
+    </aside>
+    <!-- /app-card -->
 
     <h2>The visa reality, honestly</h2>
     <p>China has no digital nomad visa, and no visa that says "remote worker" on it. What people actually use:</p>
@@ -225,6 +269,7 @@
     <h2>One private server for the whole stay. <span class="accent">Banking at home, calls nearby, local apps direct.</span></h2>
     <p class="sub">Traveler's VPN: a private server nobody shares, $14.99 a month with a 3-day free trial, cancel anytime, no account to make. Pick your home country for banking or a nearby region for speed, and change it whenever you like.</p>
     <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+    <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
     <p class="meta">iPhone · iPad · Mac · One purchase, Family Sharing supported</p>
   </div>
 
@@ -315,7 +360,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href*="apps.apple.com"]');
     if (!a || typeof gtag !== 'function') return;
-    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : 'body';
+    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : a.closest('.app-card') ? 'answer_card' : 'body';
     gtag('event', 'app_store_click', { placement: placement, page_slug: location.pathname });
   });
   </script>

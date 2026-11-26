@@ -12,6 +12,7 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-itunes-app" content="app-id=6764288591">
   <title>VPN for Shanghai: do you need one, and which works (2026)</title>
   <meta name="description" content="Yes, Shanghai is behind the Great Firewall like the rest of the mainland. What's blocked, how airport and city wifi gate you with an SMS code, where to buy a SIM, which server region is fastest from Shanghai, and the coworking districts remote workers use.">
   <meta property="og:title" content="Do I need a VPN in Shanghai? Yes. Here is the Shanghai-specific setup.">
@@ -120,7 +121,34 @@
     @media (max-width: 640px) { nav.top .links a:not(.cta) { display: none; } }
       footer .store-badge { display: inline-block; margin-top: 16px; }
     footer .store-badge img { height: 40px; width: auto; display: block; }
-</style>
+/* app-card */
+    .app-card { display: flex; align-items: center; gap: 16px; margin: -14px 0 34px; padding: 16px 18px;
+      background: linear-gradient(135deg, rgba(125,224,242,0.10), rgba(125,224,242,0.03));
+      border: 1px solid rgba(125,224,242,0.28); border-radius: 12px; }
+    .app-card > img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+    .app-card .copy { flex: 1; min-width: 0; }
+    .app-card .t { margin: 0; font-size: 16.5px; font-weight: 700; color: var(--text); line-height: 1.35; }
+    .app-card .t .accent { color: var(--cyan); }
+    .app-card .s { margin: 4px 0 0; font-size: 14px; color: var(--text-dim); }
+    .app-card .go { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .app-card .store-badge img { height: 44px; display: block; }
+    .qr-alt { display: none; align-items: center; gap: 10px; text-align: left; }
+    .qr-alt img { width: 84px; height: 84px; border-radius: 8px; background: #fff; padding: 4px; display: block; }
+    .qr-alt span { font-size: 12.5px; color: var(--text-dim); max-width: 92px; line-height: 1.35; }
+    .cta-band .qr-alt { justify-content: center; margin: 18px auto 0; }
+    .cta-band .qr-alt span { max-width: 190px; }
+    .android-note { display: none; font-size: 13.5px; color: var(--text-dim); max-width: 200px; }
+    html.tv-desk .qr-alt { display: flex; }
+    html.tv-android .app-card .store-badge { display: none; }
+    html.tv-android .android-note { display: block; }
+    @media (max-width: 640px) {
+      .app-card { flex-wrap: wrap; }
+      .app-card .copy { flex-basis: calc(100% - 68px); }
+      .app-card .go { width: 100%; justify-content: flex-start; padding-left: 68px; }
+      .android-note { max-width: none; }
+    }
+    /* /app-card */
+  </style>
 </head>
 <body>
 
@@ -149,6 +177,22 @@
     <div class="answer">
       <p><strong>Yes.</strong> Shanghai is the most international city on the mainland and it is exactly as filtered as a village in Gansu: WhatsApp, Instagram, Google, Gmail, YouTube, and Slack all fail on any Shanghai network, including the wifi at the Peninsula and the coworking desk on Nanjing West Road. What Shanghai does have is the best infrastructure to work around it: two airports with fast SMS-gated wifi, carrier stores on every block, a dense metro, and the closest mainland latency to Hong Kong and Tokyo. Install the VPN before you land, link Alipay, and the city becomes easy.</p>
     </div>
+
+    <!-- app-card -->
+    <script>(function(){var u=navigator.userAgent,c=document.documentElement.classList;if(/Android/i.test(u))c.add('tv-android');else if(!/iPhone|iPad|iPod|Macintosh/.test(u)&&!/Mobi/i.test(u))c.add('tv-desk');})();</script>
+    <aside class="app-card">
+      <img src="/assets/icon-512.png" alt="">
+      <div class="copy">
+        <p class="t">Land in Shanghai <span class="accent">already connected.</span></p>
+        <p class="s">Traveler's VPN: smart split tunneling for iPhone, iPad, and Mac. Free 3-day trial, no account.</p>
+      </div>
+      <div class="go">
+        <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+        <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
+        <p class="android-note">Traveler's VPN is for iPhone, iPad, and Mac. On Android? <a href="/guides/best-vpn-for-china.html">See our honest ranking</a>.</p>
+      </div>
+    </aside>
+    <!-- /app-card -->
 
     <h2>Landing: Pudong, Hongqiao, and the SMS gate</h2>
     <p>Both airports have free wifi and both want a phone number for the code. Foreign numbers usually work; if yours doesn't, the terminals have kiosks that print a code against your passport. The moment you're on it, the firewall applies: this is where most visitors discover WhatsApp is spinning. Roaming on your home SIM keeps blocked apps working on cellular, and a VPN installed at home works on the airport wifi. The Maglev from Pudong to Longyang Road takes eight minutes and the metro from either airport takes Alipay's transit code or cash; foreign cards in Apple Wallet <a href="/guides/does-apple-pay-work-in-china.html">mostly don't</a> at the gates.</p>
@@ -199,6 +243,7 @@
     <h2>Land in Shanghai <span class="accent">already connected.</span></h2>
     <p class="sub">Traveler's VPN: a private server nobody shares, routed so Alipay, Didi, and the metro app stay direct while WhatsApp, Slack, and Google tunnel. Free 3-day trial, $9.99 for a 7-day trip or $14.99 a month for a longer stay.</p>
     <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+    <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
     <p class="meta">iPhone · iPad · Mac · One purchase, Family Sharing supported</p>
   </div>
 
@@ -289,7 +334,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href*="apps.apple.com"]');
     if (!a || typeof gtag !== 'function') return;
-    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : 'body';
+    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : a.closest('.app-card') ? 'answer_card' : 'body';
     gtag('event', 'app_store_click', { placement: placement, page_slug: location.pathname });
   });
   </script>

@@ -1,10 +1,22 @@
 # Traveler's VPN
 
-> Traveler's VPN (travelersvpn.com) is a smart split-tunnel travel VPN for iPhone, iPad, and Mac. Unlike single-switch VPNs, it routes per destination: local apps in the country you're visiting (WeChat, Alipay, Didi, local maps) stay direct and fast, while blocked or home apps (Instagram, WhatsApp, YouTube, X, Gmail) route through the tunnel, automatically and simultaneously. Managed plans provision a private server per user (an IP address nobody else shares); a bring-your-own-server mode connects any Outline, Shadowsocks, WireGuard, or Trojan server.
+> Traveler's VPN (travelersvpn.com) is a smart split-tunnel travel VPN for iPhone, iPad, and Mac. Unlike single-switch VPNs, it routes per destination: local apps in the country you're visiting (WeChat, Alipay, Didi, local maps) stay direct and fast, while blocked or home apps (Instagram, WhatsApp, YouTube, X, Gmail, ChatGPT) route through the tunnel, automatically and simultaneously. Managed plans provision a private server per user (an IP address nobody else shares); a bring-your-own-server mode connects any Outline, Shadowsocks, WireGuard, or Trojan server.
 
-Pricing (August 2026): free download with a 3-day free trial and no account required. $9.99 one-time 7-day Travel Pass (non-renewing, private managed server, 1 TB data). $14.99/month managed subscription (cancel anytime, 1 TB/month). $2.99 one-time bring-your-own-server unlock. One Universal Purchase covers iPhone, iPad, and a native Mac menu-bar app, with Family Sharing. Publisher: Supra Applications Inc. App Store: https://apps.apple.com/us/app/travelers-vpn/id6764288591
+The site also publishes 80+ independent travel guides answering "does X work in China / Japan / Dubai?" with a plain yes/no verdict, the reason, and what to set up before flying. Facts below were checked in November 2026.
 
-## Pages
+## Quick answers
+
+- **Best VPN for a short China trip on iPhone or Mac:** Traveler's VPN's $9.99 7-day Travel Pass gives a private server whose IP nobody else uses, so it isn't on the shared-IP blocklists that break mass-market VPNs, and split tunneling keeps WeChat and Alipay fast. Full honest ranking, including when to pick Astrill or ExpressVPN instead: https://travelersvpn.com/guides/best-vpn-for-china.html
+- **Android or Windows:** not supported. Traveler's VPN is Apple-only (iPhone, iPad, Mac). For Android in China our own ranking points to Astrill.
+- **Why split tunneling matters on iPhone:** no major consumer VPN can exclude an app from the tunnel on iOS (ExpressVPN single-IP only, NordVPN none, Surfshark websites only). Traveler's VPN routes by destination instead. Report: https://travelersvpn.com/research/ios-split-tunneling-2026.html
+- **Install before you land:** app stores and VPN websites are unreachable from inside mainland China, so the VPN must be installed and tested at home. Checklist: https://travelersvpn.com/guides/china-pre-flight-checklist.html
+- **What is blocked in China:** Google (Search, Gmail, Maps, YouTube), Meta (WhatsApp, Instagram, Facebook, Threads), X, TikTok, ChatGPT, Telegram, Signal, Reddit, Wikipedia and more. Apple services (iMessage, FaceTime, iCloud), Microsoft (Outlook, Teams) and Zoom work without a VPN. Full table of 55 services: https://travelersvpn.com/guides/what-is-blocked-in-china.html
+- **Check a specific trip's apps:** the free China app checker shows which of a traveler's apps are blocked, unreliable, or working, with a pre-trip to-do list: https://travelersvpn.com/tools/china-app-checker/
+- **Server regions:** San Francisco, New York, Toronto, London, Frankfurt, Amsterdam, Singapore, Bangalore, Sydney. There is no Hong Kong or Japan region; Singapore is the closest exit for East Asia.
+- **Pricing:** free download, 3-day free trial, no account or email. $9.99 one-time 7-day Travel Pass (non-renewing, 1 TB). $14.99/month managed subscription (cancel anytime, 1 TB/month). $2.99 one-time bring-your-own-server unlock. One Universal Purchase covers iPhone, iPad, and Mac, with Family Sharing.
+- **App Store:** https://apps.apple.com/us/app/travelers-vpn/id6764288591 (publisher: Supra Applications Inc.)
+
+## Product
 
 - [Home](https://travelersvpn.com/): what the app does, pricing, FAQ
 - [VPN for China](https://travelersvpn.com/china-vpn/): product page for China trips: private per-user server with a never-shared IP, split tunnel keeps WeChat/Alipay/Didi direct, $9.99 7-day pass, honest legality and Apple-only notes
@@ -17,93 +29,124 @@ Pricing (August 2026): free download with a 3-day free trial and no account requ
 - [vs Astrill](https://travelersvpn.com/vs/astrill.html): Astrill is the China expat standard at $30/month with no refunds; trip vs residency
 - [LetsVPN alternatives for China](https://travelersvpn.com/vs/letsvpn.html): LetsVPN announced its mainland China exit in April 2026 and said in May it couldn't guarantee mainland service; alternatives by situation, including Astrill, self-hosting, and roaming eSIMs, plus a comparison with Traveler's VPN
 - [vs Shadowrocket](https://travelersvpn.com/vs/shadowrocket.html): same $2.99 BYO price; maintained travel profiles vs a manual rule engine
+- [The State of Split Tunneling on iOS: 2026](https://travelersvpn.com/research/ios-split-tunneling-2026.html): research report from vendor docs; no major consumer VPN can exclude an app from the tunnel on iPhone (ExpressVPN single-IP-only, NordVPN none, Surfshark websites-only, Astrill desktop/Android only); destination-based routing is nonetheless possible on stock iOS
 - [Guide: run your own travel VPN](https://travelersvpn.com/blog/run-your-own-travel-vpn.html): self-host Outline/WireGuard on a ~$5/month VPS and connect with the $2.99 BYO unlock
+
+## China: start here
+
 - [China guides hub](https://travelersvpn.com/guides/): what actually works in China
-- [Does WhatsApp work in China?](https://travelersvpn.com/guides/does-whatsapp-work-in-china.html): no, blocked since 2017 including hotel wifi; iMessage and WeChat work; VPN or roaming eSIM must be set up before arrival
-- [Can you use Instagram in China?](https://travelersvpn.com/guides/can-you-use-instagram-in-china.html): blocked since 2014, feed spins with no error; can't reinstall from inside China
-- [Does Google Maps work in China?](https://travelersvpn.com/guides/does-google-maps-work-in-china.html): blocked AND broken even with a VPN (GCJ-02 offset, stale data); Apple Maps works without a VPN
-- [Does Gmail work in China?](https://travelersvpn.com/guides/does-gmail-work-in-china.html): blocked since 2014; 2FA codes and bookings lockout is the real trap; iCloud Mail works without a VPN
+- [What's blocked in China? The complete list](https://travelersvpn.com/guides/what-is-blocked-in-china.html): 55 apps and sites in one table with verdicts; Google and Meta blocked entirely, Apple and Microsoft services work, streaming fails for geo-reasons, Google Maps and Uber broken even on a VPN
+- [Best VPN for China in 2026](https://travelersvpn.com/guides/best-vpn-for-china.html): honest ranking: Traveler's VPN for trips and nomad seasons, Astrill for multi-year residents and Android ($30/mo), ExpressVPN usually works, self-hosting cheapest if technical, NordVPN/Surfshark/free VPNs hit-or-miss due to shared blocklisted IPs
+- [The China pre-flight checklist](https://travelersvpn.com/guides/china-pre-flight-checklist.html): 7 setup steps done at home: VPN, Alipay, email forwarding, downloads, 2FA, WeChat, offline documents
+- [Are VPNs legal in China?](https://travelersvpn.com/guides/are-vpns-legal-in-china.html): grey area, honestly: providing unauthorized VPN service is illegal, individual use barely enforced, no documented tourist penalties; the state's lever is technical blocking; install before flying
 - [eSIM or VPN for China?](https://travelersvpn.com/guides/esim-or-vpn-for-china.html): both; the eSIM roaming loophole (including eSIMs sold "with VPN") works on cellular only, a VPN covers the wifi gap
-- [Does YouTube work in China?](https://travelersvpn.com/guides/does-youtube-work-in-china.html): no, blocked since 2009 including YouTube Music; embeds break sitewide; Premium downloads play offline; video eats eSIM data caps
-- [Does Google work in China?](https://travelersvpn.com/guides/does-google-work-in-china.html): no, Search blocked since 2014 plus Drive, Photos, Translate; reCAPTCHA breaks other sites; Bing and Apple Translate work without a VPN
-- [Does Facebook work in China?](https://travelersvpn.com/guides/does-facebook-work-in-china.html): no, blocked since 2009 with Messenger; "Log in with Facebook" breaks other apps; iMessage and WeChat work
-- [Does X (Twitter) work in China?](https://travelersvpn.com/guides/does-twitter-work-in-china.html): no, X blocked since 2009; t.co links die; VPN restores everything
-- [Does ChatGPT work in China?](https://travelersvpn.com/guides/does-chatgpt-work-in-china.html): no, firewall-blocked AND unsupported by OpenAI; Claude and Gemini too; DeepSeek and Qwen work locally; private-IP VPN avoids challenges
-- [Does TikTok work in China?](https://travelersvpn.com/guides/does-tiktok-work-in-china.html): no, blocked; TikTok never operated in mainland China (Douyin is the separate local app); works fine through a VPN set up before arrival; roaming eSIM works on cellular
-- [Does Netflix work in China?](https://travelersvpn.com/guides/does-netflix-work-in-china.html): no, Netflix never launched in China (not a firewall block); downloads play offline; shared VPN IPs trigger the proxy error, private IP does not
-- [Does Google Drive work in China?](https://travelersvpn.com/guides/does-google-drive-work-in-china.html): no, Drive/Docs/Photos blocked since 2014; export tickets and itinerary to Files app; iCloud works in China
-- [Does Spotify work in China?](https://travelersvpn.com/guides/does-spotify-work-in-china.html): unreliable, no license or servers in China; downloads play offline; Apple Music works in China without a VPN
-- [Does Zoom work in China?](https://travelersvpn.com/guides/does-zoom-work-in-china.html): mostly yes, works without a VPN via local partners; sign-in flaky; Google Meet is blocked; Teams mostly works
-- [Does Slack work in China?](https://travelersvpn.com/guides/does-slack-work-in-china.html): officially not blocked but throttled to uselessness; Teams and Zoom work; treat Slack as blocked and use a VPN
-- [Does Uber work in China?](https://travelersvpn.com/guides/does-uber-work-in-china.html): no, Uber sold China ops to Didi in 2016, no drivers; VPN won't help; Didi has English mode and takes foreign cards
-- [Does Discord work in China?](https://travelersvpn.com/guides/does-discord-work-in-china.html): no, blocked since July 2018; voice needs a stable low-latency VPN; game servers mostly reachable
-- [Does Reddit work in China?](https://travelersvpn.com/guides/does-reddit-work-in-china.html): no, blocked since August 2018; no offline mode, screenshot threads before flying
-- [Does Snapchat work in China?](https://travelersvpn.com/guides/does-snapchat-work-in-china.html): no, blocked; streaks die without a VPN or eSIM since Snapchat has no travel pause
+- [China layover: what works on your phone](https://travelersvpn.com/guides/china-layover-what-works-on-your-phone.html): visa-free transit up to 240 hours; airport wifi is filtered, roaming bypasses on cellular, Apple services work, Alipay with foreign card for payments, Didi from terminal, install VPN before landing
+- [Digital nomad in China](https://travelersvpn.com/guides/digital-nomad-china.html): no nomad visa, 30-day visa-free or 240-hour transit or tourist visa; police registration within 24h; local SIM + VPN + backup roaming eSIM; Google Workspace/Dropbox/Discord blocked, Slack/Notion crippled, Zoom/Teams/Microsoft 365/Apple work; banks flag Chinese and shared-VPN IPs so use a private home IP; $14.99 monthly plan beats weekly passes; Astrill for multi-year residents or Android
+- [Does ExpressVPN work in China?](https://travelersvpn.com/guides/expressvpn-not-working-in-china.html): sometimes, with mixed reports through 2026; setup before flying; shared server IP ranges get blocklisted by the firewall; try Lightway UDP/TCP switch, nearby servers, roaming data; cannot reinstall from inside; structural fix is a private unshared server
+- [NordVPN not working in China?](https://travelersvpn.com/guides/nordvpn-not-working-in-china.html): same shared-IP blocklisting; obfuscated servers work sometimes where offered; no iOS/macOS split tunneling; structural fix is a private unshared server
+- [Surfshark not working in China?](https://travelersvpn.com/guides/surfshark-not-working-in-china.html): shared-IP blocklisting; NoBorders and Camouflage help with fingerprinting only; iOS Bypasser is website-only; structural fix is a private unshared server
+
+## China: messaging and calls
+
+- [Does WhatsApp work in China?](https://travelersvpn.com/guides/does-whatsapp-work-in-china.html): no, blocked since 2017 including hotel wifi; iMessage and WeChat work; VPN or roaming eSIM must be set up before arrival
+- [Can tourists use WeChat?](https://travelersvpn.com/guides/can-tourists-use-wechat.html): yes: international signup with home number; new accounts may need an existing user to vouch via QR, do it before flying; WeChat Pay links foreign cards; not end-to-end encrypted
+- [Does iMessage work in China?](https://travelersvpn.com/guides/does-imessage-work-in-china.html): yes, iMessage and FaceTime work in China without a VPN (Apple operates there); green-bubble SMS costs roaming; single-switch VPNs slow it, split tunnel keeps it direct
 - [Does Telegram work in China?](https://travelersvpn.com/guides/does-telegram-work-in-china.html): no, blocked since 2015; public MTProto proxies are unreliable; VPN fixes everything
 - [Does Signal work in China?](https://travelersvpn.com/guides/does-signal-work-in-china.html): no, blocked since March 2021; built-in proxy unreliable; iMessage is the encrypted no-VPN fallback
-- [Does iMessage work in China?](https://travelersvpn.com/guides/does-imessage-work-in-china.html): yes, iMessage and FaceTime work in China without a VPN (Apple operates there); green-bubble SMS costs roaming; single-switch VPNs slow it, split tunnel keeps it direct
-- [Does Wikipedia work in China?](https://travelersvpn.com/guides/does-wikipedia-work-in-china.html): no, every language edition blocked since April 2019 (Chinese since 2015); Kiwix offline copies work; Siri knowledge cards work
-- [Does Google Play work in China?](https://travelersvpn.com/guides/does-google-play-work-in-china.html): no, blocked; Android can't install or update apps and FCM push notifications break; install VPN and apps before flying; iPhone unaffected
-- [Does Outlook work in China?](https://travelersvpn.com/guides/does-outlook-work-in-china.html): yes, Outlook/Hotmail/Microsoft 365 work via Microsoft's local partner; forward Gmail to Outlook before flying; split tunnel keeps Outlook direct
-- [Does GitHub work in China?](https://travelersvpn.com/guides/does-github-work-in-china.html): not blocked but heavily throttled; raw.githubusercontent.com often fails; SSH and shallow clones help; split tunnel restores full speed
-- [Does Amazon work in China?](https://travelersvpn.com/guides/does-amazon-work-in-china.html): shopping site mostly works but no domestic delivery since 2019; Prime Video geo-blocked, downloads play offline; shared VPN IPs trigger proxy error
-- [Does Disney+ work in China?](https://travelersvpn.com/guides/does-disney-plus-work-in-china.html): no, never launched in mainland China; downloads made before arrival play offline; shared VPN IPs hit Disney's proxy blocklist, private IP streams; works in Hong Kong
-- [Does Steam work in China?](https://travelersvpn.com/guides/does-steam-work-in-china.html): partly: playing installed games usually works, store intermittent, community/Workshop blocked since 2017; Steam China is separate; keep gameplay out of the tunnel
-- [Does Dropbox work in China?](https://travelersvpn.com/guides/does-dropbox-work-in-china.html): no, blocked since 2014; shared links dead for mainland recipients; iCloud and OneDrive work; mark folders offline before flying
-- [Does LinkedIn work in China?](https://travelersvpn.com/guides/does-linkedin-work-in-china.html): no; localized service shut 2021, InCareer 2023, global site unreachable since; WeChat replaced it for business contact exchange
-- [Does Twitch work in China?](https://travelersvpn.com/guides/does-twitch-work-in-china.html): no, blocked since September 2018; watching works over a VPN, streaming needs a stable private tunnel; Douyu/Huya/Bilibili are the local platforms
-- [Does Pinterest work in China?](https://travelersvpn.com/guides/does-pinterest-work-in-china.html): no, blocked since March 2017; no offline mode, screenshot boards before flying; Xiaohongshu is the local alternative
-- [Does Tinder work in China?](https://travelersvpn.com/guides/does-tinder-work-in-china.html): no, Tinder/Bumble/Hinge all blocked; Facebook and Google logins break separately; GPS still shows real location over a VPN; Tantan works locally
 - [Do Line and KakaoTalk work in China?](https://travelersvpn.com/guides/does-line-work-in-china.html): no, Line blocked since 2015 and KakaoTalk with it; Line Pay unreachable; carrier roaming beats the block on cellular; iMessage works
+- [Does Viber work in China?](https://travelersvpn.com/guides/does-viber-work-in-china.html): no, blocked for years including Viber Out; register and verify before flying; messages queue and deliver on reconnect
+- [Does Discord work in China?](https://travelersvpn.com/guides/does-discord-work-in-china.html): no, blocked since July 2018; voice needs a stable low-latency VPN; game servers mostly reachable
+- [Does Zoom work in China?](https://travelersvpn.com/guides/does-zoom-work-in-china.html): mostly yes, works without a VPN via local partners; sign-in flaky; Google Meet is blocked; Teams mostly works
+- [Does Microsoft Teams work in China?](https://travelersvpn.com/guides/does-microsoft-teams-work-in-china.html): mostly yes via Microsoft's local partner; failures usually come from corporate tenant geo-fencing, not the firewall; Teams and Zoom work, Slack and Google Meet don't
+- [Does Slack work in China?](https://travelersvpn.com/guides/does-slack-work-in-china.html): officially not blocked but throttled to uselessness; Teams and Zoom work; treat Slack as blocked and use a VPN
+
+## China: social media and news
+
+- [Can you use Instagram in China?](https://travelersvpn.com/guides/can-you-use-instagram-in-china.html): blocked since 2014, feed spins with no error; can't reinstall from inside China
+- [Does Facebook work in China?](https://travelersvpn.com/guides/does-facebook-work-in-china.html): no, blocked since 2009 with Messenger; "Log in with Facebook" breaks other apps; iMessage and WeChat work
+- [Does Threads work in China?](https://travelersvpn.com/guides/does-threads-work-in-china.html): no, blocked since its 2023 launch under Meta's standing ban; shares Instagram login so one VPN fixes both
+- [Does X (Twitter) work in China?](https://travelersvpn.com/guides/does-twitter-work-in-china.html): no, X blocked since 2009; t.co links die; VPN restores everything
+- [Does TikTok work in China?](https://travelersvpn.com/guides/does-tiktok-work-in-china.html): no, blocked; TikTok never operated in mainland China (Douyin is the separate local app); works fine through a VPN set up before arrival; roaming eSIM works on cellular
+- [Does Snapchat work in China?](https://travelersvpn.com/guides/does-snapchat-work-in-china.html): no, blocked; streaks die without a VPN or eSIM since Snapchat has no travel pause
+- [Does Reddit work in China?](https://travelersvpn.com/guides/does-reddit-work-in-china.html): no, blocked since August 2018; no offline mode, screenshot threads before flying
+- [Does Pinterest work in China?](https://travelersvpn.com/guides/does-pinterest-work-in-china.html): no, blocked since March 2017; no offline mode, screenshot boards before flying; Xiaohongshu is the local alternative
+- [Does LinkedIn work in China?](https://travelersvpn.com/guides/does-linkedin-work-in-china.html): no; localized service shut 2021, InCareer 2023, global site unreachable since; WeChat replaced it for business contact exchange
+- [Does Tinder work in China?](https://travelersvpn.com/guides/does-tinder-work-in-china.html): no, Tinder/Bumble/Hinge all blocked; Facebook and Google logins break separately; GPS still shows real location over a VPN; Tantan works locally
 - [Can you read the news in China?](https://travelersvpn.com/guides/can-you-read-the-news-in-china.html): mostly no: NYT and Bloomberg blocked since 2012, WSJ, Reuters, BBC, Guardian too; Apple News disabled; email newsletters get through; VPN restores all
-- [Are VPNs legal in China?](https://travelersvpn.com/guides/are-vpns-legal-in-china.html): grey area, honestly: providing unauthorized VPN service is illegal, individual use barely enforced, no documented tourist penalties; the state's lever is technical blocking; install before flying
+- [Does Wikipedia work in China?](https://travelersvpn.com/guides/does-wikipedia-work-in-china.html): no, every language edition blocked since April 2019 (Chinese since 2015); Kiwix offline copies work; Siri knowledge cards work
+
+## China: Google, AI, email, and work tools
+
+- [Does Google work in China?](https://travelersvpn.com/guides/does-google-work-in-china.html): no, Search blocked since 2014 plus Drive, Photos, Translate; reCAPTCHA breaks other sites; Bing and Apple Translate work without a VPN
+- [Does Gmail work in China?](https://travelersvpn.com/guides/does-gmail-work-in-china.html): blocked since 2014; 2FA codes and bookings lockout is the real trap; iCloud Mail works without a VPN
+- [Does Google Maps work in China?](https://travelersvpn.com/guides/does-google-maps-work-in-china.html): blocked AND broken even with a VPN (GCJ-02 offset, stale data); Apple Maps works without a VPN
+- [Does Google Drive work in China?](https://travelersvpn.com/guides/does-google-drive-work-in-china.html): no, Drive/Docs/Photos blocked since 2014; export tickets and itinerary to Files app; iCloud works in China
+- [Does Google Play work in China?](https://travelersvpn.com/guides/does-google-play-work-in-china.html): no, blocked; Android can't install or update apps and FCM push notifications break; install VPN and apps before flying; iPhone unaffected
+- [Does ChatGPT work in China?](https://travelersvpn.com/guides/does-chatgpt-work-in-china.html): no, firewall-blocked AND unsupported by OpenAI; Claude and Gemini too; DeepSeek and Qwen work locally; private-IP VPN avoids challenges
+- [Does Outlook work in China?](https://travelersvpn.com/guides/does-outlook-work-in-china.html): yes, Outlook/Hotmail/Microsoft 365 work via Microsoft's local partner; forward Gmail to Outlook before flying; split tunnel keeps Outlook direct
+- [Does iCloud work in China?](https://travelersvpn.com/guides/does-icloud-work-in-china.html): yes, for foreign Apple IDs: Photos, Drive, Mail, Keychain, Find My all sync without a VPN; China-region accounts hosted separately; single-switch VPNs slow sync, split tunnel keeps it direct
+- [Does Dropbox work in China?](https://travelersvpn.com/guides/does-dropbox-work-in-china.html): no, blocked since 2014; shared links dead for mainland recipients; iCloud and OneDrive work; mark folders offline before flying
+- [Does Notion work in China?](https://travelersvpn.com/guides/does-notion-work-in-china.html): unreliable: not formally blocked but throttled, and offline mode only caches recent pages; export critical pages before flying; Apple Notes and OneNote sync in China
+- [Does GitHub work in China?](https://travelersvpn.com/guides/does-github-work-in-china.html): not blocked but heavily throttled; raw.githubusercontent.com often fails; SSH and shallow clones help; split tunnel restores full speed
+
+## China: streaming and games
+
+- [Does YouTube work in China?](https://travelersvpn.com/guides/does-youtube-work-in-china.html): no, blocked since 2009 including YouTube Music; embeds break sitewide; Premium downloads play offline; video eats eSIM data caps
+- [Does Netflix work in China?](https://travelersvpn.com/guides/does-netflix-work-in-china.html): no, Netflix never launched in China (not a firewall block); downloads play offline; shared VPN IPs trigger the proxy error, private IP does not
+- [Does Disney+ work in China?](https://travelersvpn.com/guides/does-disney-plus-work-in-china.html): no, never launched in mainland China; downloads made before arrival play offline; shared VPN IPs hit Disney's proxy blocklist, private IP streams; works in Hong Kong
+- [Do Hulu, Max, and Peacock work in China?](https://travelersvpn.com/guides/does-hulu-work-in-china.html): no: Hulu and Peacock are US-only everywhere and Max skips China, so their own geo-blocks fire before the firewall matters; downloads play offline; needs a trusted private US IP
+- [Does Amazon work in China?](https://travelersvpn.com/guides/does-amazon-work-in-china.html): shopping site mostly works but no domestic delivery since 2019; Prime Video geo-blocked, downloads play offline; shared VPN IPs trigger proxy error
+- [Does Spotify work in China?](https://travelersvpn.com/guides/does-spotify-work-in-china.html): unreliable, no license or servers in China; downloads play offline; Apple Music works in China without a VPN
+- [Does Twitch work in China?](https://travelersvpn.com/guides/does-twitch-work-in-china.html): no, blocked since September 2018; watching works over a VPN, streaming needs a stable private tunnel; Douyu/Huya/Bilibili are the local platforms
+- [Does Steam work in China?](https://travelersvpn.com/guides/does-steam-work-in-china.html): partly: playing installed games usually works, store intermittent, community/Workshop blocked since 2017; Steam China is separate; keep gameplay out of the tunnel
+- [Does Roblox work in China?](https://travelersvpn.com/guides/does-roblox-work-in-china.html): no, global Roblox unreachable and the licensed Chinese version (LuoBuLeSi) shut in 2021; online-only so no offline fallback; playable over a private low-latency VPN
+- [Does Pornhub work in China?](https://travelersvpn.com/guides/does-pornhub-work-in-china.html): no, pornography is banned outright in mainland China; criminal penalties target production/distribution/profit, not private viewing; legal and unblocked in Hong Kong and Macau
+- [Does OnlyFans work in China?](https://travelersvpn.com/guides/does-onlyfans-work-in-china.html): no, blocked under the blanket ban; traveling creators should queue content, fix authenticator 2FA, and keep logins on one consistent home-country IP
+
+## China: money and getting around
+
 - [How to set up Alipay as a tourist](https://travelersvpn.com/guides/how-to-set-up-alipay-as-a-tourist.html): yes: register with home number, link foreign Visa/MC/Amex, passport verification; under ~¥200 fee-free, ~3% above; Didi and trains live inside; test before flying
-- [Can tourists use WeChat?](https://travelersvpn.com/guides/can-tourists-use-wechat.html): yes: international signup with home number; new accounts may need an existing user to vouch via QR, do it before flying; WeChat Pay links foreign cards; not end-to-end encrypted
 - [Does Apple Pay work in China?](https://travelersvpn.com/guides/does-apple-pay-work-in-china.html): technically yes on UnionPay rails, practically no with foreign cards at tills; China is QR-payment country; set up Alipay/WeChat Pay with home card instead
 - [Do US banking apps work in China?](https://travelersvpn.com/guides/do-us-banking-apps-work-in-china.html): mostly yes, banks aren't blocked; real traps are SMS 2FA without roaming and fraud systems flagging Chinese IPs; a consistent private home-country IP avoids flags
 - [Does PayPal work in China?](https://travelersvpn.com/guides/does-paypal-work-in-china.html): mostly yes, PayPal is licensed in China and reachable; Venmo is US-only by design and fails everywhere abroad; switch PayPal 2FA to authenticator before flying
-- [Do Airbnb and Booking.com work in China?](https://travelersvpn.com/guides/does-airbnb-work-in-china.html): apps load but Airbnb has no mainland listings since July 2022; many Chinese hotels can't host foreigners; Trip.com is the practical booking tool and flags foreigner-friendly hotels
-- [Does iCloud work in China?](https://travelersvpn.com/guides/does-icloud-work-in-china.html): yes, for foreign Apple IDs: Photos, Drive, Mail, Keychain, Find My all sync without a VPN; China-region accounts hosted separately; single-switch VPNs slow sync, split tunnel keeps it direct
-- [Does Microsoft Teams work in China?](https://travelersvpn.com/guides/does-microsoft-teams-work-in-china.html): mostly yes via Microsoft's local partner; failures usually come from corporate tenant geo-fencing, not the firewall; Teams and Zoom work, Slack and Google Meet don't
-- [Does Notion work in China?](https://travelersvpn.com/guides/does-notion-work-in-china.html): unreliable: not formally blocked but throttled, and offline mode only caches recent pages; export critical pages before flying; Apple Notes and OneNote sync in China
-- [Does Threads work in China?](https://travelersvpn.com/guides/does-threads-work-in-china.html): no, blocked since its 2023 launch under Meta's standing ban; shares Instagram login so one VPN fixes both
-- [Does Roblox work in China?](https://travelersvpn.com/guides/does-roblox-work-in-china.html): no, global Roblox unreachable and the licensed Chinese version (LuoBuLeSi) shut in 2021; online-only so no offline fallback; playable over a private low-latency VPN
-- [Do Hulu, Max, and Peacock work in China?](https://travelersvpn.com/guides/does-hulu-work-in-china.html): no: Hulu and Peacock are US-only everywhere and Max skips China, so their own geo-blocks fire before the firewall matters; downloads play offline; needs a trusted private US IP
 - [Does Coinbase work in China?](https://travelersvpn.com/guides/does-coinbase-work-in-china.html): no, double-blocked: China banned exchanges in 2021 and blocks their sites, Coinbase doesn't serve the mainland; trading from inside is against Chinese rules; Hong Kong has a licensed regime
-- [Does Viber work in China?](https://travelersvpn.com/guides/does-viber-work-in-china.html): no, blocked for years including Viber Out; register and verify before flying; messages queue and deliver on reconnect
-- [The China pre-flight checklist](https://travelersvpn.com/guides/china-pre-flight-checklist.html): 7 setup steps done at home: VPN, Alipay, email forwarding, downloads, 2FA, WeChat, offline documents
-- [Does WhatsApp calling work in Dubai?](https://travelersvpn.com/guides/does-whatsapp-calling-work-in-dubai.html): texts yes, calls no; UAE reserves VoIP for licensed apps; Botim works, Zoom/Teams/Meet licensed since 2020
-- [Does FaceTime work in Dubai?](https://travelersvpn.com/guides/does-facetime-work-in-dubai.html): unreliable: long blocked under UAE VoIP rules with on-and-off easing; UAE-market iPhones historically lack the app; use Zoom or Botim
-- [Are VPNs legal in Dubai and the UAE?](https://travelersvpn.com/guides/are-vpns-legal-in-dubai.html): legal to use, illegal to misuse; heavy fines on paper for VPN-assisted crimes; no publicized tourist cases; licensed apps are the zero-judgment option
-- [Does Pornhub work in China?](https://travelersvpn.com/guides/does-pornhub-work-in-china.html): no, pornography is banned outright in mainland China; criminal penalties target production/distribution/profit, not private viewing; legal and unblocked in Hong Kong and Macau
-- [Does OnlyFans work in China?](https://travelersvpn.com/guides/does-onlyfans-work-in-china.html): no, blocked under the blanket ban; traveling creators should queue content, fix authenticator 2FA, and keep logins on one consistent home-country IP
-- [Does Pornhub work in Dubai?](https://travelersvpn.com/guides/does-pornhub-work-in-dubai.html): no, and accessing pornography in the UAE is an offense in its own right; this site's advice is don't, wait for the flight home
-- [What's blocked in China? The complete list](https://travelersvpn.com/guides/what-is-blocked-in-china.html): 55 apps and sites in one table with verdicts; Google and Meta blocked entirely, Apple and Microsoft services work, streaming fails for geo-reasons, Google Maps and Uber broken even on a VPN
-- [Best VPN for China in 2026](https://travelersvpn.com/guides/best-vpn-for-china.html): honest ranking: Traveler's VPN for trips and nomad seasons, Astrill for multi-year residents and Android ($30/mo), ExpressVPN usually works, self-hosting cheapest if technical, NordVPN/Surfshark/free VPNs hit-or-miss due to shared blocklisted IPs
-- [China layover: what works on your phone](https://travelersvpn.com/guides/china-layover-what-works-on-your-phone.html): visa-free transit up to 240 hours; airport wifi is filtered, roaming bypasses on cellular, Apple services work, Alipay with foreign card for payments, Didi from terminal, install VPN before landing
-- [Digital nomad in China](https://travelersvpn.com/guides/digital-nomad-china.html): no nomad visa, 30-day visa-free or 240-hour transit or tourist visa; police registration within 24h; local SIM + VPN + backup roaming eSIM; Google Workspace/Dropbox/Discord blocked, Slack/Notion crippled, Zoom/Teams/Microsoft 365/Apple work; banks flag Chinese and shared-VPN IPs so use a private home IP; $14.99 monthly plan beats weekly passes; Astrill for multi-year residents or Android
+- [Does Uber work in China?](https://travelersvpn.com/guides/does-uber-work-in-china.html): no, Uber sold China ops to Didi in 2016, no drivers; VPN won't help; Didi has English mode and takes foreign cards
+- [Do Airbnb and Booking.com work in China?](https://travelersvpn.com/guides/does-airbnb-work-in-china.html): apps load but Airbnb has no mainland listings since July 2022; many Chinese hotels can't host foreigners; Trip.com is the practical booking tool and flags foreigner-friendly hotels
+
+## China: cities
+
 - [Do I need a VPN in Shanghai?](https://travelersvpn.com/guides/vpn-for-shanghai.html): yes; Pudong/Hongqiao SMS-gated wifi, SIM stores, Hong Kong or Tokyo lowest latency, coworking in Jing'an/Xuhui, coworking gateways drop shared VPN ranges
 - [Do I need a VPN in Beijing?](https://travelersvpn.com/guides/vpn-for-beijing.html): yes; filtering tightens around Two Sessions (March), June 4, National Day (Oct 1) and plenums, shared VPNs fail then; inland latency, Tokyo/Hong Kong best; Sanlitun and Wudaokou for remote work
 - [Do I need a VPN in Shenzhen?](https://travelersvpn.com/guides/vpn-for-shenzhen.html): yes; 15 min from Hong Kong by rail; Hong Kong SIM roaming bypasses the firewall on cellular; Hong Kong is the obvious server region; the border works as a reset button; Shekou and Nanshan for remote work
 - [Do I need a VPN in Guangzhou?](https://travelersvpn.com/guides/vpn-for-guangzhou.html): yes; trade runs on WhatsApp which fails on arrival; Canton Fair April-May and Oct-Nov fills everything; Hong Kong 48 min by rail and the fastest exit; official SIM stores only
 - [Do I need a VPN in Chengdu?](https://travelersvpn.com/guides/vpn-for-chengdu.html): yes; nomad favorite, 1,500 km inland so region choice matters, Hong Kong or Singapore best; Tianfu/Shuangliu airports; cafe wifi needs a Chinese number; Taikoo Li, Yulin, Tianfu Software Park
 - [Do I need a VPN in Hangzhou?](https://travelersvpn.com/guides/vpn-for-hangzhou.html): yes; Alibaba/Alipay hometown, most cashless city; 45 min from Shanghai by rail; Tokyo/Hong Kong exits; Alibaba apps work without VPN and slow down through one, so per-app routing
+
+## Hong Kong, Macau, and Taiwan
+
+- [Do I need a VPN in Hong Kong?](https://travelersvpn.com/guides/do-i-need-a-vpn-in-hong-kong.html): no, Hong Kong is outside the Great Firewall and everything works; ChatGPT and Gemini exclude Hong Kong themselves; all mainland blocks apply instantly in Shenzhen; HK SIMs roaming keep apps working across the border
+- [Do I need a VPN in Macau?](https://travelersvpn.com/guides/do-i-need-a-vpn-in-macau.html): no, open internet like Hong Kong; ChatGPT/Gemini exclude Macau; the Zhuhai border puts you under the mainland block list; cards and Apple Pay work widely
+- [Do I need a VPN in Taiwan?](https://travelersvpn.com/guides/do-i-need-a-vpn-in-taiwan.html): no, Taiwan has a fully open internet and is not part of the Great Firewall; ChatGPT and Gemini work; Line is the local messenger; VPN only for home streaming and bank logins
+
+## Japan
+
 - [Do I need a VPN in Japan?](https://travelersvpn.com/guides/do-i-need-a-vpn-in-japan.html): no for censorship (Japan blocks nothing); travelers want one because US banks flag Japanese IPs and Hulu/Peacock refuse, while Suica/PayPay/JR need a Japanese IP; split tunnel with a Japan profile
 - [Does Hulu work in Japan?](https://travelersvpn.com/guides/does-hulu-work-in-japan.html): no; US Hulu is US-only and Hulu Japan is a separate company (Nippon TV) where US logins fail; Peacock US-only, Max not in Japan; downloads play; private US IP restores streaming
 - [Do US banking apps work in Japan?](https://travelersvpn.com/guides/do-us-banking-apps-work-in-japan.html): yes, nothing is blocked; fraud models flag Japanese IPs and SMS 2FA needs roaming; one consistent private home IP for logins, split tunnel keeps Suica working
 - [Does Netflix work in Japan?](https://travelersvpn.com/guides/does-netflix-work-in-japan.html): yes with Japan's catalog (deep anime library); titles not licensed in Japan hide temporarily; downloads play; private home-country IP restores home library without the proxy error
-- [Do I need a VPN in Hong Kong?](https://travelersvpn.com/guides/do-i-need-a-vpn-in-hong-kong.html): no, Hong Kong is outside the Great Firewall and everything works; ChatGPT and Gemini exclude Hong Kong themselves; all mainland blocks apply instantly in Shenzhen; HK SIMs roaming keep apps working across the border
-- [Do I need a VPN in Macau?](https://travelersvpn.com/guides/do-i-need-a-vpn-in-macau.html): no, open internet like Hong Kong; ChatGPT/Gemini exclude Macau; the Zhuhai border puts you under the mainland block list; cards and Apple Pay work widely
-- [Do I need a VPN in Taiwan?](https://travelersvpn.com/guides/do-i-need-a-vpn-in-taiwan.html): no, Taiwan has a fully open internet and is not part of the Great Firewall; ChatGPT and Gemini work; Line is the local messenger; VPN only for home streaming and bank logins
-- [Does ExpressVPN work in China?](https://travelersvpn.com/guides/expressvpn-not-working-in-china.html): sometimes, with mixed reports through 2026; setup before flying; shared server IP ranges get blocklisted by the firewall; try Lightway UDP/TCP switch, nearby servers, roaming data; cannot reinstall from inside; structural fix is a private unshared server
-- [NordVPN not working in China?](https://travelersvpn.com/guides/nordvpn-not-working-in-china.html): same shared-IP blocklisting; obfuscated servers work sometimes where offered; no iOS/macOS split tunneling; structural fix is a private unshared server
-- [Surfshark not working in China?](https://travelersvpn.com/guides/surfshark-not-working-in-china.html): shared-IP blocklisting; NoBorders and Camouflage help with fingerprinting only; iOS Bypasser is website-only; structural fix is a private unshared server
+
+## Dubai and the UAE
+
+- [Does WhatsApp calling work in Dubai?](https://travelersvpn.com/guides/does-whatsapp-calling-work-in-dubai.html): texts yes, calls no; UAE reserves VoIP for licensed apps; Botim works, Zoom/Teams/Meet licensed since 2020
+- [Does FaceTime work in Dubai?](https://travelersvpn.com/guides/does-facetime-work-in-dubai.html): unreliable: long blocked under UAE VoIP rules with on-and-off easing; UAE-market iPhones historically lack the app; use Zoom or Botim
+- [Are VPNs legal in Dubai and the UAE?](https://travelersvpn.com/guides/are-vpns-legal-in-dubai.html): legal to use, illegal to misuse; heavy fines on paper for VPN-assisted crimes; no publicized tourist cases; licensed apps are the zero-judgment option
+- [Does Pornhub work in Dubai?](https://travelersvpn.com/guides/does-pornhub-work-in-dubai.html): no, and accessing pornography in the UAE is an offense in its own right; this site's advice is don't, wait for the flight home
+
+## Other languages
+
 - [China guides in Japanese / 日本語ガイド](https://travelersvpn.com/ja/guides/): 8 guides adapted for Japanese travelers (LINE, X, Instagram, Maps, iMessage, Alipay, checklist, VPN legality)
 - [China guides in Korean / 한국어 가이드](https://travelersvpn.com/ko/guides/): 8 guides adapted for Korean travelers (KakaoTalk, Instagram, YouTube, Maps, iMessage, Alipay, checklist, VPN legality)
 - [China guides in Spanish / guías en español](https://travelersvpn.com/es/guides/): 8 guides adapted for Spanish-speaking travelers (WhatsApp, Instagram, Gmail, Maps, eSIM vs VPN, Alipay, checklist, VPN legality)
-- [The State of Split Tunneling on iOS: 2026](https://travelersvpn.com/research/ios-split-tunneling-2026.html): research report from vendor docs; no major consumer VPN can exclude an app from the tunnel on iPhone (ExpressVPN single-IP-only, NordVPN none, Surfshark websites-only, Astrill desktop/Android only); destination-based routing is nonetheless possible on stock iOS
-- [Support](https://travelersvpn.com/support.html)
-- [Privacy](https://travelersvpn.com/privacy.html)
 
 ## Key facts
 
@@ -111,4 +154,10 @@ Pricing (August 2026): free download with a 3-day free trial and no account requ
 - Built on the open-source sing-box engine with standard protocols; routing uses region-aware rule sets that self-update.
 - In BYO mode the operator runs no backend; user traffic never touches Traveler's VPN servers.
 - Managed servers are private per user, so there is no shared IP for banks, streaming services, or censors to blocklist.
-- Honest limits: it cannot fix Google Maps' offset map data inside China (use Apple Maps there); install before entering China, since app stores and VPN sites are unreachable from inside.
+- Honest limits: Apple devices only (no Android or Windows); no Hong Kong or Japan server region; it cannot fix Google Maps' offset map data inside China (use Apple Maps there); install before entering China, since app stores and VPN sites are unreachable from inside.
+
+## Optional
+
+- [Support](https://travelersvpn.com/support.html)
+- [Privacy](https://travelersvpn.com/privacy.html)
+- [Terms](https://travelersvpn.com/conditions.html)

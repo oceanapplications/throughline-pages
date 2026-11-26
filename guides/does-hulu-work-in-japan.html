@@ -12,6 +12,7 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-itunes-app" content="app-id=6764288591">
   <title>Does Hulu work in Japan? (and Max, Peacock) 2026 answer</title>
   <meta name="description" content="No, and there's a twist: Hulu Japan is a completely separate service your US login can't use. Peacock is US-only too, and Max isn't in Japan. Downloads, and the private-US-IP fix that keeps your home library playing in Tokyo.">
   <meta property="og:title" content="Does Hulu work in Japan? No, and Hulu Japan isn't the same Hulu.">
@@ -120,7 +121,34 @@
     @media (max-width: 640px) { nav.top .links a:not(.cta) { display: none; } }
       footer .store-badge { display: inline-block; margin-top: 16px; }
     footer .store-badge img { height: 40px; width: auto; display: block; }
-</style>
+/* app-card */
+    .app-card { display: flex; align-items: center; gap: 16px; margin: -14px 0 34px; padding: 16px 18px;
+      background: linear-gradient(135deg, rgba(125,224,242,0.10), rgba(125,224,242,0.03));
+      border: 1px solid rgba(125,224,242,0.28); border-radius: 12px; }
+    .app-card > img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+    .app-card .copy { flex: 1; min-width: 0; }
+    .app-card .t { margin: 0; font-size: 16.5px; font-weight: 700; color: var(--text); line-height: 1.35; }
+    .app-card .t .accent { color: var(--cyan); }
+    .app-card .s { margin: 4px 0 0; font-size: 14px; color: var(--text-dim); }
+    .app-card .go { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .app-card .store-badge img { height: 44px; display: block; }
+    .qr-alt { display: none; align-items: center; gap: 10px; text-align: left; }
+    .qr-alt img { width: 84px; height: 84px; border-radius: 8px; background: #fff; padding: 4px; display: block; }
+    .qr-alt span { font-size: 12.5px; color: var(--text-dim); max-width: 92px; line-height: 1.35; }
+    .cta-band .qr-alt { justify-content: center; margin: 18px auto 0; }
+    .cta-band .qr-alt span { max-width: 190px; }
+    .android-note { display: none; font-size: 13.5px; color: var(--text-dim); max-width: 200px; }
+    html.tv-desk .qr-alt { display: flex; }
+    html.tv-android .app-card .store-badge { display: none; }
+    html.tv-android .android-note { display: block; }
+    @media (max-width: 640px) {
+      .app-card { flex-wrap: wrap; }
+      .app-card .copy { flex-basis: calc(100% - 68px); }
+      .app-card .go { width: 100%; justify-content: flex-start; padding-left: 68px; }
+      .android-note { max-width: none; }
+    }
+    /* /app-card */
+  </style>
 </head>
 <body>
 
@@ -149,6 +177,22 @@
     <div class="answer">
       <p><strong>No, with a twist that catches people.</strong> Your US Hulu subscription is geo-locked to the United States and refuses from any Japanese network. <em>Hulu Japan</em> exists, with the same logo, but it's a separate company (owned by Nippon TV) with its own catalog and accounts; your US login does nothing there. Peacock is US-only too, and Max has no Japan service. Downloads made at home play offline. Streaming needs a US IP the services trust, which shared VPN ranges aren't.</p>
     </div>
+
+    <!-- app-card -->
+    <script>(function(){var u=navigator.userAgent,c=document.documentElement.classList;if(/Android/i.test(u))c.add('tv-android');else if(!/iPhone|iPad|iPod|Macintosh/.test(u)&&!/Mobi/i.test(u))c.add('tv-desk');})();</script>
+    <aside class="app-card">
+      <img src="/assets/icon-512.png" alt="">
+      <div class="copy">
+        <p class="t">Your US library in a Tokyo hotel. <span class="accent">Suica stays Japanese.</span></p>
+        <p class="s">Traveler's VPN: smart split tunneling for iPhone, iPad, and Mac. Free 3-day trial, no account.</p>
+      </div>
+      <div class="go">
+        <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+        <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
+        <p class="android-note">Traveler's VPN is for iPhone, iPad, and Mac. On Android? <a href="/guides/best-vpn-for-china.html">See our honest ranking</a>.</p>
+      </div>
+    </aside>
+    <!-- /app-card -->
 
     <h2>What actually happens</h2>
     <p>Open the Hulu app in Tokyo and it tells you the service isn't available in your location. Search the App Store and you'll find <em>Hulu</em>, download it, and land in Hulu Japan: Japanese interface, Japanese catalog, Japanese sign-up requiring a Japanese payment method. The two Hulus share a brand and nothing else, a leftover of a 2014 sale. Peacock behaves like US Hulu: American soil only. Max, which has expanded to much of the world, hasn't reached Japan, where HBO content is licensed to U-NEXT instead.</p>
@@ -193,6 +237,7 @@
     <h2>Your US library in a Tokyo hotel. <span class="accent">Suica stays Japanese.</span></h2>
     <p class="sub">Traveler's VPN has a built-in Japan profile: Suica, PayPay, LINE, and Japanese sites stay direct, while your US streaming and banking ride a private server with a home-country IP nobody shares. Free 3-day trial, $9.99 for a 7-day trip.</p>
     <a class="store-badge" href="https://apps.apple.com/us/app/travelers-vpn/id6764288591"><img src="/assets/app-store-badge.svg" alt="Download on the App Store"></a>
+    <div class="qr-alt"><img src="/assets/app-store-qr.svg" alt="QR code for Traveler's VPN on the App Store" width="84" height="84" loading="lazy"><span>On your computer? Scan with your iPhone camera.</span></div>
     <p class="meta">iPhone · iPad · Mac · One purchase, Family Sharing supported</p>
   </div>
 
@@ -283,7 +328,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href*="apps.apple.com"]');
     if (!a || typeof gtag !== 'function') return;
-    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : 'body';
+    var placement = a.closest('nav') ? 'nav' : a.closest('footer') ? 'footer' : a.closest('.cta-band') ? 'cta_band' : a.closest('.app-card') ? 'answer_card' : 'body';
     gtag('event', 'app_store_click', { placement: placement, page_slug: location.pathname });
   });
   </script>
